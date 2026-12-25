@@ -191,7 +191,7 @@ def apply_h5_physician_audit(papers):
 
 def norm_text(s):
     s = unicodedata.normalize("NFKC", s or "")
-    s = s.replace("−", "-").replace("–", "-").replace("—", "-")
+    s = s.replace("−", "-").replace("–", "-").replace("—", "-").replace("≤", "<=").replace("≥", ">=")
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -381,7 +381,11 @@ def verify_stat(kind, value, quote, abstract, provenance="printed_in_text"):
                        re.escape(mant) + r"\s*[×xX*]\s*10\^?\s*" + exp_pat + r")")
             tail_guard = r"(?![\w.%])"
         else:
-            num_pat = re.escape(num_str)
+            # Also match leading-dot journal style like 'p < .05' when normalized value is '<0.05'
+            if num_str.startswith("0."):
+                num_pat = r"(?:" + re.escape(num_str) + r"|" + re.escape(num_str[1:]) + r")"
+            else:
+                num_pat = re.escape(num_str)
             # Prevent plain decimal 0.05 from matching mantissa of '0.05 × 10^-3', '0.05e-3', or '0.05%'
             tail_guard = r"(?![\w.%eE])(?!\s*[×xX*]\s*10)"
         if prov == "visual_only":
