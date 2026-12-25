@@ -1,6 +1,10 @@
 {
   "hyp": "H5",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 disruption of lipid metabolism, compared with APOE3, results in impaired late endosome/lysosome function.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 disruption of lipid metabolism, compared with APOE3, results in impaired late endosome/lysosome function.",
+  "n_papers": 12,
+  "n_papers_with_findings": 12,
+  "n_findings": 55,
   "papers": [
     {
       "pmid": "37777962",
@@ -283,7 +287,12 @@
           "location": "Fig 5K-O",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "cc_by_oa_html",
+        "chars": 79295
+      }
     },
     {
       "pmid": "34919811",
@@ -294,7 +303,8 @@
       "tier": 1,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "europepmc",
+        "chars": 55533
       },
       "findings": [
         {
@@ -336,12 +346,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~41%",
-            "quote": "Subtle changes in lysosomal marker LAMP2 according to APOE genotype(A) GSEA NESs of protein lists ranked according to the t-statistic obtained for the contrast APOE2 versus APOE3, ",
+            "quote": "However, protein levels of LAMP2 detected by western blot were significantly higher in APOE3 compared with APOE2, APOE4, and APOE-KO (E3 > E2 = E4 = KO) (Figures 4D and 4E).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "Subtle changes in lysosomal marker LAMP2 according to APOE genotype(A) GSEA NESs of protein lists ranked according to the t-statistic obtained for the contrast APOE2 versus APOE3, ",
+            "quote": "However, protein levels of LAMP2 detected by western blot were significantly higher in APOE3 compared with APOE2, APOE4, and APOE-KO (E3 > E2 = E4 = KO) (Figures 4D and 4E).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -421,7 +431,8 @@
       "tier": 1,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "unpaywall",
+        "chars": 144426
       },
       "findings": [
         {
@@ -515,7 +526,8 @@
       "tier": 1,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 102133
       },
       "findings": [
         {
@@ -529,12 +541,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~2.1x",
-            "quote": "iMG increase ACSL1 and triglyceride lipid synthesis after fAβ challenge.a, Schematic of APOE3/3 and APOE4/4 iMGs. b, Quantification of lipid fluorescent dye (LipidSpot) in APOE3/3 ",
+            "quote": "In accordance with these RNA-seq results, phenotypic measurements of LD-containing APOE4/4 iMGs indicate that they are dysfunctional in phagocytosis, accumulate lysosomes and secrete inflammation-associated chemokines as measured in the cell culture media (Fig. 3r,s and Extended Data Fig. 6f,g,i).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "0.0148",
-            "quote": "iMG increase ACSL1 and triglyceride lipid synthesis after fAβ challenge.a, Schematic of APOE3/3 and APOE4/4 iMGs. b, Quantification of lipid fluorescent dye (LipidSpot) in APOE3/3 ",
+            "quote": "In accordance with these RNA-seq results, phenotypic measurements of LD-containing APOE4/4 iMGs indicate that they are dysfunctional in phagocytosis, accumulate lysosomes and secrete inflammation-associated chemokines as measured in the cell culture media (Fig. 3r,s and Extended Data Fig. 6f,g,i).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -613,7 +625,8 @@
       "tier": 1,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 74299
       },
       "findings": [
         {
@@ -632,7 +645,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "APOE4 astrocytes exhibited reduced APOE protein levels and impaired clearance of extracellular Aβ42(A) Immunocytochemistry with APOE antibody in astrocytes homozygous for either AP",
+            "quote": "We observed stronger signals of fluorescent filipin III in APOE4 vs. APOE3 astrocytes (Figure 3E). We next used flow cytometry analysis to better quantify the filipin III signal in individual cells, finding higher average fluorescent intensity in APOE4 compared to APOE3 astrocytes (Figure 3F).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -684,7 +697,8 @@
       "tier": 1,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "europepmc",
+        "chars": 63198
       },
       "findings": [
         {
@@ -834,7 +848,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 84514
       },
       "findings": [
         {
@@ -875,7 +890,7 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~1.8x",
-            "quote": "quantification of the percentage of lysosomes in different ranges of distance, the 0 value being the nucleus in each cell.",
+            "quote": "g Representative images from Lamp1 immunofluorescence of both cell lines and quantification of the percentage of lysosomes in different ranges of distance, the 0 value being the nucleus in each cell.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
@@ -906,7 +921,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 94407
       },
       "findings": [
         {
@@ -1086,7 +1102,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 120615
       },
       "findings": [
         {
@@ -1253,12 +1270,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~5.4x",
-            "quote": "LipidTox",
+            "quote": "(E) Representative microscopy images of isogenic APOE4/APOE4 and APOE3/APOE3 human iPSC-derived astrocytes in culture stained with LipidTox.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<=0.0001",
-            "quote": "p <= 0.0001",
+            "quote": "Data are represented as mean ± SD; **** p <= 0.0001 by Student’s t-test.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1284,12 +1301,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~4.7x",
-            "quote": "Perilipin-2",
+            "quote": "Quantification of the Perilipin-2 foci per cell is shown in the right panel, with each dot representing an average of four wells with at least 20 cells analyzed (n=4 independent replicates).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<=0.0001",
-            "quote": "p <= 0.0001",
+            "quote": "Data are represented as mean ± SD; **** p <= 0.0001 by Student’s t-test.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1320,7 +1337,7 @@
           },
           "p_value": {
             "value": "<=0.0001",
-            "quote": "p <= 0.0001",
+            "quote": "Data are represented as mean ± SD , **** p <= 0.0001, ANOVA with multiple comparisons.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1346,12 +1363,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~77%",
-            "quote": "Modification of APOE4-induced lipid droplet accumulation in human iPSC-derived astrocytes.(A) Shown are representative microscopy images of APOE4/APOE4 iPSC-derived astrocytes trea",
+            "quote": "APOE4-expressing astrocytes treated with CDP-choline showed a decrease in lipid droplet number to that found in APOE3-expressing astrocytes (Fig. 4D).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<=0.001",
-            "quote": "p <= 0.001",
+            "quote": "Data represent mean ± SD, *** p <= 0.001 by ANOVA.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1394,7 +1411,12 @@
           "location": "Fig 4G",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 44630
+      }
     },
     {
       "pmid": "35931030",
@@ -1418,12 +1440,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~43%",
-            "quote": "APOE4 shifts iMGL into a metabolic distinct cell state that is marked by impaired lipid catabolism(A) Principal component analysis (PCA) of biological triplicates for four groups: ",
+            "quote": "Mirroring our RNA-seq analysis of decreased CD36 expression in APOE4 iMGLs, we observed decreased uptake of the green-fluorescent fatty-acid C12 BODIPY (C12 BODIPY) by APOE4 iMGLs (Figure 3I).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "APOE4 shifts iMGL into a metabolic distinct cell state that is marked by impaired lipid catabolism(A) Principal component analysis (PCA) of biological triplicates for four groups: ",
+            "quote": "Mirroring our RNA-seq analysis of decreased CD36 expression in APOE4 iMGLs, we observed decreased uptake of the green-fluorescent fatty-acid C12 BODIPY (C12 BODIPY) by APOE4 iMGLs (Figure 3I).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1449,12 +1471,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~3.3x",
-            "quote": "APOE4 shifts iMGL into a metabolic distinct cell state that is marked by impaired lipid catabolism(A) Principal component analysis (PCA) of biological triplicates for four groups: ",
+            "quote": "Staining for intracellular neutral lipid stores known as lipid droplets with the fluorescent dye BODIPY reveals significantly greater lipid droplet content in APOE4 iMGLs in comparison to APOE3 iMGLs (Figure 3K).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "APOE4 shifts iMGL into a metabolic distinct cell state that is marked by impaired lipid catabolism(A) Principal component analysis (PCA) of biological triplicates for four groups: ",
+            "quote": "Staining for intracellular neutral lipid stores known as lipid droplets with the fluorescent dye BODIPY reveals significantly greater lipid droplet content in APOE4 iMGLs in comparison to APOE3 iMGLs (Figure 3K).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1480,12 +1502,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~65%",
-            "quote": "cholesterol",
+            "quote": "Conditioned Media from APOE4 iMGLs is sufficient to disrupt neuronal activity via potentiation of neuronal lipid-gated K + currents(A) Experimental approach.(B) Calcium imaging of GCAMP6f-infected spheroid cultures treated with iMGL conditioned media (CM).(C) Heatmap for changes in GCaMP6f fluorescence for APOE3 or APOE4 iMGL + CM.(D) ELISA for APOE and Cholesterol (n = 5 biological replicates).(E) NGN2-induced neurons on a multielectrode array (MEA) stained for neurofilament.(F) Weighted mean firing rate (MFR) for APOE3 NGN2-neurons in presence of cholesterol.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "Conditioned Media from APOE4 iMGLs is sufficient to disrupt neuronal activity via potentiation of neuronal lipid-gated K + currents(A) Experimental approach.(B) Calcium imaging of ",
+            "quote": "We found that the supernatant of APOE4 iMGL cultures were enriched in both APOE and cholesterol (Figure 5D).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1528,7 +1550,12 @@
           "location": "Fig 6I-K",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 69426
+      }
     },
     {
       "pmid": "41103078",
@@ -1707,7 +1734,12 @@
           "location": "Fig S1D-F",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 108501
+      }
     }
   ]
 }

@@ -92,9 +92,9 @@ VISUAL_OVERRIDES = [
     {
         "pmid": "31641056", "loc": "Fig 1H,I",
         "p_value": "0.02", "p_prov": "visual_only",
-        "p_quote": "Figure 1.",
+        "p_quote": "greater protein levels of ARF6",
         "eff_val": "~48%", "eff_prov": "estimated_from_figure",
-        "eff_quote": "ARF6",
+        "eff_quote": "greater protein levels of ARF6",
         "visual_note": "Visual audit (31641056_fig1.jpg, panel I): plot prints exact p=0.02 above E4 vs E3 ARF6 bracket (~48% higher).",
     },
     {
@@ -116,9 +116,9 @@ VISUAL_OVERRIDES = [
     {
         "pmid": "31641056", "loc": "Fig 4F,G",
         "p_value": "0.01", "p_prov": "visual_only",
-        "p_quote": "ApoE4 binds with ABCA1 and causes ABCA1 aggregation.",
+        "p_quote": "hippocamp",
         "eff_val": "~1.9x", "eff_prov": "estimated_from_figure",
-        "eff_quote": "ApoE4 binds with ABCA1 and causes ABCA1 aggregation.",
+        "eff_quote": "hippocamp",
         "visual_note": "Visual audit (31641056_fig4.jpg, panel G): E4-TR vs E3-TR hippocampus aggregated ApoE ~1.9x (plot prints exact p=0.01); separate ABCA1 bar is ~2.5x (** p<0.01).",
     },
     {
@@ -304,22 +304,27 @@ VISUAL_OVERRIDES = [
 
 
 def find_verbatim_legend_snippet(ft_blocks, fig_num: str, hint: str):
-    """Find a verbatim snippet inside a matching figure legend/block containing hint (or first legend sentence)."""
-    if not ft_blocks:
+    """Find a complete, verbatim sentence containing `hint` inside the matching figure legend block.
+    Never truncates mid-word and never falls back to an unrelated sentence; returns None if not found."""
+    if not ft_blocks or not hint:
         return None
-    pat = re.compile(rf"Fig(?:ure)?\.?\s*{re.escape(fig_num)}\b", re.I)
-    cands = [b for b in ft_blocks if pat.search(b.get("loc") or "") and (b.get("kind") == "legend" or "legend" in (b.get("loc") or "").lower() or re.match(rf"^Fig(?:ure)?\.?\s*{re.escape(fig_num)}\.?$", (b.get("loc") or "").strip(), re.I))]
-    if not cands:
-        cands = ft_blocks
-    if hint:
-        for b in cands:
-            if extract.quote_in_text(hint, b["text"]):
-                return hint
-    # Fall back to first sentence of matching legend
+    pat = re.compile(rf"Fig(?:ure)?\.?\s*{re.escape(fig_num)}\b", re.I) if fig_num else None
+    cands = []
+    if pat:
+        cands = [
+            b for b in ft_blocks
+            if pat.search(b.get("loc") or "")
+            and (b.get("kind") == "legend" or "legend" in (b.get("loc") or "").lower()
+                 or re.match(rf"^Fig(?:ure)?\.?\s*{re.escape(fig_num)}\.?$", (b.get("loc") or "").strip(), re.I))
+        ]
     for b in cands:
-        t = extract.norm_text(b["text"])
-        if len(t) >= 20:
-            return t[:180]
+        txt = extract.norm_text(b["text"])
+        if extract.quote_in_text(hint, txt):
+            # Extract the complete verbatim sentence containing hint (no mid-word truncation)
+            for sent in re.split(r"(?<=[.!?])\s+", txt):
+                if extract.quote_in_text(hint, sent):
+                    return sent.strip()
+            return hint
     return None
 
 
@@ -355,14 +360,14 @@ def apply_visual_audit(pmid: str, f: dict, ft_blocks):
         # Apply visually verified P value if currently missing
         if ov.get("p_value") and not (f.get("p_value") or {}).get("value"):
             pv = ov["p_value"]
-            pq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["p_quote"]) or f.get("quote", "")[:140]
+            pq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["p_quote"]) or f.get("quote", "")
             f["p_value"] = {"value": pv, "quote": pq, "provenance": "visual_only"}
             applied = True
 
         # Apply visually verified ~bar estimate if effect_size is missing or qualitative
         cur_eff = (f.get("effect_size") or {}).get("value")
         if ov.get("eff_val") and (not cur_eff or str(cur_eff).strip().lower() == "qualitative"):
-            eq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["eff_quote"]) or f.get("quote", "")[:140]
+            eq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["eff_quote"]) or f.get("quote", "")
             f["effect_size"] = {"value": ov["eff_val"], "quote": eq, "provenance": "estimated_from_figure"}
             applied = True
 
@@ -411,8 +416,10 @@ def main():
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
 
+    hyps_meta = common.load_json(str(ROOT / "hypotheses.json"))
     for h in ("H1", "H2", "H3", "H4", "H5"):
         d = common.load_json(str(v41_root / h / "extracted.json"))
+        stmt = hyps_meta[h]["statement"]
         papers = []
         for p in d["papers"]:
             pmid = str(p["pmid"])
@@ -426,14 +433,45 @@ def main():
                 ft_obj = common.load_json(str(ft_path))
                 if ft_obj.get("status") == "full_text":
                     ft_blocks = ft_obj.get("blocks") or []
+                    p["fulltext"] = {
+                        "status": "full_text",
+                        "route": ft_obj.get("route") or "full_text",
+                        "chars": sum(len(b.get("text", "")) for b in ft_blocks),
+                    }
+                elif not p.get("fulltext"):
+                    p["fulltext"] = {"status": ft_obj.get("status") or "unavailable", "route": ft_obj.get("route")}
             for f in p.get("findings", []):
+                # Clean stale 'omitted from P-value cell' prose when P value is now populated
+                if (f.get("p_value") or {}).get("value") and f.get("description"):
+                    f["description"] = re.sub(
+                        r";?\s*exact scientific-notation P[^)]*omitted from P-value cell[^)]*",
+                        "",
+                        f["description"],
+                        flags=re.I,
+                    )
+                    f["description"] = re.sub(
+                        r"\s*\([^)]*omitted from P-value cell[^)]*\)",
+                        "",
+                        f["description"],
+                        flags=re.I,
+                    ).strip()
+                # Fix 30375977 Fig 7D SDs to match verbatim quote exactly (10.5 and 9.63)
+                if pmid == "30375977" and f.get("location") == "Fig 7D" and f.get("description"):
+                    f["description"] = f["description"].replace("10.74%", "10.5").replace("7.52%", "9.63")
                 if f.get("source") == "full_text":
                     apply_visual_audit(pmid, f, ft_blocks)
-                # Ensure no stale physician_review flags remain on audited records
-                f["physician_review"] = False
-                f["physician_review_reasons"] = []
             papers.append(p)
-        d["papers"] = papers
+        n_with = sum(1 for p in papers if p.get("findings"))
+        n_find = sum(len(p.get("findings") or []) for p in papers)
+        d = {
+            "hyp": h,
+            "hypothesis_statement": stmt,
+            "statement": stmt,
+            "n_papers": len(papers),
+            "n_papers_with_findings": n_with,
+            "n_findings": n_find,
+            "papers": papers,
+        }
         out_dir = v5_root / h
         out_dir.mkdir(parents=True, exist_ok=True)
         common.save_json(d, str(out_dir / "extracted.json"))
@@ -450,6 +488,13 @@ def main():
                 ft_obj = common.load_json(str(ft_path))
                 if ft_obj.get("status") == "full_text":
                     ft_blocks = ft_obj.get("blocks") or []
+                    p["fulltext"] = {
+                        "status": "full_text",
+                        "route": ft_obj.get("route") or "full_text",
+                        "chars": sum(len(b.get("text", "")) for b in ft_blocks),
+                    }
+                elif not p.get("fulltext"):
+                    p["fulltext"] = {"status": ft_obj.get("status") or "unavailable", "route": ft_obj.get("route")}
             for f in p["findings"]:
                 accounting["total_findings"] += 1
                 if f.get("direction") == "contradicts":

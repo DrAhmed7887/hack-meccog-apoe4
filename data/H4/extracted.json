@@ -1,6 +1,10 @@
 {
   "hyp": "H4",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
+  "n_papers": 6,
+  "n_papers_with_findings": 6,
+  "n_findings": 24,
   "papers": [
     {
       "pmid": "30375977",
@@ -51,12 +55,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~58%",
-            "quote": "ApoE4 Impairs Recycling of the Reelin Receptor Apoer2.(A) Timeline for experiment shown in B and C. (B and C) Apolipoprotein E (ApoE) isoforms reduce surface expression of Apoer2. ",
+            "quote": "The delayed recycling of Apoer2 was also apparent by the prolonged retention of cell-derived ApoE4 compared to cell-derived ApoE3 in Apoer2-containing intracellular compartments as shown by co-immunoprecipitation of neuronal lysates (Figure 2D,E).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p<0.01",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -137,12 +141,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~73%",
-            "quote": "A Specific Role for NHE6 in Apoer2 trafficking.(A and C) shRNA knockdown of NHE6, but not other NHEs (NHE1, 5, 7, 8, 9) restores ApoE4-impaired Apoer2 recycling. Lentivirus-mediate",
+            "quote": "Figure 5A-D shows that of all NHEs (1 and 5 through 9) that were targeted by shRNA inhibition, only NHE6-specific shRNAs were able to completely restore Apoer2 expression at the plasma membrane in the presence of ApoE4 (Figure 5A, lane 6, 5C, lanes 8, 10, 12, and quantified in Panels B and D).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p<0.001",
+            "quote": "***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -158,7 +162,12 @@
           "visual_audit_note": "Visual audit (30375977_fig5.jpg, panels B & D): E4+R vs C+R ~73% reduction (*** p<0.001), restored to control (ns vs C+R) by shNHE6 a/b/c."
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 67980
+      }
     },
     {
       "pmid": "20547867",
@@ -287,7 +296,12 @@
           "source": "full_text"
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 34950
+      }
     },
     {
       "pmid": "34617884",
@@ -362,7 +376,12 @@
           "visual_audit_note": "Visual audit (34617884_fig4.jpg, panels D-F): Slc9a6+ E4+R ~27-35 vs C+R 100 (~65-73% lower, *** p<0.005 across GluN2B/GluA1/GluA2/3); Slc9a6- restores all to ~93-98 (n=3 dots)."
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 92518
+      }
     },
     {
       "pmid": "28957663",
@@ -385,12 +404,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~60%",
-            "quote": "ApoE4 Suppresses the Amount of Cell Surface IR. See also Figure S5-S9(A and B) The interaction between IR and recombinant apoE (A) or astrocyte-secreted lipidated apoE particles (B",
+            "quote": "Similar to recombinant apoE, we found that apoE4 lipoprotein particles bind to IR more strongly than apoE3 lipoprotein particles (Figure 5B).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p < 0.01",
+            "quote": "*p < 0.05; **p < 0.01; N.S., not significant.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -416,12 +435,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~1.8x",
-            "quote": "ApoE4 Suppresses the Amount of Cell Surface IR. See also Figure S5-S9(A and B) The interaction between IR and recombinant apoE (A) or astrocyte-secreted lipidated apoE particles (B",
+            "quote": "We found that more IR was co-immunoprecipitated with apoE4 than with apoE3 (Figure 5C).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.05",
-            "quote": "*p < 0.05",
+            "quote": "*p < 0.05; **p < 0.01; N.S., not significant.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -446,12 +465,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~2.5x",
-            "quote": "ApoE4 Impairs IR Trafficking by Trapping IR in the Endosome. See also Figure S8 and S9SH-SY5Y neuronal cells transfected with human IR-GFP were treated overnight with recombinant a",
+            "quote": "In the absence of insulin, the majority of the IR-GFP was localized to the cell membrane with only 15% of the receptor localized intracellularly in apoE3-treated cells (Figures 6A-C). Interestingly, nearly 40% of IR-GFP was localized in the intracellular compartment in apoE4-treated cells (Figures 6A-C), consistent with our observation in which apoE4 reduced cell surface IR (Figures 5G-I).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.0001",
-            "quote": "****p < 0.0001",
+            "quote": "***p < 0.001; ****p < 0.0001; N.S., not significant.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -521,7 +540,12 @@
           "source": "full_text"
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 64572
+      }
     },
     {
       "pmid": "31641056",
@@ -576,7 +600,7 @@
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p < 0.001",
+            "quote": "***p < 0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -634,7 +658,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p < 0.01",
+            "quote": "**p < 0.01.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -649,7 +673,12 @@
           "visual_audit_note": "Visual audit (31641056_fig6.jpg, panel B): rApoE4+CS-6253 vs rApoE4 HeLa ABCA1+Rab11 colocalization increased 11% (** p<0.01)."
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 65353
+      }
     },
     {
       "pmid": "29946028",
@@ -776,7 +805,12 @@
           "source": "full_text"
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 60166
+      }
     }
   ]
 }

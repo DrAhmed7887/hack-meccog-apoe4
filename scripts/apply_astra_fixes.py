@@ -163,8 +163,8 @@ def fix_hypothesis(hyp: str, src_data: dict) -> dict:
                 }
                 clear_stat(f, "sample_size")
                 f["description"] = (
-                    "In ApoE4-KI mouse hippocampal slices, untreated baseline LTP was 140.80% +/- 10.74% (n = 12) and "
-                    "Reelin failed to further enhance LTP (134.70% +/- 7.52%, n = 14); NHE inhibition restored Reelin-enhanced LTP."
+                    "In ApoE4-KI mouse hippocampal slices, untreated baseline LTP was 140.80% +/- 10.5 (n = 12) and "
+                    "Reelin failed to further enhance LTP (134.70% +/- 9.63, n = 14); NHE inhibition restored Reelin-enhanced LTP."
                 )
 
             if hyp == "H2" and pmid == "38217595" and idx == 1:

@@ -1,6 +1,10 @@
 {
   "hyp": "H1",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes reduced endosome pH compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes reduced endosome pH compared with APOE3.",
+  "n_papers": 4,
+  "n_papers_with_findings": 4,
+  "n_findings": 15,
   "papers": [
     {
       "pmid": "29946028",
@@ -187,7 +191,12 @@
           "location": "Fig 5D",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 60166
+      }
     },
     {
       "pmid": "30375977",
@@ -267,12 +276,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~73%",
-            "quote": "A Specific Role for NHE6 in Apoer2 trafficking.(A and C) shRNA knockdown of NHE6, but not other NHEs (NHE1, 5, 7, 8, 9) restores ApoE4-impaired Apoer2 recycling. Lentivirus-mediate",
+            "quote": "Figure 5A-D shows that of all NHEs (1 and 5 through 9) that were targeted by shRNA inhibition, only NHE6-specific shRNAs were able to completely restore Apoer2 expression at the plasma membrane in the presence of ApoE4 (Figure 5A, lane 6, 5C, lanes 8, 10, 12, and quantified in Panels B and D).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p<0.001",
+            "quote": "***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -315,7 +324,12 @@
           "location": "Results > shRNA knockdown of NHE6 restores normal trafficking of Apoer2, AMPA and NMDA receptors in the presence of ApoE4",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 67980
+      }
     },
     {
       "pmid": "34617884",
@@ -414,7 +428,12 @@
           "location": "Fig 5D,H",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 92518
+      }
     },
     {
       "pmid": "32517777",
@@ -483,7 +502,12 @@
           "location": "Fig 4F",
           "source": "full_text"
         }
-      ]
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 84514
+      }
     }
   ]
 }

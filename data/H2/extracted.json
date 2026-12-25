@@ -1,6 +1,10 @@
 {
   "hyp": "H2",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes impaired ARF6-related recycling of receptors between the cell surface and the endosome, compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes impaired ARF6-related recycling of receptors between the cell surface and the endosome, compared with APOE3.",
+  "n_papers": 8,
+  "n_papers_with_findings": 8,
+  "n_findings": 56,
   "papers": [
     {
       "pmid": "29946028",
@@ -11,7 +15,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "unpaywall"
+        "route": "unpaywall",
+        "chars": 60166
       },
       "findings": [
         {
@@ -44,7 +49,7 @@
           "source": "full_text"
         },
         {
-          "description": "Live-cell surface antibody FACS shows ~55% lower LRP1-positive cells in ApoE4 vs ApoE3 astrocytes (n = 3; exact printed P = 4.8 x 10^-5 omitted from P-value cell due to scientific-notation parser).",
+          "description": "Live-cell surface antibody FACS shows ~55% lower LRP1-positive cells in ApoE4 vs ApoE3 astrocytes.",
           "quote": "(C) Fraction of LRP1-positive cells quantified following surface antibody labeling and fluorescence-activated cell sorting (FACS) analysis of 10,000 live, nonpermeabilized cells in biological triplicates. Unstained cells were used as a control. Note the ∼55% lower surface LRP1 positivity in ApoE4 relative to ApoE3 (****P = 4.8 × 10--5, Student’s t test; n = 3).",
           "summary": "(APOE4 vs APOE3 knock-in astrocytes) -> (55% lower cell-surface LRP1 positivity by FACS)",
           "direction": "supports",
@@ -73,7 +78,7 @@
           "source": "full_text"
         },
         {
-          "description": "Surface immunofluorescence shows ~49% lower LRP1 labeling on ApoE4 vs ApoE3 astrocytes (n = 75 per condition; exact printed P = 2.4 x 10^-16 omitted from P-value cell).",
+          "description": "Surface immunofluorescence shows ~49% lower LRP1 labeling on ApoE4 vs ApoE3 astrocytes.",
           "quote": "(D) Representative surface immunofluorescence micrographs (Left) and quantification (Right) showing prominent LRP1 staining on the cell surface and processes and faint, ∼49% lower, labeling on ApoE4 cells (****P = 2.4 × 10-16, Student’s t test; n = 75 per condition).",
           "summary": "(APOE4 vs APOE3 knock-in astrocytes) -> (49% lower cell-surface LRP1 immunofluorescence)",
           "direction": "supports",
@@ -102,7 +107,7 @@
           "source": "full_text"
         },
         {
-          "description": "On-ice surface-bound fluorescent Abeta ligand assay shows 66% lower surface Abeta binding in ApoE4 vs ApoE3 astrocytes (n = 75; exact printed P = 2.2 x 10^-24 omitted from P-value cell).",
+          "description": "On-ice surface-bound fluorescent Abeta ligand assay shows 66% lower surface Abeta binding in ApoE4 vs ApoE3 astrocytes.",
           "quote": "(E) Plasma membrane level of LRP1 receptor was monitored by a ligand (fluorescent Aβ)-binding assay performed on ice that only allows Aβ to bind surface receptors. Representative images are shown (Left), and mean fluorescence ± SD was plotted (Right). Surface-bound Aβ was 66% lower in ApoE4 astrocytes, relative to ApoE3 (****P = 2.2 × 10-24, Student’s t test; n = 75 per condition).",
           "summary": "(APOE4 vs APOE3 knock-in astrocytes) -> (66% lower surface-bound Abeta on plasma membrane)",
           "direction": "supports",
@@ -212,7 +217,7 @@
           "source": "full_text"
         },
         {
-          "description": "FACS shows cell-associated transferrin (TFN) after 60 min endocytosis is ~1.5-fold higher in ApoE4 vs ApoE3 astrocytes (n = 3; exact printed P = 6.8 x 10^-5 omitted from P-value cell).",
+          "description": "FACS shows cell-associated transferrin (TFN) after 60 min endocytosis is ~1.5-fold higher in ApoE4 vs ApoE3 astrocytes.",
           "quote": "(D) Representative FACS histograms (Left) and quantification of mean fluorescence intensity of biological triplicates (Right) demonstrating TFN uptake following 60 min of endocytosis by ApoE3 (green) and ApoE4 (gray) astrocytes (∼1.5-fold higher; ****P = 6.8 × 10-5, Student’s t test; n = 3).",
           "summary": "(APOE4 vs APOE3 knock-in astrocytes) -> (1.5x higher intracellular transferrin retention)",
           "direction": "supports",
@@ -357,7 +362,7 @@
           "source": "full_text"
         },
         {
-          "description": "Exogenous NHE6 expression increases plasma membrane LRP1 expression by ~2.5-fold in ApoE4 astrocytes (n = 40; exact printed P = 6.02 x 10^-12 omitted from P-value cell).",
+          "description": "Exogenous NHE6 expression increases plasma membrane LRP1 expression by ~2.5-fold in ApoE4 astrocytes.",
           "quote": "(F) Representative surface immunofluorescence images (Left) and quantification (Right) of nonpermeabilized cells showing an ∼2.5-fold increase in plasma membrane LRP1 expression in ApoE4 cells expressing exogenous NHE6 (****P = 6.02 × 10-12, Student’s t test; n = 40 per condition) (SI Appendix, Figs. S2 and S5-S7).",
           "summary": "(exogenous NHE6 expression in APOE4 astrocytes) -> (2.5x higher plasma membrane LRP1)",
           "direction": "supports",
@@ -425,7 +430,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 67980
       },
       "findings": [
         {
@@ -495,12 +501,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~58%",
-            "quote": "ApoE4 Impairs Recycling of the Reelin Receptor Apoer2.(A) Timeline for experiment shown in B and C. (B and C) Apolipoprotein E (ApoE) isoforms reduce surface expression of Apoer2. ",
+            "quote": "The delayed recycling of Apoer2 was also apparent by the prolonged retention of cell-derived ApoE4 compared to cell-derived ApoE3 in Apoer2-containing intracellular compartments as shown by co-immunoprecipitation of neuronal lysates (Figure 2D,E).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p<0.01",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -580,12 +586,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~73%",
-            "quote": "A Specific Role for NHE6 in Apoer2 trafficking.(A and C) shRNA knockdown of NHE6, but not other NHEs (NHE1, 5, 7, 8, 9) restores ApoE4-impaired Apoer2 recycling. Lentivirus-mediate",
+            "quote": "Figure 5A-D shows that of all NHEs (1 and 5 through 9) that were targeted by shRNA inhibition, only NHE6-specific shRNAs were able to completely restore Apoer2 expression at the plasma membrane in the presence of ApoE4 (Figure 5A, lane 6, 5C, lanes 8, 10, 12, and quantified in Panels B and D). Three different shRNAs directed against NHE6 were used in Figure 5C and D. None of the shRNAs directed against NHE1, 5, 7, 8 or 9 had any effect on surface Apoer2 expression, neither in the absence of ApoE4 or in its presence.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p<0.001",
+            "quote": "***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -611,12 +617,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~73%",
-            "quote": "NHE6 knockdown alleviates surface trafficking deficits induced by ApoE4.(A) Lentiviral shRNA knockdown efficiency of NHE6 protein expression in primary rat cortical neurons. (B) Le",
+            "quote": "(B) Lentiviral shRNA directed against NHE6 restores the ApoE4-induced trafficking deficits of surface receptors. Primary cortical neurons were infected with three different lentiviral shRNAs directed against NHE6 (shNHE6 a, b and c; lanes 6-7) or scrambled shRNA control (lanes 4, 5). Infected cultures were treated without (lanes 1 and 4) or with (lanes 2, 3, 5-8) cell-derived ApoE4 and Reelin (all lanes) and the cell surface biotinylation assay was performed for Apoer2, GluN2B, GluA1 and GluA2/3. (D-F) Quantitative analysis of immunoblot signal from (B).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -632,7 +638,7 @@
           "visual_audit_note": "Visual audit (30375977_fig6.jpg, panels C-F): E4+R vs C+R ~71-75% reduction (*** p<0.001) across Apoer2, GluN2B, GluA1, GluA2/3, restored by shNHE6."
         },
         {
-          "description": "In ApoE4-KI mouse hippocampal slices, untreated baseline LTP was 140.80% +/- 10.74% (n = 12) and Reelin failed to further enhance LTP (134.70% +/- 7.52%, n = 14); NHE inhibition restored Reelin-enhanced LTP.",
+          "description": "In ApoE4-KI mouse hippocampal slices, untreated baseline LTP was 140.80% +/- 10.5 (n = 12) and Reelin failed to further enhance LTP (134.70% +/- 9.63, n = 14); NHE inhibition restored Reelin-enhanced LTP.",
           "quote": "(D) Untreated ApoE4-KI slices showed enhanced LTP (140.80% ± 10.5, n = 12) when compared to untreated ApoE3-KI slices (109.7% ± 9.7, n = 6). ApoE4-KI slices treated with Reelin did not further potentiate LTP (134.70% ± 9.63, n = 14), whereas ApoE4-KI slices treated with EMD87580 exhibited reduced LTP (102 ± 11.9, n = 14). ApoE4-KI slices with EMD87580 show increased LTP when treated with Reelin (136.30 ± 11.87, n = 15) as compared to EMD87580 treatment alone.",
           "summary": "(EMD87580 treatment in APOE4-KI hippocampal slices) -> (restored Reelin responsiveness of LTP)",
           "direction": "neutral",
@@ -697,7 +703,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "unpaywall"
+        "route": "unpaywall",
+        "chars": 34950
       },
       "findings": [
         {
@@ -911,7 +918,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 92518
       },
       "findings": [
         {
@@ -1096,7 +1104,8 @@
       "tier": 2,
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 60133
       },
       "findings": [
         {
@@ -1167,7 +1176,8 @@
       "source": "full_text",
       "fulltext": {
         "status": "full_text",
-        "route": "unpaywall"
+        "route": "unpaywall",
+        "chars": 65353
       },
       "findings": [
         {
@@ -1186,7 +1196,7 @@
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p < 0.001",
+            "quote": "***p < 0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1240,12 +1250,12 @@
           "directness_strength": 2,
           "effect_size": {
             "value": "~48%",
-            "quote": "Membrane ABCA1 level decreased in ApoE4 primary astrocytes compared with ApoE3. A, ABCA1 mRNA level in ApoE3 and ApoE4 immortalized astrocytes was assessed by qRT-PCR. B, Total ABC",
+            "quote": "We found greater protein levels of ARF6 in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "0.02",
-            "quote": "Membrane ABCA1 level decreased in ApoE4 primary astrocytes compared with ApoE3. A, ABCA1 mRNA level in ApoE3 and ApoE4 immortalized astrocytes was assessed by qRT-PCR. B, Total ABC",
+            "quote": "We found greater protein levels of ARF6 in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1276,7 +1286,7 @@
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p < 0.001",
+            "quote": "***p < 0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1361,7 +1371,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p < 0.01",
+            "quote": "**p < 0.01.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1389,7 +1399,8 @@
       "source": "full_text",
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 64572
       },
       "findings": [
         {
@@ -1431,12 +1442,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~2.5x",
-            "quote": "ApoE4 Impairs IR Trafficking by Trapping IR in the Endosome. See also Figure S8 and S9SH-SY5Y neuronal cells transfected with human IR-GFP were treated overnight with recombinant a",
+            "quote": "In the absence of insulin, the majority of the IR-GFP was localized to the cell membrane with only 15% of the receptor localized intracellularly in apoE3-treated cells (Figures 6A-C). Interestingly, nearly 40% of IR-GFP was localized in the intracellular compartment in apoE4-treated cells (Figures 6A-C), consistent with our observation in which apoE4 reduced cell surface IR (Figures 5G-I).",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.0001",
-            "quote": "****p < 0.0001",
+            "quote": "***p < 0.001; ****p < 0.0001; N.S., not significant.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1575,7 +1586,8 @@
       "source": "full_text",
       "fulltext": {
         "status": "full_text",
-        "route": "pmc_oa"
+        "route": "pmc_oa",
+        "chars": 36396
       },
       "findings": [
         {

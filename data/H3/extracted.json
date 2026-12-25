@@ -1,6 +1,10 @@
 {
   "hyp": "H3",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
+  "n_papers": 4,
+  "n_papers_with_findings": 4,
+  "n_findings": 21,
   "papers": [
     {
       "pmid": "39419029",
@@ -272,7 +276,12 @@
           "visual_audit_note": "Visual audit (out/pdfs/39419029.pdf, p. 15 Fig 7A): POPC/cholesterol-lipidated mAPOE + Abeta42 vs unlipidated mAPOE + Abeta42 in BV2 microglia (** p<0.01, Student's t test)."
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "local_pdf",
+        "chars": 151683
+      }
     },
     {
       "pmid": "31641056",
@@ -300,7 +309,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p < 0.01",
+            "quote": "**p < 0.01; ***p < 0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -326,12 +335,12 @@
           "directness_strength": 3,
           "effect_size": {
             "value": "~1.9x",
-            "quote": "ApoE4 binds with ABCA1 and causes ABCA1 aggregation.",
+            "quote": "F, RIPA and GnHCl fraction from the hippocampus of ApoE3-TR (n = 6) and ApoE4-TR (n = 8) mice were collected and ABCA1 and ApoE proteins were detected by Western blot.",
             "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "0.01",
-            "quote": "ApoE4 binds with ABCA1 and causes ABCA1 aggregation.",
+            "quote": "F, RIPA and GnHCl fraction from the hippocampus of ApoE3-TR (n = 6) and ApoE4-TR (n = 8) mice were collected and ABCA1 and ApoE proteins were detected by Western blot.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -362,7 +371,7 @@
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "***p < 0.001",
+            "quote": "**p < 0.01; ***p < 0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -422,7 +431,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "**p < 0.01",
+            "quote": "**p < 0.01.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -437,7 +446,12 @@
           "visual_audit_note": "Visual audit (31641056_fig8.jpg, panels D-E): CS-6253 reduces hippocampal aggregated ApoE (~60%/53%, ** p<0.01) and ABCA1 (~47%, plot prints p=0.02)."
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 65353
+      }
     },
     {
       "pmid": "12393895",
@@ -531,7 +545,11 @@
           "source": "abstract"
         }
       ],
-      "source": "abstract"
+      "source": "abstract",
+      "fulltext": {
+        "status": "unavailable",
+        "route": null
+      }
     },
     {
       "pmid": "16890957",
@@ -652,7 +670,12 @@
           "source": "full_text"
         }
       ],
-      "source": "full_text"
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 54742
+      }
     }
   ]
 }
