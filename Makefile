@@ -28,4 +28,4 @@ dry-run:
 
 # Official validator: run isolated (-I) from outside its folder, on our own file only. Needs openpyxl (.venv).
 validate:
-	cd $(SCRATCH) && $(VENV_PY) -I $(VALIDATOR) $(CURDIR)/out/dry_run.xlsx | tee $(CURDIR)/out/validator_output.txt
+	bash -o pipefail -c 'cd $(SCRATCH) && $(VENV_PY) -I $(VALIDATOR) $(CURDIR)/out/dry_run.xlsx | tee $(CURDIR)/out/validator_output.txt'
