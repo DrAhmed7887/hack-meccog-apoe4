@@ -84,5 +84,99 @@ class DirectnessPair(unittest.TestCase):
         self.assertIn("inconsistent_directness_pair", c["physician_review_reasons"])
 
 
+class FeedbackGateUpgrades(unittest.TestCase):
+    def test_scientific_notation_p_value_verified(self):
+        q = "demonstrating TFN uptake (1.5-fold higher; ****P = 6.8 × 10−5, Student's t test; n = 3)."
+        self.assertEqual(extract.verify_stat("p_value", "6.8e-5", q, q), "6.8e-5")
+
+    def test_spelled_out_sample_size_verified(self):
+        q = "Averaged surface Apoer2 levels from four independent experiments are shown."
+        self.assertEqual(extract.verify_stat("sample_size", "4", q, q), "4")
+        q2 = "quantification of biological triplicates showing 50% reduction."
+        self.assertEqual(extract.verify_stat("sample_size", "3", q2, q2), "3")
+        q3 = "(N = 3, 30 to 40 cells quantified)."
+        self.assertEqual(extract.verify_stat("sample_size", "30-40", q3, q3), "30-40")
+
+    def test_cross_block_figure_legend_stats_verified(self):
+        blocks = [
+            {"loc": "Results", "kind": "text", "text": "ApoE4 strongly reduced surface Apoer2 expression (Fig. 1B)."},
+            {"loc": "Fig. 1 legend", "kind": "legend", "text": "(B) Averaged surface Apoer2 levels from four independent experiments are shown. **P < 0.01."},
+        ]
+        f = {
+            "description": "ApoE4 reduces surface Apoer2 in neurons.",
+            "quote": "ApoE4 strongly reduced surface Apoer2 expression (Fig. 1B).",
+            "summary": "(APOE4) -> (reduced surface Apoer2)",
+            "direction": "supports",
+            "relevance": 0.9,
+            "experimental_system": "primary mouse neurons",
+            "directness_class": 1,
+            "directness_strength": 2,
+            "effect_size": {"value": "qualitative", "quote": "strongly reduced surface Apoer2", "provenance": "printed_in_text"},
+            "p_value": {"value": "<0.01", "quote": "**P < 0.01", "provenance": "visual_only"},
+            "sample_size": {"value": "4", "quote": "four independent experiments", "provenance": "printed_in_text"},
+        }
+        c = extract.clean_ft_finding(f, blocks)
+        self.assertIsNotNone(c)
+        self.assertEqual(c["sample_size"]["value"], "4")
+        self.assertEqual(c["p_value"]["value"], "<0.01")
+
+    def test_adversarial_astra_regressions(self):
+        # 1. Fail-closed: untagged Results quote cannot pull stats from an arbitrary legend
+        blocks = [
+            {"loc": "Results", "kind": "text", "text": "ApoE4 strongly reduced surface Apoer2 expression in neurons."},
+            {"loc": "Fig. 1 legend", "kind": "legend", "text": "Averaged surface levels from four independent experiments (n = 4)."},
+        ]
+        f = {
+            "description": "ApoE4 reduces surface Apoer2.",
+            "quote": "ApoE4 strongly reduced surface Apoer2 expression in neurons.",
+            "summary": "(APOE4) -> (reduced Apoer2)",
+            "direction": "supports",
+            "relevance": 0.8,
+            "experimental_system": "mouse neurons",
+            "directness_class": 2,
+            "directness_strength": 3,
+            "effect_size": {"value": "qualitative", "quote": "strongly reduced surface Apoer2", "provenance": "printed_in_text"},
+            "p_value": {"value": None, "quote": None},
+            "sample_size": {"value": "4", "quote": "n = 4", "provenance": "printed_in_text"},
+        }
+        c = extract.clean_ft_finding(f, blocks)
+        self.assertIsNone(c["sample_size"]["value"])
+
+        # 2. Fail-closed: Fig 3 finding cannot pull stats from Fig 4 legend
+        blocks2 = [
+            {"loc": "Results", "kind": "text", "text": "ApoE4 altered endosomes (Fig. 3B)."},
+            {"loc": "Fig. 4 legend", "kind": "legend", "text": "Shown are n = 6 mice, P = 0.002."},
+        ]
+        f2 = dict(f, quote="ApoE4 altered endosomes (Fig. 3B).", location="Fig 3B",
+                  effect_size={"value": "qualitative", "quote": "altered endosomes", "provenance": "printed_in_text"},
+                  p_value={"value": "0.002", "quote": "P = 0.002", "provenance": "printed_in_text"},
+                  sample_size={"value": "6", "quote": "n = 6", "provenance": "printed_in_text"})
+        c2 = extract.clean_ft_finding(f2, blocks2)
+        self.assertIsNone(c2["p_value"]["value"])
+        self.assertIsNone(c2["sample_size"]["value"])
+
+        # 3. Plain decimal p_value must NOT match scientific notation mantissa or percentage
+        q_sci = "Difference was significant (P = 0.05 × 10^-3)."
+        self.assertIsNone(extract.verify_stat("p_value", "0.05", q_sci, q_sci))
+        q_pct = "Probability was P = 0.05% in the cohort."
+        self.assertIsNone(extract.verify_stat("p_value", "0.05", q_pct, q_pct))
+        q_gt1 = "Value P = 1.50 in test."
+        self.assertIsNone(extract.verify_stat("p_value", "1.50", q_gt1, q_gt1))
+
+        # 4. Scalar sample_size '3' must NOT match 'n = 3-5', 'n = 3,000', 'n = 3/4', or 'n = 3 × 10^3'
+        q_rng = "Tested across n = 3-5 animals."
+        self.assertIsNone(extract.verify_stat("sample_size", "3", q_rng, q_rng))
+        q_sci_n = "Analyzed n = 3 × 10^3 cells."
+        self.assertIsNone(extract.verify_stat("sample_size", "3", q_sci_n, q_sci_n))
+        q_commas = "Analyzed n = 3,000 cells."
+        self.assertIsNone(extract.verify_stat("sample_size", "3", q_commas, q_commas))
+        q_slash = "Assayed n = 3/4 replicates."
+        self.assertIsNone(extract.verify_stat("sample_size", "3", q_slash, q_slash))
+        q_ext_rng = "Across n = 3-5-7 cohorts."
+        self.assertIsNone(extract.verify_stat("sample_size", "3-5", q_ext_rng, q_ext_rng))
+        q_suf_rng = "Quantified n = 3-5-7 cells."
+        self.assertIsNone(extract.verify_stat("sample_size", "5-7", q_suf_rng, q_suf_rng))
+
+
 if __name__ == "__main__":
     unittest.main()

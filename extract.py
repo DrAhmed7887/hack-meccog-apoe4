@@ -10,6 +10,7 @@ source block; Data location prefers panel-level IDs (e.g. Fig 6H, Fig S3D, Table
 Rule: effect size, P value and sample size are kept ONLY if verified verbatim (or visual_only star-key
 inequality, or audited OA ~estimated_from_figure). Estimated P values are strictly rejected."""
 import argparse
+import math
 import os
 import re
 import time
@@ -365,23 +366,75 @@ def verify_stat(kind, value, quote, abstract, provenance="printed_in_text"):
         if not m:
             return None
         comparator = re.escape(m.group(1) or "")
+        num_str = m.group(2)
+        try:
+            p_num = float(num_str)
+            if not math.isfinite(p_num) or p_num < 0.0 or p_num > 1.0:
+                return None
+        except ValueError:
+            return None
+        if re.search(r"[eE]", num_str):
+            mant, exp = re.split(r"[eE]", num_str, maxsplit=1)
+            exp_clean = exp.lstrip("+")
+            exp_pat = (r"-{1,2}" + re.escape(exp_clean[1:])) if exp_clean.startswith("-") else re.escape(exp_clean)
+            num_pat = (r"(?:" + re.escape(num_str) + r"|" +
+                       re.escape(mant) + r"\s*[×xX*]\s*10\^?\s*" + exp_pat + r")")
+            tail_guard = r"(?![\w.%])"
+        else:
+            num_pat = re.escape(num_str)
+            # Prevent plain decimal 0.05 from matching mantissa of '0.05 × 10^-3', '0.05e-3', or '0.05%'
+            tail_guard = r"(?![\w.%eE])(?!\s*[×xX*]\s*10)"
         if prov == "visual_only":
             if not m.group(1):
                 return None
             pattern = re.compile(
                 r"(?<![A-Za-z0-9])(?:p(?:\.adj|-?value)?|fdr|q)\s*=?\s*" + comparator +
-                r"\s*" + re.escape(m.group(2)) + r"(?![\w.])",
+                r"\s*" + num_pat + tail_guard,
                 re.I,
             )
         else:
             pattern = re.compile(r"(?<!\w)p(?:\.adj)?\s*=?\s*" + comparator +
-                                 r"\s*" + re.escape(m.group(2)) + r"(?![\w.])", re.I)
+                                 r"\s*" + num_pat + tail_guard, re.I)
     elif kind == "sample_size":
         if not RE_N.match(v):
             return None
         m = re.fullmatch(r"(\d+)(?:\s*-\s*(\d+))?", v)
-        pattern = re.compile(r"(?<!\w)n\s*=\s*" + re.escape(m.group(1)) +
-                             (r"\s*-\s*" + re.escape(m.group(2)) if m.group(2) else "") + r"(?![\w.])", re.I)
+        if not m:
+            return None
+        q_norm = norm_text(quote)
+        if m.group(2):
+            pattern = re.compile(
+                r"(?:(?<!\w)n\s*=\s*" + re.escape(m.group(1)) + r"\s*(?:-|to)\s*" + re.escape(m.group(2)) +
+                r"(?![\w./\-])(?!,\d)(?!\s*(?:-\s*\d|/\s*\d|to\s+\d|[×xX*]\s*10))"
+                r"|(?<![\w./\-])" + re.escape(m.group(1)) + r"\s*(?:-|to)\s*" + re.escape(m.group(2)) +
+                r"\s*(?:cells|images|neurons|astrocytes|mice|donors|slices|samples|fields|experiments|replicates)(?!\w))",
+                re.I,
+            )
+            return v if pattern.search(q_norm) else None
+        n_int = m.group(1)
+        # Prevent scalar '3' from matching 'n = 3-5', 'n = 3,000', 'n = 3/4', 'n = 3 to 5', or 'n = 3 × 10^3'
+        pattern = re.compile(
+            r"(?<!\w)n\s*=\s*" + re.escape(n_int) + r"(?![\w./\-])(?!,\d)(?!\s*(?:-\s*\d|/\s*\d|to\s+\d|[×xX*]\s*10))",
+            re.I,
+        )
+        if pattern.search(q_norm):
+            return v
+        words = {"2": "two|duplicate", "3": "three|triplicate", "4": "four|quadruplicate",
+                 "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"}
+        w = words.get(n_int)
+        if w and re.search(
+            rf"(?<!\w)(?:{w})s?\s+(?:independent\s+)?(?:experiments?|biological\s+replicates?|replicates?|differentiations?|donors?|mice|lines|batches)(?!\w)"
+            rf"|biological\s+(?:duplicates?|triplicates?|quadruplicates?)(?!\w)",
+            q_norm, re.I,
+        ):
+            # Ensure 'biological triplicates' only matches n_int == '3', etc.
+            bio_map = {"2": "duplicate", "3": "triplicate", "4": "quadruplicate"}
+            if re.search(rf"biological\s+(?:duplicates?|triplicates?|quadruplicates?)(?!\w)", q_norm, re.I):
+                if n_int in bio_map and re.search(rf"biological\s+{bio_map[n_int]}s?(?!\w)", q_norm, re.I):
+                    return v
+            else:
+                return v
+        return None
     else:
         return None
     return v if pattern.search(norm_text(quote)) else None
@@ -651,22 +704,72 @@ def ask_with_backoff(instruction, data, tries=3):
     raise last
 
 
+def _is_legend_or_table(block):
+    return block.get("kind") in ("legend", "table") or bool(re.search(r"legend|^fig(?:ure)?\.?\s*S?\d+", block.get("loc", ""), re.I))
+
+
 def clean_ft_finding(f, blocks, constraints=None):
-    """Full-text version of clean_finding: the finding quote must sit in one block; every number quote must sit in
-    that same block. Resolves panel-level Data location and flags whole-figure-only locations."""
+    """Full-text version of clean_finding: the finding quote must sit verbatim in one block; each stat quote
+    may sit in that same block OR in a strictly matching Figure Legend / Table block of the same paper
+    (fail-closed: BOTH finding figure tag AND legend/table tag must exist and match identically, and each
+    statistic is validated strictly against its own single authorizing block)."""
     if not isinstance(f, dict):
         return None
     b = find_block(f.get("quote"), blocks)
     if not b:
         return None
-    c = clean_finding(f, b["text"], constraints=constraints)
+    fig_tag = _fig_or_table_tag(f.get("location")) or _fig_or_table_tag(f.get("quote")) or _fig_or_table_tag(b.get("loc"))
+    # Validate finding body against its own block first (stats cleared if outside b, then re-checked per-stat)
+    stat_corpora = {}
+    legend_blocks = [x for x in blocks if _is_legend_or_table(x)]
+    for kind in ("effect_size", "p_value", "sample_size"):
+        s = f.get(kind) if isinstance(f.get(kind), dict) else {}
+        sq = s.get("quote")
+        if sq and quote_in_text(sq, b["text"]):
+            stat_corpora[kind] = b["text"]
+        elif sq and fig_tag:
+            # Fail-closed: require exact figure/table tag match on the legend/table block
+            matched_sb = None
+            for cand_b in legend_blocks:
+                sb_tag = _fig_or_table_tag(cand_b.get("loc"))
+                if sb_tag and sb_tag.lower() == fig_tag.lower() and quote_in_text(sq, cand_b["text"]):
+                    matched_sb = cand_b
+                    break
+            if matched_sb:
+                stat_corpora[kind] = matched_sb["text"]
+    # Clean base finding against b["text"], then validate any cross-block stat strictly against its own block
+    f_base = dict(f)
+    for kind in ("effect_size", "p_value", "sample_size"):
+        if kind in stat_corpora and stat_corpora[kind] != b["text"]:
+            f_base[kind] = {"value": None, "quote": None}
+    c = clean_finding(f_base, b["text"], constraints=constraints)
     if not c:
         return None
+    for kind in ("effect_size", "p_value", "sample_size"):
+        if kind in stat_corpora and stat_corpora[kind] != b["text"]:
+            s = f.get(kind) if isinstance(f.get(kind), dict) else {}
+            raw_prov = s.get("provenance") or "printed_in_text"
+            raw_val = s.get("value")
+            scoped_quote, ambiguous = _readout_scope(f, s.get("quote"))
+            if not ambiguous:
+                if kind == "p_value" and (raw_prov == "estimated_from_figure" or
+                                          (raw_val is not None and str(raw_val).strip().startswith("~"))):
+                    val = None
+                    if "estimated_p_value_rejected" not in c["physician_review_reasons"]:
+                        c["physician_review_reasons"].append("estimated_p_value_rejected")
+                else:
+                    val = verify_stat(kind, raw_val, scoped_quote, stat_corpora[kind], provenance=raw_prov)
+                if val:
+                    c[kind] = {"value": val, "quote": scoped_quote, "provenance": raw_prov}
+                    if kind == "p_value" and raw_prov == "visual_only" and "visual_only_star_check" not in c["physician_review_reasons"]:
+                        c["physician_review_reasons"].append("visual_only_star_check")
+    c["physician_review"] = bool(c["physician_review_reasons"])
     loc = extract_panel_location(c["quote"], b["loc"], proposed_loc=f.get("location"))
     c["location"] = loc
     c["source"] = "full_text"
     if RE_WHOLE_FIG.match(loc):
-        c["physician_review_reasons"].append("imprecise_data_location")
+        if "imprecise_data_location" not in c["physician_review_reasons"]:
+            c["physician_review_reasons"].append("imprecise_data_location")
         c["physician_review"] = True
     return c
 

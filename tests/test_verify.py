@@ -96,5 +96,66 @@ class Claims(VerifyBase):
         self.assertFalse(verify.FAILS)
 
 
+class ExtractionGates(VerifyBase):
+    def test_low_numeric_fill_and_ellipsis_trigger_warnings(self):
+        findings = [
+            {"directness_class": 1, "description": "d", "quote": "first part ... second part", "direction": "supports",
+             "source": "full_text", "location": "Fig 1A",
+             "effect_size": {"value": "qualitative", "quote": "first part", "provenance": "printed_in_text"},
+             "p_value": {"value": None, "quote": None}, "sample_size": {"value": None, "quote": None}}
+            for _ in range(10)
+        ]
+        self.write_json("extracted.json", {"hyp": "H5", "papers": [{"pmid": "12345", "findings": findings}]})
+        self.run_quiet(verify.check_extracted, self.dir)
+        self.assertTrue(any("ellipsis" in w for w in verify.WARNS))
+        self.assertTrue(any("p_value fill rate" in w for w in verify.WARNS))
+        self.assertTrue(any("sample_size fill rate" in w for w in verify.WARNS))
+
+    def test_fulltext_verbatim_contiguous_quote_gate_fails_on_stitched_quote(self):
+        ft_dir = self.dir / "ft"
+        ft_dir.mkdir()
+        (ft_dir / "12345.json").write_text(json.dumps({
+            "status": "full_text",
+            "blocks": [{"loc": "Results", "kind": "text", "text": "Sentence one here. Middle text. Sentence two here."}],
+        }), encoding="utf-8")
+        self.write_json("extracted.json", {"hyp": "H5", "papers": [{"pmid": "12345", "findings": [
+            {"directness_class": 1, "description": "d", "quote": "Sentence one here. Sentence two here.",
+             "direction": "supports", "source": "full_text", "location": "Fig 1A"}
+        ]}]})
+        self.run_quiet(verify.check_extracted, self.dir, fulltext_dir=ft_dir)
+        self.assertTrue(any("verbatim contiguous substring" in f for f in verify.FAILS))
+
+
+    def test_release_mode_fails_closed_on_missing_fulltext_cache(self):
+        ft_dir = self.dir / "ft_empty"
+        ft_dir.mkdir()
+        self.write_json("extracted.json", {"hyp": "H5", "papers": [{"pmid": "99999", "findings": [
+            {"directness_class": 2, "description": "d", "quote": "Some verbatim quote.",
+             "direction": "supports", "source": "full_text", "location": "Fig 1A"}
+        ]}]})
+        self.run_quiet(verify.check_extracted, self.dir, fulltext_dir=ft_dir, release=True)
+        self.assertTrue(any("missing fulltext cache in release mode" in f for f in verify.FAILS))
+
+    def test_null_finding_with_visual_only_p_fails(self):
+        self.write_json("extracted.json", {"hyp": "H5", "papers": [{"pmid": "99999", "findings": [
+            {"directness_class": 2, "description": "No significant difference between APOE4 and APOE3.",
+             "quote": "No difference was observed.", "direction": "neutral", "source": "full_text",
+             "location": "Fig 1A",
+             "p_value": {"value": "<0.001", "quote": "***p < 0.001", "provenance": "visual_only"}}
+        ]}]})
+        self.run_quiet(verify.check_extracted, self.dir)
+        self.assertTrue(any("null/no-difference finding carries visual_only" in f for f in verify.FAILS))
+
+
+    def test_release_mode_fails_closed_without_fulltext_or_start_pmid(self):
+        self.write_json("extracted.json", {"hyp": "H5", "papers": [{"pmid": "99999", "findings": [
+            {"directness_class": 2, "description": "d", "quote": "Some verbatim quote.",
+             "direction": "supports", "source": "full_text", "location": "Fig 1A"}
+        ]}]})
+        self.run_quiet(verify.check_extracted, self.dir, fulltext_dir=None, release=True)
+        self.assertTrue(any("requires --fulltext" in f for f in verify.FAILS))
+        self.assertTrue(any("starting reference PMID 37777962 is absent" in f for f in verify.FAILS))
+
+
 if __name__ == "__main__":
     unittest.main()
