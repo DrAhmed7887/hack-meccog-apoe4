@@ -1,0 +1,681 @@
+{
+  "hyp": "H3",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
+  "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
+  "n_papers": 4,
+  "n_papers_with_findings": 4,
+  "n_findings": 21,
+  "papers": [
+    {
+      "pmid": "39419029",
+      "doi": "10.1016/j.immuni.2024.09.014",
+      "pmcid": "",
+      "year": "2024",
+      "journal": "Immunity",
+      "title": "Apolipoprotein E aggregation in microglia initiates Alzheimer's disease pathology by seeding β-amyloidosis.",
+      "abstract": "The seeded growth of pathogenic protein aggregates underlies the pathogenesis of Alzheimer's disease (AD), but how this pathological cascade is initiated is not fully understood. Sporadic AD is linked genetically to apolipoprotein E (APOE) and other genes expressed in microglia related to immune, lipid, and endocytic functions. We generated a transgenic knockin mouse expressing HaloTag-tagged APOE and optimized experimental protocols for the biochemical purification of APOE, which enabled us to identify fibrillary aggregates of APOE in mice with amyloid-β (Aβ) amyloidosis and in human AD brain autopsies. These APOE aggregates that stained positive for β sheet-binding dyes triggered Aβ amyloidosis within the endo-lysosomal system of microglia, in a process influenced by microglial lipid metabolism and the JAK/STAT signaling pathway. Taking these observations together, we propose a model for the onset of Aβ amyloidosis in AD, suggesting that the endocytic uptake and aggregation of APOE by microglia can initiate Aβ plaque formation.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In cell-free conformational and fibrillation assays comparing monomeric/tetrameric recombinant human APOE4 versus APOE3 incubated for 3 weeks at 37 C, rhAPOE4 lost alpha-helical coiled-coil structure (CD theta222/theta208 ratio declining from 1.068 to 0.839) and amplified Thioflavin T-positive beta-sheet aggregates by RT-QuIC, whereas rhAPOE3 maintained alpha-helicity (1.103 to 1.129) with no Thioflavin T fluorescence increase (and lipidation prevented cell-free aggregation of both isoforms, Fig S4G-S4H).",
+          "quote": "(E) Left: mean residue ellipticity measured by CD spectrometry before and after incubation (3 weeks) of monomeric/tetrameric rhAPOE3 and rhAPOE4. Right: chronological amplification of b sheet structure in rhAPOE3 and rhAPOE4 by RT-QuIC analysis. See also Figures S4F-S4H.",
+          "summary": "(Cell-free unlipidated human rhAPOE4 vs rhAPOE3, 3 weeks at 37 C) -> (rhAPOE4 undergoes alpha-to-beta-sheet fibrillar aggregation by CD and ThT RT-QuIC whereas rhAPOE3 does not)",
+          "direction": "supports",
+          "experimental_system": "cell-free monomeric/tetrameric recombinant human APOE4 vs APOE3 (500 ug/mL, 14.2 uM) incubated 3 weeks at 37 C; CD spectroscopy and Thioflavin T RT-QuIC (caveat: cell-free recombinant protein, not living human endo-lysosomes; lipidation blocks cell-free aggregation in Fig S4G-S4H)",
+          "relevance": 0.9,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "chronological amplification of b sheet structure in rhAPOE3 and rhAPOE4 by RT-QuIC analysis",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3E",
+          "source": "full_text"
+        },
+        {
+          "description": "When 3-week-preincubated recombinant human APOE4 (rhAPOE4 aggregates) or rhAPOE3 was injected into the prefrontal cortex of 2-month-old female 5xFAD mice (n = 4 individual mice per group), preincubated rhAPOE4 aggregates significantly elevated cortical MX04+ beta-sheet plaque load 2 months post-injection compared with contralateral PBS control (p < 0.01, paired Student's t test), whereas 3-week-preincubated rhAPOE3 failed to increase MX04+ plaques.",
+          "quote": "(G) Injection of 3-week-preincubated rhAPOE3 and 3-week-preincubated rhAPOE4 (rhAPOE4 aggregates) into the prefrontal cortex of 2-month-old female 5xFAD. Tile scan images show the injection area with MX04 (gray) and IBA1 (magenta) staining 2 months post-injection with the corresponding quantification of MX04+ aggregates in injected areas on the right. Scale bar: 100 mm. Datapoints represent individual mice (n = 4), **p < 0.01, Student’s t test, lines connecting the datapoints indicate the comparison to PBS-control-injected contralateral site. See also Figures S4I and S4J.",
+          "summary": "(3-week-preincubated rhAPOE4 aggregates vs rhAPOE3 injected in 5xFAD mouse cortex) -> (rhAPOE4 aggregates seed MX04+ beta-sheet plaques, p < 0.01, whereas preincubated rhAPOE3 does not)",
+          "direction": "supports",
+          "experimental_system": "2-month-old female 5xFAD AD-model mice (n = 4 individual mice per group) injected in prefrontal cortex with 3-week-preincubated rhAPOE4 aggregates vs 3-week-preincubated rhAPOE3, quantified 2 months post-injection vs contralateral PBS site (caveat: cell-free preincubation and familial AD mouse plaque seeding rather than non-AD human endo-lysosomes)",
+          "relevance": 0.86,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Injection of 3-week-preincubated rhAPOE3 and 3-week-preincubated rhAPOE4 (rhAPOE4 aggregates) into the prefrontal cortex of 2-month-old female 5xFAD",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "Datapoints represent individual mice (n = 4), **p < 0.01, Student’s t test",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "4",
+            "quote": "Datapoints represent individual mice (n = 4)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3G",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (out/pdfs/39419029.pdf, p. 7 Fig 3G): preincubated rhAPOE4 aggregates vs PBS in 5xFAD cortex (** p<0.01, Student's t test; rhAPOE3 vs PBS ns)."
+        },
+        {
+          "description": "In 3-month-old female humanized APOE knock-in mice on a 5xFAD background (n = 4 individual mice per genotype), 5xFAD APOE4 KI mice exhibited higher cortical and hippocampal MX04+ beta-sheet aggregate density and larger MX04+ plaque area than 5xFAD APOE3 KI, 5xFAD APOE WT, and 5xFAD ApoE KO mice.",
+          "quote": "Figure 3. Human APOE aggregates induce Ab pathology in 5xFAD (A) Tile scan images show cortex and hippocampus of 3-month-old female 5xFAD, 5xFAD ApoE KO, 5xFAD APOE3 KI, and 5xFAD APOE4 KI mice with MX04 (gray) and DRAQ5 (Nuc, blue) staining. Scale bar: 50 mm. Right: quantification of MX04+ aggregates and violin plot showing the numbers and size distribution of MX04+ aggregates. Datapoints represent individual mice (n = 4), *p < 0.05, ***p < 0.001, one-way ANOVA with Tukey’s post hoc test. See also Figures S4A and S4B.",
+          "summary": "(Humanized APOE4 KI vs APOE3 KI in 3-month 5xFAD mice) -> (increased cortical/hippocampal MX04+ beta-sheet aggregate number and area)",
+          "direction": "supports",
+          "experimental_system": "3-month-old female 5xFAD humanized APOE4 KI vs APOE3 KI, APOE WT, and ApoE KO mice (n = 4 individual mice per group; caveat: familial AD 5xFAD mouse model measuring total cortical/hippocampal MX04+ amyloid plaques rather than non-AD human endo-lysosomal APOE aggregation)",
+          "relevance": 0.8,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "quantification of MX04+ aggregates and violin plot showing the numbers and size distribution of MX04+ aggregates",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "4",
+            "quote": "Datapoints represent individual mice (n = 4)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3A",
+          "source": "full_text"
+        },
+        {
+          "description": "Sarkosyl-insoluble immunopurified APOE aggregates isolated from both APOE3/3 and APOE4/4 sporadic human AD autopsies significantly increased cortical MX04+ beta-sheet plaques when injected into 2-month-old male 5xFAD mice (n = 4 individual mice per group; p < 0.05 vs contralateral PBS control for both genotypes), demonstrating that human APOE3 can also form seeding-competent fibrillar aggregates in end-stage AD brain without showing APOE4-exclusive aggregation in this assay.",
+          "quote": "(B) Injection of immunopurified APOE aggregates from human AD brains (APOE3/3 and APOE4/4 patient-derived) into the prefrontal cortex of 2-month-old male 5xFAD mice. Tile scan images show the injection areas with MX04 (gray) and IBA1 (magenta) staining 2 months post-injection. Scale bar: 100 mm. Right: quantification of MX04+ aggregates in injected areas. Datapoints represent individual mice (n = 4), *p < 0.05, Student’s t test, lines connecting the datapoints indicate the comparison to PBS-control-injected contralateral site. See also Figure S4C.",
+          "summary": "(Human AD brain APOE3/3 and APOE4/4 immunopurified sarkosyl-insoluble APOE aggregates injected in 5xFAD mice) -> (both APOE3/3 and APOE4/4 aggregates seed MX04+ plaques vs PBS, p < 0.05 each)",
+          "direction": "neutral",
+          "experimental_system": "2-month-old male 5xFAD mice (n = 4 individual mice per group) injected with sarkosyl-insoluble APOE aggregates immunopurified from human AD patient brains (APOE3/3 and APOE4/4) vs contralateral PBS (caveat: aged human AD brain material and 5xFAD plaque seeding; boundary control showing both E3/3 and E4/4 form seeding-competent aggregates in end-stage AD)",
+          "relevance": 0.78,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Injection of immunopurified APOE aggregates from human AD brains (APOE3/3 and APOE4/4 patient-derived) into the prefrontal cortex of 2-month-old male 5xFAD mice",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "Datapoints represent individual mice (n = 4), *p < 0.05, Student’s t test",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "4",
+            "quote": "Datapoints represent individual mice (n = 4)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3B",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (out/pdfs/39419029.pdf, p. 7 Fig 3B): AD APOE3/3 and APOE4/4 brain-derived aggregates vs PBS in 5xFAD cortex (* p<0.05 each, Student's t test)."
+        },
+        {
+          "description": "In non-AD, non-aged human iPSC-derived microglia (control line A18944) and primary mouse microglia (n = 3 individual cultures per condition), treatment with the lysosomal degradation inhibitor Lys05 markedly increased intracellular MX04+ beta-sheet aggregates colocalizing with the endo-lysosomal marker CD68 inside IBA1+ microglia.",
+          "quote": "(D) Representative images showing MX04+ (gray) aggregates in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 50 mm) after lysosomal inhibitor treatment. CD68 (yellow) and IBA1 (magenta) were co-stained. Corresponding quantification of MX04+ aggregate numbers are shown on the right. Datapoints represent individual cultures (n = 3), *p < 0.05, ***p < 0.001, Student’s t test. See also Figure S6I.",
+          "summary": "(Lysosomal inhibitor Lys05 in non-AD human iPSC microglia and primary mouse microglia treated with APOE + Ab-42) -> (increased intracellular MX04+ beta-sheet aggregates in CD68+ endo-lysosomes)",
+          "direction": "supports",
+          "experimental_system": "non-AD, non-aged human iPSC-derived microglia (female control episomal iPSC line A18944, day 16 differentiation) and P2-P15 primary mouse microglia (n = 3 individual cultures per group), treated with lysosomal inhibitor Lys05 during exogenous recombinant mouse APOE + Ab-42 co-treatment, co-stained for CD68 and IBA1 (caveat: exogenous mouse APOE + Ab-42 assay without an APOE4 vs APOE3 comparison)",
+          "relevance": 0.92,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "MX04+ (gray) aggregates in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 50 mm) after lysosomal inhibitor treatment. CD68 (yellow) and IBA1 (magenta) were co-stained",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Datapoints represent individual cultures (n = 3)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5D",
+          "source": "full_text"
+        },
+        {
+          "description": "In non-AD, non-aged human iPSC-derived microglia (control line A18944) and primary mouse microglia (n = 3 individual cultures per condition), 3-day co-treatment with recombinant mouse APOE (100 ng/mL) and Ab-42 (2.5 ug/mL) induced intracellular MX04+ beta-sheet aggregates in IBA1+ microglia compared with Ab-42 alone.",
+          "quote": "(B) Representative images of MX04+ (gray) aggregates induced by APOE/Ab-42 co-treatment in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 25 mm) (IBA1+, magenta). Cells were incubated for 3 days with Ab-42 (2.5 mg/mL) in the presence/absence of recombinant mouse APOE (100 ng/mL). Right: quantification of MX04+ aggregates. Datapoints represent individual cultures (n = 3) analyzed for mean numbers of MX04+ aggregates, **p < 0.01, ***p < 0.001, Student’s t test. See also Figures S6B-S6G.",
+          "summary": "(Exogenous APOE + Ab-42 vs Ab-42 alone in non-AD human iPSC microglia and primary mouse microglia) -> (APOE-dependent induction of intracellular MX04+ beta-sheet aggregates)",
+          "direction": "supports",
+          "experimental_system": "non-AD, non-aged human iPSC-derived microglia (control episomal line A18944, day 16 differentiation) and P2-P15 primary mouse microglia (n = 3 individual cultures per group), 3-day incubation with Ab-42 (2.5 ug/mL) +/- recombinant mouse APOE (100 ng/mL) (caveat: exogenous mouse APOE + Ab-42, no human APOE4 vs APOE3 comparison)",
+          "relevance": 0.88,
+          "directness_class": 2,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "MX04+ (gray) aggregates induced by APOE/Ab-42 co-treatment in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 25 mm)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Datapoints represent individual cultures (n = 3)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5B",
+          "source": "full_text"
+        },
+        {
+          "description": "In wild-type mouse BV2 microglia treated with lysosomal degradation inhibitors (Lys05, bafilomycin, or leupeptin) and in TREM2 knockout BV2 microglia (n = 3 individual cultures per group), APOE/Ab-42-induced MX04+ beta-sheet aggregates colocalized with the lysosomal marker LAMP1 inside IBA1+ cells and significantly increased upon lysosomal impairment.",
+          "quote": "(C) Representative images showing MX04+ (gray) aggregates co-stained with LAMP1 (yellow) in wild-type BV2 cells treated with lysosomal inhibitors and in TREM2 knockout BV-2 cells. Both cells were stained with IBA1 (magenta). Corresponding quantification of MX04+ aggregate numbers are shown on the right. Scale bar: 10 mm; inlets, 2 mm. Datapoints represent individual cultures (n = 3), *p < 0.05, **p < 0.01, ***p < 0.001, one-way ANOVA with Tukey’s post hoc test. See also Figures S6H and S6J.",
+          "summary": "(Lysosomal inhibitors Lys05/bafilomycin/leupeptin or TREM2 KO in mouse BV2 microglia) -> (increased intracellular MX04+ beta-sheet aggregates colocalizing with LAMP1+ lysosomes)",
+          "direction": "supports",
+          "experimental_system": "wild-type and CRISPR TREM2-knockout mouse BV2 microglial cells (n = 3 individual cultures per condition) treated with exogenous mouse APOE + Ab-42 +/- lysosomal inhibitors (Lys05, bafilomycin, leupeptin), co-stained for LAMP1 and IBA1 (caveat: immortalized mouse BV2 cells with exogenous mAPOE + Ab-42, no human APOE4 vs APOE3 comparison)",
+          "relevance": 0.84,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "MX04+ (gray) aggregates co-stained with LAMP1 (yellow) in wild-type BV2 cells treated with lysosomal inhibitors and in TREM2 knockout BV-2 cells",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Datapoints represent individual cultures (n = 3)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5C",
+          "source": "full_text"
+        },
+        {
+          "description": "In 6-month-old male 5xFAD ApoE-Halo knock-in mice (n = 3 mice analyzed), high-resolution confocal 3D reconstruction directly localized endogenous APOE-Halo+ MX04+ beta-sheet aggregates inside CD68+ endo-lysosomes of IBA1+ microglia.",
+          "quote": "Figure 4. APOE-dependent Ab seeding requires microglia (A) Representative images (scale bar: 5 mm) and 3D reconstruction (scale bar: 2.5 mm) of APOE-Halo+ (yellow) MX04+ (gray) aggregates within IBA1+ (magenta) microglia of 6-month-old male 5xFAD ApoE-Halo mice. Intracellular localization of aggregates is shown with nuclear (Hoechst, blue) and CD68+ (cyan) labeling. See also Figure S5A. (B) Quantification of MX04+ aggregates colocalizing with APOE-Halo in 6-month-old male 5xFAD ApoE-Halo mice. Bar graph data represent mean numbers of IBA1+ cells ± SEM (3 mice analyzed). Pie chart shows the mean percentages of MX04+/ APOE-Halo+/ cells among total IBA1+ cells.",
+          "summary": "(Endogenous APOE-Halo in 6-month 5xFAD mice) -> (intracellular APOE-Halo+ MX04+ beta-sheet aggregates localized within CD68+ endo-lysosomes of IBA1+ microglia)",
+          "direction": "supports",
+          "experimental_system": "6-month-old male 5xFAD ApoE-Halo knock-in mice (n = 3 individual mice), Airyscan 3D reconstruction of endogenous mouse APOE-Halo, MX04, CD68, and IBA1 (caveat: familial AD 5xFAD mouse model with mouse APOE-Halo rather than non-AD human APOE4 vs APOE3 brain cells)",
+          "relevance": 0.87,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "3D reconstruction (scale bar: 2.5 mm) of APOE-Halo+ (yellow) MX04+ (gray) aggregates within IBA1+ (magenta) microglia of 6-month-old male 5xFAD ApoE-Halo mice. Intracellular localization of aggregates is shown with nuclear (Hoechst, blue) and CD68+ (cyan) labeling",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4A,B",
+          "source": "full_text"
+        },
+        {
+          "description": "In mouse BV2 microglia (n = 3 individual cultures per condition), 72 h incubation with POPC/cholesterol-lipidated mouse APOE plus Ab-42 generated significantly more intracellular MX04+ beta-sheet aggregates in IBA1+ cells than unlipidated mouse APOE plus Ab-42 (p < 0.01, Student's t test), supporting enhanced endocytic uptake and intracellular delipidation-driven aggregation in microglia.",
+          "quote": "Figure 7. Uptake of lipidated APOE particles into microglia enhances MX04+ aggregate formation (A) Representative images of MX04+ (gray) aggregates in IBA1+ (magenta) BV2 cells 72 h after treatment with either POPC/cholesterol-lipidated mouse APOE + Ab-42 or unlipidated mouse APOE + Ab-42 with corresponding quantification on the right. Scale bar: 20 mm. Datapoints represent individual cultures (n = 3) analyzed for mean numbers of MX04+ aggregates, **p < 0.01, Student’s t test. See also Figures S7A-S7C.",
+          "summary": "(POPC/cholesterol-lipidated vs unlipidated mouse APOE + Ab-42 in BV2 microglia) -> (significantly increased intracellular MX04+ beta-sheet aggregate formation, p < 0.01)",
+          "direction": "supports",
+          "experimental_system": "mouse BV2 microglial cells (n = 3 individual cultures per condition), 72 h treatment with POPC/cholesterol-lipidated vs unlipidated recombinant mouse APOE + Ab-42 (caveat: immortalized mouse BV2 line with exogenous mouse APOE + Ab-42, no human APOE4 vs APOE3 comparison in Fig 7A; note Fig S7G-S7I reports lipidated human APOE4 > APOE3 in primary mouse microglia)",
+          "relevance": 0.83,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Uptake of lipidated APOE particles into microglia enhances MX04+ aggregate formation",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "Datapoints represent individual cultures (n = 3) analyzed for mean numbers of MX04+ aggregates, **p < 0.01, Student’s t test",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Datapoints represent individual cultures (n = 3)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 7A",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (out/pdfs/39419029.pdf, p. 15 Fig 7A): POPC/cholesterol-lipidated mAPOE + Abeta42 vs unlipidated mAPOE + Abeta42 in BV2 microglia (** p<0.01, Student's t test)."
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "local_pdf",
+        "chars": 151683
+      }
+    },
+    {
+      "pmid": "31641056",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "pmcid": "PMC6880458",
+      "year": "2019",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+      "abstract": "The APOE ε4 allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD). ApoE protein aggregation plays a central role in AD pathology, including the accumulation of β-amyloid (Aβ). Lipid-poor ApoE4 protein is prone to aggregate and lipidating ApoE4 protects it from aggregation. The mechanisms regulating ApoE4 aggregation in vivo are surprisingly not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). ABCA1 recycling and degradation is regulated by ADP-ribosylation factor 6 (ARF6). We found that ApoE4 promoted greater expression of ARF6 compared with ApoE3, trapping ABCA1 in late-endosomes and impairing its recycling to the cell membrane. This was associated with lower ABCA1-mediated cholesterol efflux activity, a greater percentage of lipid-free ApoE particles, and lower Aβ degradation capacity. Human CSF from APOE ε4/ε4 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from APOE ε3/ε3 carriers. Enhancing ABCA1 activity rescued impaired Aβ degradation in ApoE4-treated cells and reduced both ApoE and ABCA1 aggregation in the hippocampus of male ApoE4-targeted replacement mice. Together, our data demonstrate that aggregated and lipid-poor ApoE4 increases ABCA1 aggregation and decreases ABCA1 cell membrane recycling. Enhancing ABCA1 activity to reduce ApoE and ABCA1 aggregation is a potential therapeutic strategy for the prevention of ApoE4 aggregation-driven pathology.SIGNIFICANCE STATEMENT ApoE protein plays a key role in the formation of amyloid plaques, a hallmark of Alzheimer's disease (AD). ApoE4 is more aggregated and hypolipidated compared with ApoE3, but whether enhancing ApoE lipidation in vivo can reverse ApoE aggregation is not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). In this study, we demonstrated that the greater propensity of lipid-poor ApoE4 to aggregate decreased ABCA1 membrane recycling and its ability to lipidate ApoE. Importantly, enhancing ABCA1 activity to lipidate ApoE reduced ApoE and ABCA1 aggregation. This work provides critical insights into the interactions among ABCA1, ApoE lipidation and aggregation, and underscores the promise of stabilizing ABCA1 activity to prevent ApoE-driven aggregation pathology.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In primary astrocytes from non-AD ApoE-targeted replacement mice, the relative amounts of aggregated (GnHCl-soluble) ApoE and ABCA1 were significantly higher in ApoE4 astrocytes than in ApoE3 astrocytes.",
+          "quote": "The relative amount of aggregated ABCA1 and ApoE were significantly increased in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig. 4D,E).",
+          "summary": "(APOE4 vs APOE3 primary astrocytes) -> (significantly increased intracellular aggregated ApoE and ABCA1 in GnHCl fraction)",
+          "direction": "supports",
+          "experimental_system": "primary astrocytes from human APOE4-TR vs APOE3-TR mice (non-AD, young; caveat: murine astrocytes expressing human APOE, whole-cell GnHCl vs RIPA fractionation rather than isolated endo-lysosomes)",
+          "relevance": 0.94,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~2.7x",
+            "quote": "ApoE4 binds with ABCA1 and causes ABCA1 aggregation.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "**p < 0.01; ***p < 0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "three independent experiments",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4D,E",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig4.jpg, panel E): primary astrocytes aggregated ApoE ~2.7x (** p<0.01) & aggregated ABCA1 ~3.6x (** p<0.01) in E4 vs E3."
+        },
+        {
+          "description": "In hippocampal homogenates from non-AD male ApoE-TR mice, the relative amounts of aggregated ApoE and ABCA1 were significantly greater in ApoE4-TR mice (n=8) than in ApoE3-TR mice (n=6).",
+          "quote": "In agreement, the relative amounts of aggregated ABCA1 and ApoE were greater in hippocampal homogenates of male ApoE4-TR mice (n = 8) compared with ApoE3-TR mice (n = 6) (Fig. 4F,G).",
+          "summary": "(APOE4-TR vs APOE3-TR non-AD mouse hippocampus) -> (greater aggregated ApoE and ABCA1 in GnHCl fraction)",
+          "direction": "supports",
+          "experimental_system": "hippocampal homogenates from non-AD male human APOE4-TR (n=8) vs APOE3-TR (n=6) mice (caveat: murine brain homogenate, not isolated endo-lysosomes or human cells)",
+          "relevance": 0.88,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~1.9x",
+            "quote": "F, RIPA and GnHCl fraction from the hippocampus of ApoE3-TR (n = 6) and ApoE4-TR (n = 8) mice were collected and ABCA1 and ApoE proteins were detected by Western blot.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "0.01",
+            "quote": "F, RIPA and GnHCl fraction from the hippocampus of ApoE3-TR (n = 6) and ApoE4-TR (n = 8) mice were collected and ABCA1 and ApoE proteins were detected by Western blot.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "8",
+            "quote": "hippocampal homogenates of male ApoE4-TR mice (n = 8) compared with ApoE3-TR mice (n = 6)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4F,G",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig4.jpg, panel G): E4-TR vs E3-TR hippocampus aggregated ApoE ~1.9x (plot prints exact p=0.01); separate ABCA1 bar is ~2.5x (** p<0.01)."
+        },
+        {
+          "description": "Human CSF from non-demented APOE e4/e4 carriers (n=5) contained a 2.5-fold greater percentage of aggregated ApoE protein compared with age- and sex-matched APOE e3/e3 carriers (n=6).",
+          "quote": "We then examined ApoE protein aggregation in human CSF from age and sex matched APOE ε3/ε3 (n = 6) and ε4/ε4 (n = 5) carriers. The results revealed greater percentage of aggregated ApoE protein in CSF of ε4/ε4 carriers (2.5-fold increased) compared with ε3/ε3 carriers (Fig. 4J,K).",
+          "summary": "(Non-demented human APOE4/4 vs APOE3/3 CSF) -> (2.5-fold increased percentage of aggregated ApoE protein)",
+          "direction": "supports",
+          "experimental_system": "human CSF from cognitively normal non-demented APOE e4/e4 (n=5) vs e3/e3 (n=6) carriers (caveat: extracellular CSF rather than intracellular endo-lysosomes)",
+          "relevance": 0.86,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "2.5x",
+            "quote": "greater percentage of aggregated ApoE protein in CSF of ε4/ε4 carriers (2.5-fold increased) compared with ε3/ε3 carriers",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "**p < 0.01; ***p < 0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "5",
+            "quote": "human CSF from age and sex matched APOE ε3/ε3 (n = 6) and ε4/ε4 (n = 5) carriers",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4J,K",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig4.jpg, panel K): human CSF E4/E4 vs E3/E3 aggregated ApoE ~2.5x (*** p<0.001)."
+        },
+        {
+          "description": "When recombinant ApoE4 and ApoE3 were incubated ex vivo in RIPA buffer for 4 h at 37 C without cells or acidic pH, the higher aggregation of rApoE4 over rApoE3 did not reach statistical significance (p = 0.2).",
+          "quote": "rApoE4 protein formed more aggregates than rApoE3 protein when incubated ex vivo for 4 h at 37°C, although the observed increase in ApoE4 aggregation were not statistically significant (p = 0.2; Fig. 4H,I).",
+          "summary": "(Ex vivo recombinant ApoE4 vs ApoE3 at 37 C for 4 h in RIPA buffer) -> (non-significant difference in aggregation, p = 0.2)",
+          "direction": "neutral",
+          "experimental_system": "cell-free recombinant human ApoE4 vs ApoE3 (10 ug) incubated in RIPA buffer at 37 C for 4 h (null finding outside cellular/acidic compartment)",
+          "relevance": 0.78,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "rApoE4 protein formed more aggregates than rApoE3 protein when incubated ex vivo for 4 h at 37°C, although the observed increase in ApoE4 aggregation were not statistically significant",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "0.2",
+            "quote": "not statistically significant (p = 0.2; Fig. 4H,I).",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "three independent experiments",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4H,I",
+          "source": "full_text"
+        },
+        {
+          "description": "Enhancing ABCA1 activity with the agonist peptide CS-6253 in 4-month-old male ApoE4-TR mice reduced hippocampal ApoE aggregates by 53% and ABCA1 aggregates by 47% without altering soluble levels.",
+          "quote": "Similarly, hippocampal homogenates from 4 months old male ApoE4-TR mice treated with CS-6253 had lower relative amounts of ABCA1 and ApoE in aggregates (47% lower ABCA1, and 53% less ApoE) than ApoE4-TR mice control (Fig. 8C-E).",
+          "summary": "(ABCA1 agonist CS-6253 in 4-month-old ApoE4-TR mice) -> (53% less aggregated ApoE and 47% lower aggregated ABCA1 in hippocampus)",
+          "direction": "supports",
+          "experimental_system": "4-month-old non-AD male APOE4-TR mice treated with CS-6253 (n=6) vs vehicle (n=8) for 6 weeks (caveat: mouse hippocampus, no APOE3 comparison in this panel)",
+          "relevance": 0.8,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "53%",
+            "quote": "lower relative amounts of ABCA1 and ApoE in aggregates (47% lower ABCA1, and 53% less ApoE) than ApoE4-TR mice control",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "**p < 0.01.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 8C-E",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig8.jpg, panels D-E): CS-6253 reduces hippocampal aggregated ApoE (~60%/53%, ** p<0.01) and ABCA1 (~47%, plot prints p=0.02)."
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 65353
+      }
+    },
+    {
+      "pmid": "12393895",
+      "doi": "10.1074/jbc.m204898200",
+      "pmcid": "",
+      "year": "2002",
+      "journal": "The Journal of biological chemistry",
+      "title": "Apolipoprotein E4 forms a molten globule. A potential basis for its association with disease.",
+      "abstract": "The amino-terminal domain of apolipoprotein (apo) E4 is less susceptible to chemical and thermal denaturation than the apoE3 and apoE2 domains. We compared the urea denaturation curves of the 22-kDa amino-terminal domains of the apoE isoforms at pH 7.4 and 4.0. At pH 7.4, apoE3 and apoE4 reflected an apparent two-state denaturation. The midpoints of denaturation were 5.2 and 4.3 m urea, respectively. At pH 4.0, a pH value known to stabilize folding intermediates, apoE4 and apoE3 displayed the same order of denaturation but with distinct plateaus, suggesting the presence of a stable folding intermediate. In contrast, apoE2 proved the most stable and lacked the distinct plateau observed with the other two isoforms and could be fitted to a two-state unfolding model. Analysis of the curves with a three-state unfolding model (native, intermediate, and unfolded) showed that the apoE4 folding intermediate reached its maximal concentration ( approximately 90% of the mixture) at 3.75 m, whereas the apoE3 intermediate was maximal at 4.75 m ( approximately 80%). These results are consistent with apoE4 being more susceptible to unfolding than apoE3 and apoE2 and more prone to form a stable folding intermediate. The structure of the apoE4 folding intermediate at pH 4.0 in 3.75 m urea was characterized using pepsin proteolysis, Fourier transform infrared spectroscopy, and dynamic light scattering. From these studies, we conclude that the apoE4 folding intermediate is a single molecule with the characteristics of a molten globule. We propose a model of the apoE4 molten globule in which the four-helix bundle of the amino-terminal domain is partially opened, generating a slightly elongated structure and exposing the hydrophobic core. Since molten globules have been implicated in both normal and abnormal physiological function, the differential abilities of the apoE isoforms to form a molten globule may contribute to the isoform-specific effects of apoE in disease.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "At acidic pH 4.0 mimicking endo-lysosomal acidity, the 22-kDa N-terminal domain of apoE4 formed a stable folding intermediate peaking at ~90% of the mixture at 3.75 M urea, compared with ~80% at 4.75 M urea for apoE3 and no distinct plateau for apoE2.",
+          "quote": "Analysis of the curves with a three-state unfolding model (native, intermediate, and unfolded) showed that the apoE4 folding intermediate reached its maximal concentration ( approximately 90% of the mixture) at 3.75 m, whereas the apoE3 intermediate was maximal at 4.75 m ( approximately 80%).",
+          "summary": "(APOE4 vs APOE3 N-terminal domain at acidic pH 4.0) -> (higher and earlier accumulation of stable molten-globule folding intermediate: ~90% at 3.75 M vs ~80% at 4.75 M urea)",
+          "direction": "neutral",
+          "experimental_system": "cell-free purified human 22-kDa apoE4, apoE3, and apoE2 N-terminal domains in urea denaturation at pH 4.0 (caveat: biochemical in vitro system, not intact human brain cells)",
+          "relevance": 0.88,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "apoE4 folding intermediate reached its maximal concentration ( approximately 90% of the mixture) at 3.75 m, whereas the apoE3 intermediate was maximal at 4.75 m ( approximately 80%).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Abstract",
+          "source": "abstract"
+        },
+        {
+          "description": "At physiological pH 7.4, the apoE4 22-kDa N-terminal domain exhibited lower conformational stability than apoE3, with urea denaturation midpoints of 4.3 M versus 5.2 M.",
+          "quote": "At pH 7.4, apoE3 and apoE4 reflected an apparent two-state denaturation. The midpoints of denaturation were 5.2 and 4.3 m urea, respectively.",
+          "summary": "(APOE4 vs APOE3 N-terminal domain at pH 7.4) -> (lower denaturation midpoint: 4.3 M vs 5.2 M urea, indicating reduced conformational stability)",
+          "direction": "neutral",
+          "experimental_system": "cell-free purified human 22-kDa apoE4 and apoE3 N-terminal domains at pH 7.4 (caveat: biochemical in vitro assay)",
+          "relevance": 0.72,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "The midpoints of denaturation were 5.2 and 4.3 m urea, respectively.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Abstract",
+          "source": "abstract"
+        },
+        {
+          "description": "Pepsin proteolysis, FTIR, and dynamic light scattering at pH 4.0 showed the apoE4 folding intermediate is a monomeric molten globule rather than an oligomeric aggregate, exposing its hydrophobic core.",
+          "quote": "From these studies, we conclude that the apoE4 folding intermediate is a single molecule with the characteristics of a molten globule.",
+          "summary": "(APOE4 N-terminal domain at pH 4.0 in 3.75 M urea) -> (monomeric molten globule intermediate exposing hydrophobic core, precursor to aggregation rather than aggregate itself)",
+          "direction": "neutral",
+          "experimental_system": "cell-free purified human 22-kDa apoE4 N-terminal domain at pH 4.0 in 3.75 M urea (pepsin proteolysis, FTIR, dynamic light scattering)",
+          "relevance": 0.7,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "the apoE4 folding intermediate is a single molecule with the characteristics of a molten globule",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Abstract",
+          "source": "abstract"
+        }
+      ],
+      "source": "abstract",
+      "fulltext": {
+        "status": "unavailable",
+        "route": null
+      }
+    },
+    {
+      "pmid": "16890957",
+      "doi": "10.1016/j.jmb.2006.06.080",
+      "pmcid": "",
+      "year": "2006",
+      "journal": "Journal of molecular biology",
+      "title": "Amino-terminal domain stability mediates apolipoprotein E aggregation into neurotoxic fibrils.",
+      "abstract": "The three isoforms of apolipoprotein (apo) E are strongly associated with different risks for Alzheimer's disease: apoE4>apoE3>apoE2. Here, we show at physiological salt concentrations and pH that native tetramers of apoE form soluble aggregates in vitro that bind the amyloid dyes thioflavin T and Congo red. However, unlike classic amyloid fibrils, the aggregates adopt an irregular protofilament-like morphology and are seemingly highly alpha-helical. The aggregates formed at substantially different rates (apoE4>apoE3>apoE2) and were significantly more toxic to cultured neuronal cells than the tetramer. Since the three isoforms have large differences in conformational stability that can influence aggregation and amyloid pathways, we tested the effects of mutations that increased or decreased stability. Decreasing the conformational stability of the amino-terminal domain of apoE increased aggregation rates and vice versa. Our findings provide a new perspective for an isoform-specific pathogenic role for apoE aggregation in which differences in the conformational stability of the amino-terminal domain mediate neurodegeneration.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "Upon incubation of purified recombinant human apoE tetramers at 37 C, thioflavin T-reactive fibrillar aggregates formed in the isoform order apoE4 > apoE3 > apoE2.",
+          "quote": "37 oC (Figure 5). Thioflavin T-reactive material formed in the order, apoE4 > apoE3 > apoE2, consistent with the results of the",
+          "summary": "(Purified human APOE4 vs APOE3 vs APOE2 tetramers at 37 C) -> (faster formation of thioflavin T-reactive fibrillar aggregates: apoE4 > apoE3 > apoE2)",
+          "direction": "supports",
+          "experimental_system": "cell-free purified lipid-free recombinant human apoE4, apoE3, and apoE2 tetramers incubated at 37 C in physiological pH buffer (caveat: cell-free biochemical assay at pH 7.4/7.8, not intact endo-lysosomes)",
+          "relevance": 0.88,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Thioflavin T-reactive material formed in the order, apoE4 > apoE3 > apoE2",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5 (single panel)",
+          "source": "full_text"
+        },
+        {
+          "description": "Overnight preincubation of purified apoE tetramers (0.3 mg/ml) at 37 C aggregated approximately 90% of apoE4 compared with only 10% of apoE3 and 5% of apoE2.",
+          "quote": "resulted in the aggregation of about 5% of apoE2, 10% of apoE3 and 90% of apoE4. For all isoforms, pre-incubated apoE was",
+          "summary": "(Overnight incubation at 37 C of APOE4 vs APOE3 vs APOE2) -> (90% aggregation of apoE4 vs 10% of apoE3 and 5% of apoE2)",
+          "direction": "supports",
+          "experimental_system": "cell-free purified recombinant human apoE4, apoE3, and apoE2 tetramers (0.3 mg/ml) preincubated overnight at 37 C (caveat: cell-free assay, not endo-lysosomes)",
+          "relevance": 0.9,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "90%",
+            "quote": "resulted in the aggregation of about 5% of apoE2, 10% of apoE3 and 90% of apoE4.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "RESULTS",
+          "source": "full_text"
+        },
+        {
+          "description": "By gel filtration chromatography at 37 C, apoE4 tetramers mostly eluted in the void volume as high-molecular-mass oligomers by 4 h, whereas most apoE3 and apoE2 remained tetrameric even after 24 h.",
+          "quote": "37 oC, most of the apoE2 or apoE3 remained tetrameric (Figure 1c). The rates of aggregation were also slower at lower protein",
+          "summary": "(APOE4 vs APOE3/APOE2 tetramers at 37 C) -> (apoE4 aggregates within 4 h while most apoE3 and apoE2 remain tetrameric after 24 h)",
+          "direction": "supports",
+          "experimental_system": "cell-free purified recombinant human apoE4, apoE3, and apoE2 tetramers in physiological buffer analyzed by gel filtration chromatography (caveat: cell-free assay)",
+          "relevance": 0.85,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "most of the apoE2 or apoE3 remained tetrameric",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1C",
+          "source": "full_text"
+        },
+        {
+          "description": "Disrupting apoE4 domain interaction with E255A did not alter apoE4 aggregation, whereas the R61T mutation (which stabilizes the N-terminal domain) conferred greater resistance to aggregation, implicating N-terminal conformational instability rather than domain interaction.",
+          "quote": "R61T mutation resulted in greater resistance to aggregation (Figure 7b). Because both mutants disrupt domain interaction yet",
+          "summary": "(Stabilizing N-terminal domain via R61T in apoE4 vs E255A) -> (increased resistance to apoE4 aggregation, implicating N-terminal instability)",
+          "direction": "supports",
+          "experimental_system": "cell-free purified recombinant human R61T-apoE4 and E255A-apoE4 mutants analyzed by gel filtration chromatography (caveat: cell-free biochemical assay)",
+          "relevance": 0.78,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "R61T mutation resulted in greater resistance to aggregation",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 7B",
+          "source": "full_text"
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 54742
+      }
+    }
+  ]
+}

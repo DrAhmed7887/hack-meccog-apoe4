@@ -1,25 +1,11 @@
 {
-  "checked_at": "2026-11-27T00:38:35Z",
+  "checked_at": "2026-12-25T21:20:07Z",
   "mode": "live_pubmed_epmc",
-  "n_papers": 11,
-  "n_verified": 11,
+  "n_papers": 8,
+  "n_verified": 8,
   "n_failed": 0,
   "verified_all": true,
   "papers": [
-    {
-      "pmid": "31641056",
-      "doi": "10.1523/JNEUROSCI.1400-19.2019",
-      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
-      "pmid_valid_format": true,
-      "doi_valid_format": true,
-      "cache_match": true,
-      "pubmed_exists": true,
-      "pubmed_doi_match": true,
-      "epmc_exists": true,
-      "epmc_doi_match": true,
-      "verified": true,
-      "errors": []
-    },
     {
       "pmid": "29946028",
       "doi": "10.1073/pnas.1801612115",
@@ -77,34 +63,6 @@
       "errors": []
     },
     {
-      "pmid": "23132858",
-      "doi": "10.1074/jbc.M112.420224",
-      "title": "Differential regulation of amyloid-β endocytic trafficking and lysosomal degradation by apolipoprotein E isoforms.",
-      "pmid_valid_format": true,
-      "doi_valid_format": true,
-      "cache_match": true,
-      "pubmed_exists": true,
-      "pubmed_doi_match": true,
-      "epmc_exists": true,
-      "epmc_doi_match": true,
-      "verified": true,
-      "errors": []
-    },
-    {
-      "pmid": "31796678",
-      "doi": "10.3233/JAD-190914",
-      "title": "Carnosic Acid Reverses the Inhibition of ApoE4 on Cell Surface Level of ApoER2 and Reelin Signaling Pathway.",
-      "pmid_valid_format": true,
-      "doi_valid_format": true,
-      "cache_match": true,
-      "pubmed_exists": true,
-      "pubmed_doi_match": true,
-      "epmc_exists": true,
-      "epmc_doi_match": true,
-      "verified": true,
-      "errors": []
-    },
-    {
       "pmid": "38217595",
       "doi": "10.3233/JAD-230514",
       "title": "The Role of Impaired Receptor Trafficking in Mediating the Pathological Effects of APOE4 in Alzheimer's Disease.",
@@ -119,9 +77,9 @@
       "errors": []
     },
     {
-      "pmid": "39532095",
-      "doi": "10.1016/j.cell.2024.10.027",
-      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "pmid": "31641056",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
       "pmid_valid_format": true,
       "doi_valid_format": true,
       "cache_match": true,
@@ -133,9 +91,9 @@
       "errors": []
     },
     {
-      "pmid": "39901180",
-      "doi": "10.1186/s13024-025-00802-7",
-      "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+      "pmid": "28957663",
+      "doi": "10.1016/j.neuron.2017.09.003",
+      "title": "Apolipoprotein E4 Impairs Neuronal Insulin Signaling by Trapping Insulin Receptor in the Endosomes.",
       "pmid_valid_format": true,
       "doi_valid_format": true,
       "cache_match": true,
@@ -147,9 +105,9 @@
       "errors": []
     },
     {
-      "pmid": "35235798",
-      "doi": "10.1016/j.celrep.2022.110435",
-      "title": "Isoform- and cell-state-specific lipidation of ApoE in astrocytes.",
+      "pmid": "33027662",
+      "doi": "10.1016/j.celrep.2020.108224",
+      "title": "PICALM Rescues Endocytic Defects Caused by the Alzheimer's Disease Risk Factor APOE4.",
       "pmid_valid_format": true,
       "doi_valid_format": true,
       "cache_match": true,

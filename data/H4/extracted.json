@@ -1,0 +1,816 @@
+{
+  "hyp": "H4",
+  "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
+  "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
+  "n_papers": 6,
+  "n_papers_with_findings": 6,
+  "n_findings": 24,
+  "papers": [
+    {
+      "pmid": "30375977",
+      "doi": "10.7554/elife.40048",
+      "pmcid": "PMC6261251",
+      "year": "2018",
+      "journal": "eLife",
+      "title": "Reversal of ApoE4-induced recycling block as a novel prevention approach for Alzheimer's disease.",
+      "abstract": "ApoE4 genotype is the most prevalent and also clinically most important risk factor for late-onset Alzheimer's disease (AD). Available evidence suggests that the root cause for this increased risk is a trafficking defect at the level of the early endosome. ApoE4 differs from the most common ApoE3 isoform by a single amino acid that increases its isoelectric point and promotes unfolding of ApoE4 upon endosomal vesicle acidification. We found that pharmacological and genetic inhibition of NHE6, the primary proton leak channel in the early endosome, in rodents completely reverses the ApoE4-induced recycling block of the ApoE receptor Apoer2/Lrp8 and the AMPA- and NMDA-type glutamate receptors that are regulated by, and co-endocytosed in a complex with, Apoer2. Moreover, NHE6 inhibition restores the Reelin-mediated modulation of excitatory synapses that is impaired by ApoE4. Our findings suggest a novel potential approach for the prevention of late-onset AD.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In primary rat cortical neurons after Reelin-induced endocytosis, Apoer2 recycled rapidly in the presence of ApoE3, whereas its cell-surface reappearance was greatly delayed in the presence of ApoE4.",
+          "quote": "While Apoer2 quickly recycled in the presence of ApoE3, its reappearance on the cell surface was greatly delayed in the presence of ApoE4 (Figure 2B,C).",
+          "summary": "(APOE4 vs APOE3 in Reelin-stimulated primary cortical neurons) -> (greatly delayed Apoer2 recycling to the plasma membrane)",
+          "direction": "supports",
+          "experimental_system": "primary rat cortical neurons treated with naturally secreted recombinant human ApoE3 or ApoE4 and Reelin (caveat: rat neurons with exogenous ApoE, not human brain cells)",
+          "relevance": 0.96,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "its reappearance on the cell surface was greatly delayed in the presence of ApoE4",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ± SEM from three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2B,C",
+          "source": "full_text"
+        },
+        {
+          "description": "Co-immunoprecipitation of primary rat cortical neuron lysates demonstrated prolonged intracellular retention of ApoE4 compared with ApoE3 bound to Apoer2-containing compartments.",
+          "quote": "The delayed recycling of Apoer2 was also apparent by the prolonged retention of cell-derived ApoE4 compared to cell-derived ApoE3 in Apoer2-containing intracellular compartments as shown by co-immunoprecipitation of neuronal lysates (Figure 2D,E).",
+          "summary": "(APOE4 vs APOE3 in primary cortical neurons) -> (prolonged intracellular retention of ApoE4 complexed with Apoer2)",
+          "direction": "supports",
+          "experimental_system": "primary rat cortical neurons treated with cell-derived human ApoE3 or ApoE4, anti-Apoer2 co-IP (caveat: rat neurons, exogenous ApoE)",
+          "relevance": 0.98,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~58%",
+            "quote": "The delayed recycling of Apoer2 was also apparent by the prolonged retention of cell-derived ApoE4 compared to cell-derived ApoE3 in Apoer2-containing intracellular compartments as shown by co-immunoprecipitation of neuronal lysates (Figure 2D,E).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ± SEM from three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2D,E",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (30375977_fig2.jpg, panel E): ApoE4-Apoer2 intracellular co-IP retention elevated vs ApoE3 (** p<0.01, ~58% higher)."
+        },
+        {
+          "description": "In solid-phase co-immunoprecipitation binding assays, naturally secreted ApoE3 and ApoE4 bound the Apoer2 ectodomain with similar high affinity, whereas ApoE2 binding was poor, indicating that neutral-pH receptor binding affinity itself is not higher for ApoE4 than ApoE3.",
+          "quote": "ApoE3 and ApoE4 bind Apoer2 with similar affinity, whereas ApoE2 binding to Apoer2 is poor.",
+          "summary": "(APOE4 vs APOE3 solid-phase binding to Apoer2-Fc) -> (similar binding affinity at neutral pH, contradicting constitutively tighter initial binding)",
+          "direction": "contradicts",
+          "experimental_system": "cell-free solid-phase co-IP of Apoer2-Fc with naturally secreted human ApoE2, ApoE3, and ApoE4 particles",
+          "relevance": 0.9,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "ApoE3 and ApoE4 bind Apoer2 with similar affinity, whereas ApoE2 binding to Apoer2 is poor.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1A,B",
+          "source": "full_text"
+        },
+        {
+          "description": "In the same Reelin-stimulated primary rat cortical neurons, ApoE4 did not significantly alter cell-surface levels of insulin receptor (IR), transferrin receptor (TfR), Lrp1, or Ldlr compared with ApoE3, showing receptor selectivity.",
+          "quote": "By contrast, other endocytic cell surface receptors that do not bind ApoE, such as the insulin receptor (IR) or the transferrin receptor (TfR), or that do not interact with Reelin and therefore do not undergo ligand-induced endocytosis (low-density lipoprotein receptor-related protein 1 (Lrp1) and low-density lipoprotein receptor (Ldlr)), were not significantly affected by the presence of ApoE (Figure 2B,C).",
+          "summary": "(APOE4 vs APOE3 in primary rat cortical neurons) -> (no significant reduction in surface IR, TfR, Lrp1, or Ldlr)",
+          "direction": "neutral",
+          "experimental_system": "primary rat cortical neurons treated with human ApoE3 or ApoE4 and Reelin, surface biotinylation",
+          "relevance": 0.85,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "were not significantly affected by the presence of ApoE",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ± SEM from three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2B,C",
+          "source": "full_text"
+        },
+        {
+          "description": "Targeting endosomal NHE6 (but not NHE1, 5, 7, 8, or 9) with three distinct shRNAs to lower endosomal pH completely restored plasma membrane Apoer2 recycling in the presence of ApoE4.",
+          "quote": "Figure 5A-D shows that of all NHEs (1 and 5 through 9) that were targeted by shRNA inhibition, only NHE6-specific shRNAs were able to completely restore Apoer2 expression at the plasma membrane in the presence of ApoE4 (Figure 5A, lane 6, 5C, lanes 8, 10, 12, and quantified in Panels B and D).",
+          "summary": "(NHE6 shRNA knockdown lowering early endosomal pH in ApoE4-treated neurons) -> (complete restoration of Apoer2 plasma membrane recycling)",
+          "direction": "supports",
+          "experimental_system": "primary rat cortical neurons transduced with lentiviral shRNAs against NHE1/5-9 and treated with human ApoE4 + Reelin",
+          "relevance": 0.88,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~73%",
+            "quote": "Figure 5A-D shows that of all NHEs (1 and 5 through 9) that were targeted by shRNA inhibition, only NHE6-specific shRNAs were able to completely restore Apoer2 expression at the plasma membrane in the presence of ApoE4 (Figure 5A, lane 6, 5C, lanes 8, 10, 12, and quantified in Panels B and D).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "***p<0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ±SEM of three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5A-D",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (30375977_fig5.jpg, panels B & D): E4+R vs C+R ~73% reduction (*** p<0.001), restored to control (ns vs C+R) by shNHE6 a/b/c."
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 67980
+      }
+    },
+    {
+      "pmid": "20547867",
+      "doi": "10.1073/pnas.0914984107",
+      "pmcid": "PMC2900641",
+      "year": "2010",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "ApoE4 reduces glutamate receptor function and synaptic plasticity by selectively impairing ApoE receptor recycling.",
+      "abstract": "Apolipoprotein E (ApoE) genotype is a powerful genetic modifier of Alzheimer's disease (AD). The ApoE4 isoform significantly reduces the mean age-of-onset of dementia through unknown mechanisms. Here, we show that ApoE4 selectively impairs synaptic plasticity and NMDA receptor phosphorylation by Reelin, a regulator of brain development and modulator of synaptic strength. ApoE4 reduces neuronal surface expression of Apoer2, a dual function receptor for ApoE and for Reelin, as well as NMDA and AMPA receptors by sequestration in intracellular compartments, thereby critically reducing the ability of Reelin to enhance synaptic glutamate receptor activity. As a result, the ability of Reelin to prevent LTP suppression by extracts from AD-afflicted human brains in hippocampal slices from knockin mice expressing the human ApoE4 isoform is severely impaired. These findings show an isoform-specific role of ApoE in the localization and intracellular trafficking of lipoprotein and glutamate receptors and thereby reveal an alternative mechanism by which ApoE4 may accelerate onset of dementia and neuronal degeneration by differentially impairing the maintenance of synaptic stability.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In pulse-chase experiments in primary mouse embryonic cortical neurons, ApoE4 release into the culture medium was markedly delayed and substantially more ApoE4 was retained intracellularly at 30–120 min compared with ApoE3 and ApoE2.",
+          "quote": "Consistent with the earlier reports, ApoE4 release into the culture medium (lanes 4, 8, and 12) during the chase period was markedly delayed compared with ApoE2 (lanes 2, 6, and 10) and ApoE3 (lanes 3, 7, and 11). Substantially more ApoE4 was retained in intracellular compartments at all time points, confirming that impaired recycling of ApoE4 also occurs in primary neurons.",
+          "summary": "(APOE4 vs APOE3 and APOE2 in primary cortical neurons) -> (markedly delayed retroendocytosis and prolonged intracellular retention of ApoE4)",
+          "direction": "supports",
+          "experimental_system": "primary embryonic mouse cortical neurons pulsed with 3 ug/mL naturally secreted human ApoE2, ApoE3, or ApoE4 lipoproteins (caveat: mouse neurons, exogenous ApoE)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Substantially more ApoE4 was retained in intracellular compartments at all time points, confirming that impaired recycling of ApoE4 also occurs in primary neurons.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Results",
+          "source": "full_text"
+        },
+        {
+          "description": "Even without Reelin stimulation, ApoE4 significantly reduced neuronal plasma membrane Apoer2 levels by cell-surface biotinylation, whereas ApoE2 and ApoE3 did not.",
+          "quote": "Whereas ApoE2 (lane 2) and ApoE3 (lane 3) did not reduce surface expression of Apoer2 compared with the control (lane 1), ApoE4 significantly decreased surface expression of this “dual function” Reelin and ApoE receptor (lane 4), suggesting that Apoer2 availability, and thus function, at the cell surface might be impaired.",
+          "summary": "(APOE4 vs APOE3 and APOE2 in primary cortical neurons) -> (significantly reduced basal cell-surface Apoer2 expression)",
+          "direction": "supports",
+          "experimental_system": "primary mouse cortical neurons treated with 3 ug/mL human ApoE2, ApoE3, or ApoE4 for 15 min, surface biotinylation (caveat: mouse neurons)",
+          "relevance": 0.93,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~24%",
+            "quote": "Averaged surface Apoer2 levels, which were standardized to control, from four independent experiments are shown.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*P < 0.05; **P < 0.01, compared with control, unpaired t test.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "4",
+            "quote": "Averaged surface Apoer2 levels, which were standardized to control, from four independent experiments are shown.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1B",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (20547867_fig1.jpg, panel B): ApoE4 ~63 vs ApoE3 ~83 (~24% lower; bracket ApoE4 vs ApoE3 = * p<0.05; ApoE4 vs control = ** p<0.01)."
+        },
+        {
+          "description": "Upon Reelin-induced endocytosis, ApoE4 caused a dramatic and statistically highly significant reduction of cell-surface Apoer2 compared with ApoE3 and ApoE2.",
+          "quote": "All ApoE isoforms (Fig. 1C, lanes 2-4) significantly decreased surface expression of Apoer2 upon Reelin stimulation compared with control (lane 1). ApoE3 was marginally, but not significantly, more effective than ApoE2, whereas ApoE4 led to a dramatic and statistically highly significant reduction of Apoer2 at the neuronal cell surface.",
+          "summary": "(APOE4 vs APOE3 with Reelin-induced endocytosis in primary neurons) -> (dramatic reduction of surface Apoer2 due to intracellular sequestration)",
+          "direction": "supports",
+          "experimental_system": "primary mouse cortical neurons treated with 3 ug/mL human ApoE isoforms + 2 ug/mL Reelin for 2 h, surface biotinylation (caveat: mouse neurons)",
+          "relevance": 0.95,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~50%",
+            "quote": "Average relative surface levels of Apoer2 were quantitated as described in B.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "*P < 0.05; **P < 0.01; ***P < 0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "4",
+            "quote": "Averaged surface Apoer2 levels, which were standardized to control, from four independent experiments are shown.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1C",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (20547867_fig1.jpg, panel C): ApoE4+R ~25 vs ApoE3+R ~50 (~50% lower; bracket ApoE4+R vs ApoE3+R = ** p<0.01; ApoE4+R vs control+R = *** p<0.001)."
+        },
+        {
+          "description": "In acutely Reelin-stimulated primary cortical neurons, ApoE4 also reduced cell-surface levels of AMPA (GluA1, GluA2/3) and NMDA (GluN2B) glutamate receptor subunits alongside Apoer2.",
+          "quote": "(H and I) ApoE4 reduces GluA1, GluA2/3, and GluN2B cell-surface levels in acutely Reelin stimulated primary neurons.",
+          "summary": "(APOE4 in Reelin-stimulated primary cortical neurons) -> (reduced cell-surface levels of co-trafficking GluA1, GluA2/3, and GluN2B glutamate receptors)",
+          "direction": "supports",
+          "experimental_system": "primary mouse cortical neurons treated with human ApoE isoforms + Reelin, surface biotinylation (caveat: mouse neurons)",
+          "relevance": 0.85,
+          "directness_class": 3,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "ApoE4 reduces GluA1, GluA2/3, and GluN2B cell-surface levels in acutely Reelin stimulated primary neurons.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2H,I",
+          "source": "full_text"
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 34950
+      }
+    },
+    {
+      "pmid": "34617884",
+      "doi": "10.7554/elife.72034",
+      "pmcid": "PMC8547963",
+      "year": "2021",
+      "journal": "eLife",
+      "title": "NHE6 depletion corrects ApoE4-mediated synaptic impairments and reduces amyloid plaque load.",
+      "abstract": "Apolipoprotein E4 (ApoE4) is the most important and prevalent risk factor for late-onset Alzheimer's disease (AD). The isoelectric point of ApoE4 matches the pH of the early endosome (EE), causing its delayed dissociation from ApoE receptors and hence impaired endolysosomal trafficking, disruption of synaptic homeostasis, and reduced amyloid clearance. We have shown that enhancing endosomal acidification by inhibiting the EE-specific sodium-hydrogen exchanger 6 (NHE6) restores vesicular trafficking and normalizes synaptic homeostasis. Remarkably and unexpectedly, loss of NHE6 (encoded by the gene Slc9a6) in mice effectively suppressed amyloid deposition even in the absence of ApoE4, suggesting that accelerated acidification of EEs caused by the absence of NHE6 occludes the effect of ApoE on amyloid plaque formation. NHE6 suppression or inhibition may thus be a universal, ApoE-independent approach to prevent amyloid buildup in the brain. These findings suggest a novel therapeutic approach for the prevention of AD by which partial NHE6 inhibition reverses the ApoE4-induced endolysosomal trafficking defect and reduces plaque load.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In primary mouse cortical neurons, ApoE4 reduced surface Apoer2 expression more strongly than ApoE3 in the presence of Reelin, and germline genetic NHE6 knockout (Slc9a6-) completely restored Apoer2 recycling.",
+          "quote": "Apoer2 recycling was completely restored in Slc9a6- neurons treated with ApoE4 (Figure 4C).",
+          "summary": "(Genetic NHE6/Slc9a6 knockout acidifying early endosomes in ApoE4-treated neurons) -> (complete restoration of Apoer2 surface recycling)",
+          "direction": "supports",
+          "experimental_system": "wildtype vs germline Slc9a6- primary mouse cortical neurons treated with naturally secreted human ApoE3 or ApoE4 + Reelin (caveat: mouse neurons)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~72%",
+            "quote": "Cell surface biotinylation assay was performed for Apoer2 (C), GluN2B (D), GluA1, (E) and GluA2/3 (F).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.005",
+            "quote": "*p < 0.05, **p < 0.01, ***p < 0.005.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ± SEM from three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4C",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (34617884_fig4.jpg, panel C): Slc9a6+ E4+R ~28 vs C+R 100 (~72% lower, *** p<0.005; vs E3+R ~77 -> ~64% lower); Slc9a6- restores E4+R to ~98 (n=3 dots)."
+        },
+        {
+          "description": "Genetic loss of NHE6 (Slc9a6-) equally restored the ApoE4-impaired cell-surface recycling of AMPA (GluA1, GluA2/3) and NMDA (GluN2B) receptor subunits in primary mouse neurons.",
+          "quote": "In addition, genetic loss of NHE6 equally restored the ApoE4-impaired surface expression of AMPA and NMDA receptor subunits (Figure 4D-F).",
+          "summary": "(Genetic NHE6 knockout in ApoE4-treated primary neurons) -> (restored plasma membrane recycling of GluN2B, GluA1, and GluA2/3)",
+          "direction": "supports",
+          "experimental_system": "wildtype vs germline Slc9a6- primary mouse cortical neurons treated with human ApoE4 + Reelin (caveat: mouse neurons)",
+          "relevance": 0.85,
+          "directness_class": 3,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~68%",
+            "quote": "Cell surface biotinylation assay was performed for Apoer2 (C), GluN2B (D), GluA1, (E) and GluA2/3 (F).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.005",
+            "quote": "*p < 0.05, **p < 0.01, ***p < 0.005.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "All data are expressed as mean ± SEM from three independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4D-F",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (34617884_fig4.jpg, panels D-F): Slc9a6+ E4+R ~27-35 vs C+R 100 (~65-73% lower, *** p<0.005 across GluN2B/GluA1/GluA2/3); Slc9a6- restores all to ~93-98 (n=3 dots)."
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 92518
+      }
+    },
+    {
+      "pmid": "28957663",
+      "doi": "10.1016/j.neuron.2017.09.003",
+      "pmcid": "PMC5621659",
+      "year": "2017",
+      "journal": "Neuron",
+      "title": "Apolipoprotein E4 Impairs Neuronal Insulin Signaling by Trapping Insulin Receptor in the Endosomes.",
+      "abstract": "Diabetes and impaired brain insulin signaling are linked to the pathogenesis of Alzheimer's disease (AD). The association between diabetes and AD-associated amyloid pathology is stronger among carriers of the apolipoprotein E (APOE) ε4 gene allele, the strongest genetic risk factor for late-onset AD. Here we report that apoE4 impairs neuronal insulin signaling in human apoE-targeted replacement (TR) mice in an age-dependent manner. High-fat diet (HFD) accelerates these effects in apoE4-TR mice at middle age. In primary neurons, apoE4 interacts with insulin receptor and impairs its trafficking by trapping it in the endosomes, leading to impaired insulin signaling and insulin-stimulated mitochondrial respiration and glycolysis. In aging brains, the increased apoE4 aggregation and compromised endosomal function further exacerbate the inhibitory effects of apoE4 on insulin signaling and related functions. Together, our study provides novel mechanistic insights into the pathogenic mechanisms of apoE4 and insulin resistance in AD.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In solid-phase binding assays, both recombinant apoE4 and astrocyte-secreted lipidated apoE4 lipoprotein particles bound directly to the insulin receptor (IR) with higher affinity than apoE3.",
+          "quote": "Similar to recombinant apoE, we found that apoE4 lipoprotein particles bind to IR more strongly than apoE3 lipoprotein particles (Figure 5B).",
+          "summary": "(Astrocyte-secreted lipidated APOE4 vs APOE3) -> (higher direct binding affinity for the insulin receptor)",
+          "direction": "supports",
+          "experimental_system": "cell-free solid-phase binding assay of human insulin receptor with astrocyte-secreted lipidated human apoE4 vs apoE3 lipoprotein particles",
+          "relevance": 0.96,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~60%",
+            "quote": "Similar to recombinant apoE, we found that apoE4 lipoprotein particles bind to IR more strongly than apoE3 lipoprotein particles (Figure 5B).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "*p < 0.05; **p < 0.01; N.S., not significant.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "The interaction between IR and recombinant apoE (A) or astrocyte-secreted lipidated apoE particles (B) were evaluated by solid-phase binding assay (three independent experiments).",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5B",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (28957663_fig5.jpg, panel B): lipidated apoE4 shows ~60% lower Kd (tighter IR binding) vs apoE3 (** p<0.01)."
+        },
+        {
+          "description": "In solution binding and co-immunoprecipitation assays, more insulin receptor (IR) co-immunoprecipitated with recombinant apoE4 than with apoE3.",
+          "quote": "We found that more IR was co-immunoprecipitated with apoE4 than with apoE3 (Figure 5C).",
+          "summary": "(APOE4 vs APOE3 in solution co-IP with IR) -> (greater IR binding/co-immunoprecipitation with apoE4)",
+          "direction": "supports",
+          "experimental_system": "cell-free solution binding and co-immunoprecipitation of recombinant human apoE4 vs apoE3 with IR",
+          "relevance": 0.92,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~1.8x",
+            "quote": "We found that more IR was co-immunoprecipitated with apoE4 than with apoE3 (Figure 5C).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*p < 0.05; **p < 0.01; N.S., not significant.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5C",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (28957663_fig5.jpg, panel C): apoE4 co-IPs ~1.8x more IR than apoE3 (* p<0.05)."
+        },
+        {
+          "description": "In human SH-SY5Y neuronal cells expressing human IR-GFP, apoE4 trapped nearly 40% of IR-GFP intracellularly (vs 15% with apoE3), with nearly 20% colocalized in transferrin-positive early/recycling endosomes.",
+          "quote": "In the absence of insulin, the majority of the IR-GFP was localized to the cell membrane with only 15% of the receptor localized intracellularly in apoE3-treated cells (Figures 6A-C). Interestingly, nearly 40% of IR-GFP was localized in the intracellular compartment in apoE4-treated cells (Figures 6A-C), consistent with our observation in which apoE4 reduced cell surface IR (Figures 5G-I).",
+          "summary": "(APOE4 vs APOE3 in human SH-SY5Y neuronal cells) -> (increased intracellular trapping of human IR-GFP: ~40% vs 15%)",
+          "direction": "supports",
+          "experimental_system": "human SH-SY5Y neuroblastoma neuronal cells expressing human IR-GFP treated with 100 nM recombinant human apoE4 vs apoE3 (non-AD human neuronal cell line)",
+          "relevance": 0.96,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~2.5x",
+            "quote": "In the absence of insulin, the majority of the IR-GFP was localized to the cell membrane with only 15% of the receptor localized intracellularly in apoE3-treated cells (Figures 6A-C). Interestingly, nearly 40% of IR-GFP was localized in the intracellular compartment in apoE4-treated cells (Figures 6A-C), consistent with our observation in which apoE4 reduced cell surface IR (Figures 5G-I).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.0001",
+            "quote": "***p < 0.001; ****p < 0.0001; N.S., not significant.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Data from three independent experiments are expressed as mean ± SEM.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6A-C",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (28957663_fig6.jpg, panel C -Insulin): intracellular IR/total IR ~2.5x higher with apoE4 vs apoE3 (**** p<0.0001; +Insulin NS)."
+        },
+        {
+          "description": "In a direct cell-surface biotinylation recycling assay in Apoe-/- primary cortical neurons, significantly more internalized IR remained trapped intracellularly at 30 and 60 min with apoE4 than with apoE3, directly proving impaired IR recycling.",
+          "quote": "Intriguingly, significantly higher amount of intracellular IR was detected in apoE4-treated cells compared with cells treated with apoE3 at 30 minutes and 60 minutes, indicating that apoE4 impaired IR recycling (Figure S8B).",
+          "summary": "(APOE4 vs APOE3 in primary cortical neurons) -> (impaired recycling and prolonged intracellular retention of biotinylated IR at 30 and 60 min)",
+          "direction": "supports",
+          "experimental_system": "Apoe-/- primary mouse cortical neurons treated with recombinant human apoE4 vs apoE3, biotinylation recycling assay (caveat: mouse neurons)",
+          "relevance": 0.94,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "significantly higher amount of intracellular IR was detected in apoE4-treated cells compared with cells treated with apoE3 at 30 minutes and 60 minutes, indicating that apoE4 impaired IR recycling",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig S8B",
+          "source": "full_text"
+        },
+        {
+          "description": "In primary Apoe-/- mouse cortical neurons, apoE4 did not significantly alter cell-surface LRP1, NMDAR, AMPAR, or Na-K-ATPase levels compared with apoE3, demonstrating receptor specificity and contrasting with studies showing LRP1/NMDAR/AMPAR reductions.",
+          "quote": "No significant differences were found in the levels of cell surface and total LRP1, NMDAR, AMPAR, and Na-K-ATPase after apoE3 and apoE4 treatments (Figures S7A, C-F, H-K).",
+          "summary": "(APOE4 vs APOE3 in primary mouse cortical neurons) -> (no significant reduction in cell-surface LRP1, NMDAR, or AMPAR)",
+          "direction": "neutral",
+          "experimental_system": "Apoe-/- primary mouse cortical neurons treated with recombinant human apoE4 vs apoE3, surface biotinylation",
+          "relevance": 0.84,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "No significant differences were found in the levels of cell surface and total LRP1, NMDAR, AMPAR, and Na-K-ATPase after apoE3 and apoE4 treatments",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig S7A,C-F",
+          "source": "full_text"
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 64572
+      }
+    },
+    {
+      "pmid": "31641056",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "pmcid": "PMC6880458",
+      "year": "2019",
+      "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+      "abstract": "The APOE ε4 allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD). ApoE protein aggregation plays a central role in AD pathology, including the accumulation of β-amyloid (Aβ). Lipid-poor ApoE4 protein is prone to aggregate and lipidating ApoE4 protects it from aggregation. The mechanisms regulating ApoE4 aggregation in vivo are surprisingly not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). ABCA1 recycling and degradation is regulated by ADP-ribosylation factor 6 (ARF6). We found that ApoE4 promoted greater expression of ARF6 compared with ApoE3, trapping ABCA1 in late-endosomes and impairing its recycling to the cell membrane. This was associated with lower ABCA1-mediated cholesterol efflux activity, a greater percentage of lipid-free ApoE particles, and lower Aβ degradation capacity. Human CSF from APOE ε4/ε4 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from APOE ε3/ε3 carriers. Enhancing ABCA1 activity rescued impaired Aβ degradation in ApoE4-treated cells and reduced both ApoE and ABCA1 aggregation in the hippocampus of male ApoE4-targeted replacement mice. Together, our data demonstrate that aggregated and lipid-poor ApoE4 increases ABCA1 aggregation and decreases ABCA1 cell membrane recycling. Enhancing ABCA1 activity to reduce ApoE and ABCA1 aggregation is a potential therapeutic strategy for the prevention of ApoE4 aggregation-driven pathology.SIGNIFICANCE STATEMENT ApoE protein plays a key role in the formation of amyloid plaques, a hallmark of Alzheimer's disease (AD). ApoE4 is more aggregated and hypolipidated compared with ApoE3, but whether enhancing ApoE lipidation in vivo can reverse ApoE aggregation is not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). In this study, we demonstrated that the greater propensity of lipid-poor ApoE4 to aggregate decreased ABCA1 membrane recycling and its ability to lipidate ApoE. Importantly, enhancing ABCA1 activity to lipidate ApoE reduced ApoE and ABCA1 aggregation. This work provides critical insights into the interactions among ABCA1, ApoE lipidation and aggregation, and underscores the promise of stabilizing ABCA1 activity to prevent ApoE-driven aggregation pathology.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "In primary astrocytes from non-AD ApoE-TR mice, plasma membrane ABCA1 levels were significantly lower in ApoE4 astrocytes than in ApoE3 astrocytes despite unchanged ABCA1 mRNA and total protein.",
+          "quote": "However, membrane ABCA1 levels were significantly lower in ApoE4 primary astrocytes compared with ApoE3 (Fig. 1D, top, and F).",
+          "summary": "(APOE4 vs APOE3 primary astrocytes) -> (significantly lower plasma membrane ABCA1 despite unchanged total ABCA1)",
+          "direction": "supports",
+          "experimental_system": "primary astrocytes from non-AD human APOE4-TR vs APOE3-TR mice (caveat: mouse astrocytes expressing human APOE)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "membrane ABCA1 levels were significantly lower in ApoE4 primary astrocytes compared with ApoE3",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1D",
+          "source": "full_text"
+        },
+        {
+          "description": "In human HeLa cells expressing GFP-ABCA1, recombinant ApoE4 caused greater ABCA1 colocalization with late endosome/lysosome marker LAMP2 and lower colocalization with recycling endosome marker Rab11 than rApoE3, showing impaired ABCA1 recycling.",
+          "quote": "Greater colocalization of ABCA1 with the late endosome marker LAMP2 and lower colocalization with the recycling endosome marker Rab11 were observed in cells treated with rApoE4 compared with rApoE3 (Fig. 2).",
+          "summary": "(rApoE4 vs rApoE3 in human HeLa cells) -> (increased ABCA1 trapping in LAMP2+ late endosomes and decreased Rab11+ recycling)",
+          "direction": "supports",
+          "experimental_system": "human HeLa cells expressing GFP-tagged ABCA1 treated with 0.2 uM rApoE4 vs rApoE3 for 30 min (caveat: non-brain human HeLa cell line)",
+          "relevance": 0.88,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "~24%",
+            "quote": "Recombinant ApoE4 trapped more ABCA1 in lysosome than ApoE3.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "***p < 0.001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2A-D",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig2.jpg, panels B & D): LAMP2+ABCA1 colocalization ~24% higher (*** p<0.001), Rab11+ABCA1 ~12% lower (*** p<0.001)."
+        },
+        {
+          "description": "Immunoprecipitation confirmed direct ApoE4 binding to ABCA1 in BHK cells, and rApoE4 increased the aggregated (GnHCl/RIPA) fraction of ABCA1 compared with rApoE3.",
+          "quote": "The results revealed ApoE binding to ABCA1 (Fig. 4A). We then treated ABCA1 expressing BHK cells with rApoE3 or rApoE4 for 4 h, and the RIPA and GnHCl fraction of the cell lysates were collected. ABCA1 level in RIPA fraction did not differ between rApoE3 and rApoE4 treatment. The ratio of ABCA1 in the GnHCl to RIPA fractions was greater in cells treated with rApoE4 compared with rApoE3 (Fig. 4B,C).",
+          "summary": "(rApoE4 vs rApoE3 binding to ABCA1 in BHK cells) -> (direct ApoE4-ABCA1 binding and increased aggregated ABCA1 fraction)",
+          "direction": "supports",
+          "experimental_system": "ABCA1-expressing BHK cells treated with 0.2 uM rApoE4 vs rApoE3 for 4 h (caveat: hamster kidney cell line; binding affinity of E4 vs E3 not directly compared in IP)",
+          "relevance": 0.9,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "The ratio of ABCA1 in the GnHCl to RIPA fractions was greater in cells treated with rApoE4 compared with rApoE3",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "three independent experiments",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4A-C",
+          "source": "full_text"
+        },
+        {
+          "description": "Co-treatment of rApoE4-exposed HeLa cells with the ABCA1-binding peptide CS-6253 significantly increased ABCA1 colocalization with recycling endosome marker Rab11 by 11%, rescuing ABCA1 recycling.",
+          "quote": "Compared with cells treated with rApoE4 only, ABCA1 colocalization with Rab11 significantly increased by 11% upon cotreating cells with rApoE4 plus CS-6253 and by 12% with CS-6253 alone (Fig. 6A,B).",
+          "summary": "(ABCA1 agonist peptide CS-6253 in rApoE4-treated cells) -> (11% increase in ABCA1-Rab11 recycling endosome colocalization)",
+          "direction": "supports",
+          "experimental_system": "human HeLa cells expressing GFP-ABCA1 treated with rApoE4 +/- CS-6253 (caveat: non-brain human cell line)",
+          "relevance": 0.8,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "11%",
+            "quote": "ABCA1 colocalization with Rab11 significantly increased by 11% upon cotreating cells with rApoE4 plus CS-6253",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "**p < 0.01.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6A,B",
+          "source": "full_text",
+          "visual_audited": "2026-12-25",
+          "visual_audit_note": "Visual audit (31641056_fig6.jpg, panel B): rApoE4+CS-6253 vs rApoE4 HeLa ABCA1+Rab11 colocalization increased 11% (** p<0.01)."
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 65353
+      }
+    },
+    {
+      "pmid": "29946028",
+      "doi": "10.1073/pnas.1801612115",
+      "pmcid": "PMC6048470",
+      "year": "2018",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+      "abstract": "Endosomes have emerged as a central hub and pathogenic driver of Alzheimer's disease (AD). The earliest brain cytopathology in neurodegeneration, occurring decades before amyloid plaques and cognitive decline, is an expansion in the size and number of endosomal compartments. The strongest genetic risk factor for sporadic AD is the ε4 allele of Apolipoprotein E (ApoE4). Previous studies have shown that ApoE4 potentiates presymptomatic endosomal dysfunction and defective endocytic clearance of amyloid beta (Aβ), although how these two pathways are linked at a cellular and mechanistic level has been unclear. Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and Aβ clearance. Pathological endosome acidification is caused by ε4 risk allele-selective down-regulation of the Na+/H+ exchanger isoform NHE6, which functions as a critical leak pathway for endosomal protons. In vivo, the NHE6 knockout (NHE6KO) mouse model showed elevated Aβ in the brain, consistent with a causal effect. Increased nuclear translocation of histone deacetylase 4 (HDAC4) in ApoE4 astrocytes, compared with the nonpathogenic ApoE3 allele, suggested a mechanistic basis for transcriptional down-regulation of NHE6. HDAC inhibitors that restored NHE6 expression normalized ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid clearance. Thus, NHE6 is a downstream effector of ApoE4 and emerges as a promising therapeutic target in AD. These observations have prognostic implications for patients who have Christianson syndrome with loss of function mutations in NHE6 and exhibit prominent glial pathology and progressive hallmarks of neurodegeneration.",
+      "source_type": "PubMed published",
+      "findings": [
+        {
+          "description": "Surface biotinylation showed plasma membrane LRP1 expression was reduced by ~50% in ApoE4 astrocytes compared with ApoE3 astrocytes (P = 0.0022, n = 3), with no change in total LRP1 protein or endocytosis rate, indicating impaired LRP1 recycling.",
+          "quote": "First, surface biotinylation revealed that plasma membrane expression of LRP1 receptor in ApoE4 astrocytes was lower by ∼50% (Fig. 2B).",
+          "summary": "(APOE4 vs APOE3 astrocytes) -> (~50% lower plasma membrane LRP1 expression due to impaired recycling)",
+          "direction": "supports",
+          "experimental_system": "immortalized mouse astrocytes with isogenic human APOE4 vs APOE3 knock-in (caveat: murine astrocytes expressing human APOE; direct ApoE4-LRP1 adhesion not assayed)",
+          "relevance": 0.92,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "50%",
+            "quote": "plasma membrane expression of LRP1 receptor in ApoE4 astrocytes was lower by ∼50%",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "0.0022",
+            "quote": "plasma membrane levels of LRP1 are depressed by ∼50% in ApoE4 astrocytes, relative to ApoE3 (**P = 0.0022, Student’s t test; n = 3).",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "plasma membrane levels of LRP1 are depressed by ∼50% in ApoE4 astrocytes, relative to ApoE3 (**P = 0.0022, Student’s t test; n = 3).",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2B",
+          "source": "full_text"
+        },
+        {
+          "description": "In ApoE4 vs ApoE3 mouse astrocytes, live-cell surface antibody FACS showed ~55% fewer LRP1-positive cells (Fig 2C; P = 4.8e-5, biological triplicates n = 3; trafficking/surface abundance context, not a direct binding affinity assay).",
+          "quote": "Note the ∼55% lower surface LRP1 positivity in ApoE4 relative to ApoE3 (****P = 4.8 × 10−−5, Student’s t test; n = 3).",
+          "summary": "(APOE4 vs APOE3 astrocytes and human APOE4/4 fibroblasts) -> (~55% and ~51% reduction in surface LRP1-positive cells)",
+          "direction": "supports",
+          "experimental_system": "humanized ApoE4 vs ApoE3 knock-in mouse primary astrocytes (live-cell surface LRP1 FACS; indirect model for human binding)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "55%",
+            "quote": "∼55% lower surface LRP1 positivity",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "4.8e-5",
+            "quote": "****P = 4.8 × 10−−5",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "n = 3",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2C",
+          "source": "full_text"
+        },
+        {
+          "description": "Confocal microscopy revealed prominent loss of LRP1 from astrocyte processes, increased perinuclear accumulation, and significant colocalization of LRP1 with transferrin-positive recycling endosomes in ApoE4 astrocytes.",
+          "quote": "Confocal microscopy revealed a striking loss of LRP1 from astrocyte processes and increased perinuclear accumulation in ApoE4 cells, relative to ApoE3 (Fig. 2F). The rate of LRP1 endocytosis (at 37 °C for 10 min) in ApoE3 and ApoE4 astrocytes was similar (SI Appendix, Fig. S4), suggesting that LRP1 delivery by exocytosis or recycling may contribute to the differences in surface expression. Consistent with this possibility, we find significant colocalization of LRP1 with TFN in ApoE4 astrocytes (Fig. 2G).",
+          "summary": "(APOE4 vs APOE3 astrocytes) -> (unchanged endocytosis rate but perinuclear trapping of LRP1 in transferrin+ recycling endosomes)",
+          "direction": "supports",
+          "experimental_system": "human APOE4 vs APOE3 knock-in mouse astrocytes, confocal microscopy",
+          "relevance": 0.91,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "striking loss of LRP1 from astrocyte processes and increased perinuclear accumulation in ApoE4 cells, relative to ApoE3",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2F,G",
+          "source": "full_text"
+        },
+        {
+          "description": "Ectopic expression of NHE6 (which alkalinized hyperacidic ApoE4 endosomes) increased plasma membrane LRP1 expression by ~2.5-fold (P = 6.02e-12, n = 40), showing that endosomal hyperacidification—rather than insufficient acidification as proposed for Apoer2 in neurons—drove LRP1 trapping in ApoE4 astrocytes.",
+          "quote": "Compared with the weak surface LRP1 staining in vector-transfected ApoE4 astrocytes, we observed prominent, ∼2.5-fold higher LRP1 staining in ApoE4 cells expressing ectopic NHE6 (Fig. 4F).",
+          "summary": "(Ectopic NHE6 expression alkalinizing endosomes in ApoE4 astrocytes) -> (~2.5-fold increase in plasma membrane LRP1 recycling; opposite pH rescue direction to Xian 2018)",
+          "direction": "supports",
+          "experimental_system": "human APOE4 knock-in mouse astrocytes transfected with NHE6-GFP vs empty vector (caveat: mechanistic contrast with Xian 2018 / Pohlkamp 2021 where NHE6 inhibition rescues Apoer2)",
+          "relevance": 0.86,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "2.5x",
+            "quote": "prominent, ∼2.5-fold higher LRP1 staining in ApoE4 cells expressing ectopic NHE6",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "6.02e-12",
+            "quote": "showing an ∼2.5-fold increase in plasma membrane LRP1 expression in ApoE4 cells expressing exogenous NHE6 (****P = 6.02 × 10-12, Student’s t test; n = 40 per condition)",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "40",
+            "quote": "showing an ∼2.5-fold increase in plasma membrane LRP1 expression in ApoE4 cells expressing exogenous NHE6 (****P = 6.02 × 10-12, Student’s t test; n = 40 per condition)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4F",
+          "source": "full_text"
+        }
+      ],
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "unpaywall",
+        "chars": 60166
+      }
+    }
+  ]
+}

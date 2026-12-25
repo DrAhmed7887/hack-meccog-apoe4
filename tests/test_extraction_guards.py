@@ -88,6 +88,12 @@ class FeedbackGateUpgrades(unittest.TestCase):
     def test_scientific_notation_p_value_verified(self):
         q = "demonstrating TFN uptake (1.5-fold higher; ****P = 6.8 × 10−5, Student's t test; n = 3)."
         self.assertEqual(extract.verify_stat("p_value", "6.8e-5", q, q), "6.8e-5")
+        q_uni = "****p ≤ 0.0001 by ANOVA."
+        self.assertEqual(extract.verify_stat("p_value", "<=0.0001", q_uni, q_uni, provenance="visual_only"), "<=0.0001")
+        q_dot = "Significant difference (p < .05)."
+        self.assertEqual(extract.verify_stat("p_value", "<0.05", q_dot, q_dot), "<0.05")
+        q_bad_dot = "Not valid (p = 2.05)."
+        self.assertIsNone(extract.verify_stat("p_value", "0.05", q_bad_dot, q_bad_dot))
 
     def test_spelled_out_sample_size_verified(self):
         q = "Averaged surface Apoer2 levels from four independent experiments are shown."

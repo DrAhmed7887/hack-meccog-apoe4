@@ -137,8 +137,8 @@
     {
       "pmid": "37777962",
       "doi": "10.1016/j.celrep.2023.113183",
-      "status": "unavailable",
-      "route": null,
+      "status": "full_text",
+      "route": "cc_by_oa_html",
       "routes_tried": [
         "pmc_oa",
         "europepmc",
@@ -169,7 +169,7 @@
           "why": "page had no readable article body (landing page or paywall)"
         }
       ],
-      "chars": 0
+      "chars": 80130
     },
     {
       "pmid": "41867897",

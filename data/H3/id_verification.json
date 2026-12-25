@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-12-25T21:20:10Z",
+  "mode": "live_pubmed_epmc",
+  "n_papers": 4,
+  "n_verified": 4,
+  "n_failed": 0,
+  "verified_all": true,
+  "papers": [
+    {
+      "pmid": "39419029",
+      "doi": "10.1016/j.immuni.2024.09.014",
+      "title": "Apolipoprotein E aggregation in microglia initiates Alzheimer's disease pathology by seeding β-amyloidosis.",
+      "pmid_valid_format": true,
+      "doi_valid_format": true,
+      "cache_match": true,
+      "pubmed_exists": true,
+      "pubmed_doi_match": true,
+      "epmc_exists": true,
+      "epmc_doi_match": true,
+      "verified": true,
+      "errors": []
+    },
+    {
+      "pmid": "31641056",
+      "doi": "10.1523/jneurosci.1400-19.2019",
+      "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+      "pmid_valid_format": true,
+      "doi_valid_format": true,
+      "cache_match": true,
+      "pubmed_exists": true,
+      "pubmed_doi_match": true,
+      "epmc_exists": true,
+      "epmc_doi_match": true,
+      "verified": true,
+      "errors": []
+    },
+    {
+      "pmid": "12393895",
+      "doi": "10.1074/jbc.m204898200",
+      "title": "Apolipoprotein E4 forms a molten globule. A potential basis for its association with disease.",
+      "pmid_valid_format": true,
+      "doi_valid_format": true,
+      "cache_match": true,
+      "pubmed_exists": true,
+      "pubmed_doi_match": true,
+      "epmc_exists": true,
+      "epmc_doi_match": true,
+      "verified": true,
+      "errors": []
+    },
+    {
+      "pmid": "16890957",
+      "doi": "10.1016/j.jmb.2006.06.080",
+      "title": "Amino-terminal domain stability mediates apolipoprotein E aggregation into neurotoxic fibrils.",
+      "pmid_valid_format": true,
+      "doi_valid_format": true,
+      "cache_match": true,
+      "pubmed_exists": true,
+      "pubmed_doi_match": true,
+      "epmc_exists": true,
+      "epmc_doi_match": true,
+      "verified": true,
+      "errors": []
+    }
+  ]
+}

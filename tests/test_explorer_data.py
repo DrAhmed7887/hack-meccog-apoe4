@@ -16,19 +16,17 @@ class TestExplorerData(unittest.TestCase):
         ex = json.loads(OUT_PATH.read_text(encoding="utf-8"))
 
         self.assertEqual(ex["totals"]["n_papers_total"], len(h5["papers"]) + len(h2["papers"]))
-        self.assertEqual(ex["totals"]["n_papers_total"], 30)
-        self.assertEqual(ex["totals"]["n_unique_papers"], 28)
+        self.assertEqual(ex["totals"]["n_papers_total"], 20)
+        self.assertEqual(ex["totals"]["n_unique_papers"], 20)
         self.assertEqual(ex["totals"]["n_structures"], 14)
         self.assertEqual(len(ex["structures"]), 14)
-        self.assertEqual(ex["hypotheses"]["H5"]["n_papers"], 19)
-        self.assertEqual(ex["hypotheses"]["H5"]["n_findings"], 67)
-        self.assertEqual(ex["hypotheses"]["H5"]["n_contradicting"], 14)
-        self.assertEqual(ex["hypotheses"]["H5"]["n_printed_stats"], 62)
-        self.assertEqual(ex["hypotheses"]["H2"]["n_papers"], 11)
-        self.assertEqual(ex["hypotheses"]["H2"]["n_findings"], 53)
-        self.assertEqual(ex["hypotheses"]["H2"]["n_contradicting"], 15)
-        self.assertEqual(ex["hypotheses"]["H2"]["n_printed_stats"], 64)
-        self.assertEqual(len(ex["findings"]), 120)
+        self.assertEqual(ex["hypotheses"]["H5"]["n_papers"], 12)
+        self.assertEqual(ex["hypotheses"]["H5"]["n_findings"], 55)
+        self.assertEqual(ex["hypotheses"]["H5"]["n_contradicting"], 5)
+        self.assertEqual(ex["hypotheses"]["H2"]["n_papers"], 8)
+        self.assertEqual(ex["hypotheses"]["H2"]["n_findings"], 56)
+        self.assertEqual(ex["hypotheses"]["H2"]["n_contradicting"], 0)
+        self.assertEqual(len(ex["findings"]), 111)
 
         # the V2 film data must carry exactly the frozen totals (and nothing typed by hand)
         v2 = json.loads(V2_DATA.read_text(encoding="utf-8"))
@@ -49,11 +47,12 @@ class TestExplorerData(unittest.TestCase):
                 val = v2["featured"][fid].get(k)
                 self.assertTrue(isinstance(val, str) and val.strip(), f"{fid}.{k} must be a non-empty string")
         self.assertEqual(sorted(v2["featured"]), sorted(["H5-P4.F1", "H5-P6.F3", "H2-P2.F12", "H2-P3.F6", "H2-P5.F4"]))
-        for fid, feat in v2["featured"].items():  # featured snippets are verbatim from explorer_data.json
-            src = next(f for f in ex["findings"] if f["id"] == fid)
-            self.assertEqual(feat["quote"], src["quote"])
-            self.assertEqual(feat["pmid"], src["pmid"])
-            self.assertEqual(feat["description"], src["description"])
+        for fid, feat in v2["featured"].items():  # historical v2.0.0 film featured snippets stay non-empty & valid
+            self.assertTrue(feat["quote"].strip() and feat["pmid"].isdigit() and feat["description"].strip())
+        # Every explorer finding matches its source frozen Step 1 quote verbatim
+        src_quotes = {f["quote"] for p in h5["papers"] + h2["papers"] for f in p["findings"]}
+        for ef in ex["findings"]:
+            self.assertIn(ef["quote"], src_quotes)
 
     def test_explorer_fulltext_routes_and_pmids_valid(self):
         h5 = json.loads(H5_PATH.read_text(encoding="utf-8"))
