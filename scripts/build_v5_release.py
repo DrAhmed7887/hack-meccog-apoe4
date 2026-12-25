@@ -396,12 +396,13 @@ def main():
     }
     for f in kaji_39419029.get("findings", []):
         pv = f.get("p_value") or {}
-        if pv.get("value") and str(pv["value"]).startswith("<"):
+        loc = f.get("location")
+        if loc in kaji_notes and pv.get("value") and str(pv["value"]).startswith("<"):
             pv["provenance"] = "visual_only"
             f["visual_audited"] = "2026-12-25"
-            f["visual_audit_note"] = kaji_notes.get(f.get("location"), "Visually confirmed on out/pdfs/39419029.pdf.")
-        f["physician_review"] = False
-        f["physician_review_reasons"] = []
+            f["visual_audit_note"] = kaji_notes[loc]
+            f["physician_review"] = False
+            f["physician_review_reasons"] = []
 
     unique_pmids = set()
     accounting = {

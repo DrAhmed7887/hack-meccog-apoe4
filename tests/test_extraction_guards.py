@@ -92,6 +92,8 @@ class FeedbackGateUpgrades(unittest.TestCase):
         self.assertEqual(extract.verify_stat("p_value", "<=0.0001", q_uni, q_uni, provenance="visual_only"), "<=0.0001")
         q_dot = "Significant difference (p < .05)."
         self.assertEqual(extract.verify_stat("p_value", "<0.05", q_dot, q_dot), "<0.05")
+        q_bad_dot = "Not valid (p = 2.05)."
+        self.assertIsNone(extract.verify_stat("p_value", "0.05", q_bad_dot, q_bad_dot))
 
     def test_spelled_out_sample_size_verified(self):
         q = "Averaged surface Apoer2 levels from four independent experiments are shown."

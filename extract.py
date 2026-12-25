@@ -381,11 +381,11 @@ def verify_stat(kind, value, quote, abstract, provenance="printed_in_text"):
                        re.escape(mant) + r"\s*[×xX*]\s*10\^?\s*" + exp_pat + r")")
             tail_guard = r"(?![\w.%])"
         else:
-            # Also match leading-dot journal style like 'p < .05' when normalized value is '<0.05'
+            # Also match leading-dot journal style like 'p < .05' when normalized value is '<0.05' (head-guarded)
             if num_str.startswith("0."):
-                num_pat = r"(?:" + re.escape(num_str) + r"|" + re.escape(num_str[1:]) + r")"
+                num_pat = r"(?<![\d.])(?:" + re.escape(num_str) + r"|" + re.escape(num_str[1:]) + r")"
             else:
-                num_pat = re.escape(num_str)
+                num_pat = r"(?<![\d.])" + re.escape(num_str)
             # Prevent plain decimal 0.05 from matching mantissa of '0.05 × 10^-3', '0.05e-3', or '0.05%'
             tail_guard = r"(?![\w.%eE])(?!\s*[×xX*]\s*10)"
         if prov == "visual_only":
