@@ -9,6 +9,7 @@ Applies ERR-2026-138 lessons:
 """
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -116,9 +117,6 @@ def fetch_epmc_meta(pmid: str) -> dict:
         "abstract": re.sub(r"<[^>]+>", "", x.get("abstractText") or "").strip(),
         "source_type": "PubMed published",
     }
-
-
-import re  # noqa: E402
 
 
 def apply_manual_verified_fixes(hyp: str, papers: list[dict]):

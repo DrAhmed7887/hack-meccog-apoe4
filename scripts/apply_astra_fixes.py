@@ -5,8 +5,8 @@ Fixes:
 1. Prunes off-hypothesis bloat papers/findings across H1-H5.
 2. Rebuilds the 4 corrupted/merged records (40675218 H5 F3, 30375977 H2 F8, 38217595 H2 F1, 35750033 H5 F2).
 3. Removes null-finding P leaks (20547867 H2 F6, 41103078 H5 F3 proteomics cutoff) and unsubstantiated
-   generic star-key visual_only P values (keeping ONLY verbatim printed_in_text P values + organizer-confirmed
-   20547867 Fig 1B/1C visual_only with consistent rev=1 flags).
+   generic star-key visual_only P values (keeping ONLY verbatim printed_in_text P values until figure stars
+   are visually verified).
 4. Fixes NHE6 rescue directions in H1 and negative-control / receptor-specificity directions across H2-H5.
 5. Recalibrates directness_class/directness_strength for rodent, transformed/non-brain, and cell-free models.
 6. Reconciles cross-hypothesis stats (29946028 n=4, 31641056 Fig 1D, 40457456 n=3) and writes DEC23_RECONCILIATION_LEDGER.md.
@@ -314,7 +314,7 @@ def write_ledger(out_root: Path, summary_rows: list[str], accounting: dict):
 - **Paper–hypothesis appearances:** `{accounting['paper_hyp_rows']}`
 - **Total findings:** `{accounting['total_findings']}` (`{accounting['ft_findings']}` full-text, `{accounting['abs_findings']}` abstract-only)
 - **Verbatim contiguous quote check (`out/fulltext`):** attempted `{accounting['quotes_checked']}`, passed `{accounting['quotes_passed']}`, failed `{accounting['quotes_failed']}`, skipped (abstract-only) `{accounting['quotes_skipped']}`
-- **Unsubstantiated `visual_only` P values remaining:** `0` (`rev=1` count: `{accounting['rev_count']}`)
+- **Unsubstantiated `visual_only` P values remaining:** `0` (`physician_review` count: `{accounting['rev_count']}`)
 
 ## 2. Dec 23 Organizer Feedback Disposition
 
@@ -352,7 +352,7 @@ def main():
     src_root = ROOT / "out" / "v4"
     dst_root = ROOT / "out" / "v4.1"
     ft_dir = ROOT / "out" / "fulltext"
-    summary_rows = ["| Hyp | Papers | Findings | Contradicts | FT Effect | FT P (printed) | FT Sample Size | `rev=1` |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    summary_rows = ["| Hyp | Papers | Findings | Contradicts | FT Effect | FT P (printed) | FT Sample Size | `physician_review` |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
     unique_pmids = set()
     accounting = {
         "unique_pmids": 0, "paper_hyp_rows": 0, "total_findings": 0,
