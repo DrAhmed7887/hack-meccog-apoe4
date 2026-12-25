@@ -386,8 +386,9 @@ def verify_stat(kind, value, quote, abstract, provenance="printed_in_text"):
                 num_pat = r"(?<![\d.])(?:" + re.escape(num_str) + r"|" + re.escape(num_str[1:]) + r")"
             else:
                 num_pat = r"(?<![\d.])" + re.escape(num_str)
-            # Prevent plain decimal 0.05 from matching mantissa of '0.05 × 10^-3', '0.05e-3', or '0.05%'
-            tail_guard = r"(?![\w.%eE])(?!\s*[×xX*]\s*10)"
+            # Prevent plain decimal 0.05 from matching mantissa of '0.05 × 10^-3', '0.05e-3', or '0.05%',
+            # while still allowing sentence-final punctuation like '***p<0.001.'.
+            tail_guard = r"(?![\w%eE])(?!\.\d)(?!\s*[×xX*]\s*10)"
         if prov == "visual_only":
             if not m.group(1):
                 return None

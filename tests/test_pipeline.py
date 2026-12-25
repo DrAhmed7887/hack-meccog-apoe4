@@ -177,6 +177,14 @@ class FulltextExtract(unittest.TestCase):
         self.assertEqual((c["effect_size"]["value"], c["p_value"]["value"], c["sample_size"]["value"]), ("35%", "<0.001", "6"))
         self.assertEqual(c["source"], "full_text")
 
+    def test_verify_stat_sentence_final_p_value_allows_period(self):
+        q1 = "***p<0.001."
+        q2 = "*p < 0.05, **p < 0.01, ***p < 0.005."
+        self.assertIsNotNone(extract.verify_stat("p_value", "<0.001", q1, f"Data shown {q1}", provenance="visual_only"))
+        self.assertIsNotNone(extract.verify_stat("p_value", "<0.005", q2, f"Legend: {q2}", provenance="visual_only"))
+        self.assertIsNone(extract.verify_stat("p_value", "<0.05", "p < 0.05e-3", "Result p < 0.05e-3", provenance="printed_in_text"))
+        self.assertIsNone(extract.verify_stat("p_value", "<0.05", "p < 0.05%", "Result p < 0.05%", provenance="printed_in_text"))
+
     def test_invented_finding_rejected(self):
         self.assertIsNone(extract.clean_ft_finding(self.finding(quote="Cholesterol doubled in APOE4 astrocytes."), self.blocks))
 

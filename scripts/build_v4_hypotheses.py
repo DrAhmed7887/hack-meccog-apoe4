@@ -202,9 +202,9 @@ def extract_one_paper(pmid: str, hyp_stmt: str, ft_dir: Path, budget_min: float 
         ft = {"status": "unavailable", "blocks": []}
     if ft.get("status") == "full_text" and ft.get("blocks"):
         print(f"  Extracting FULL TEXT for PMID {pmid} ({meta['title'][:60]})...", flush=True)
-        found, stats = extract.extract_fulltext(meta, ft, hyp_stmt, deadline, allow_figure_estimates=False)
-        meta["findings"] = found[:12]
-        meta["extraction_stats"] = stats
+        ft_res = extract.extract_fulltext(meta, ft, hyp_stmt, deadline, allow_figure_estimates=False)
+        meta["findings"] = ft_res["findings"][:12]
+        meta["extraction_stats"] = {k: v for k, v in ft_res.items() if k != "findings"}
         meta["source"] = "full_text"
     else:
         print(f"  Extracting ABSTRACT for PMID {pmid} ({meta['title'][:60]})...", flush=True)
