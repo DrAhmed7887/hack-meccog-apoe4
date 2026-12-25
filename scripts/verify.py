@@ -98,7 +98,7 @@ def check_report(data: Path) -> None:
         ok(f"report {hyp}: screened {len(rows)}, pass C1-C4 {len(passes)}")
 
 
-def check_extracted(data: Path):
+def check_extracted(data: Path, fulltext_dir: Path | None = None, release: bool = False):
     ext = load(data / "extracted.json")
     if ext is None:
         return None
@@ -110,15 +110,42 @@ def check_extracted(data: Path):
         fail("extracted.json has no papers")
     if len(papers) > 50:
         fail(f"{len(papers)} papers exceeds the 50-paper cap")
+    hyp_id = ext.get("hyp")
+    start_pmid = None
+    hyp_file = ROOT / "hypotheses.json"
+    if hyp_id and hyp_file.exists():
+        try:
+            start_pmid = str(json.loads(hyp_file.read_text(encoding="utf-8")).get(hyp_id, {}).get("start_pmid") or "")
+        except ValueError:
+            start_pmid = None
+    if release and fulltext_dir is None:
+        fail(f"{data.name}: release mode requires --fulltext cache directory")
     nf = 0
     with_findings = 0
+    ft_total = ft_eff = ft_p = ft_n = 0
+    seen_pmids = set()
     for p in papers:
         if p.get("findings"):
             with_findings += 1
         st = str(p.get("source_type") or "PubMed published").lower()
         pmid = str(p.get("pmid") or "").strip()
+        if pmid:
+            seen_pmids.add(pmid)
         if st.startswith("pubmed") and not pmid.isdigit():
             fail(f"paper without numeric PMID: {p.get('title', '?')[:40]}")
+        ft_blocks = None
+        if fulltext_dir and pmid.isdigit():
+            ft_path = fulltext_dir / f"{pmid}.json"
+            if ft_path.exists():
+                ft_obj = load(ft_path)
+                if isinstance(ft_obj, dict) and ft_obj.get("status") == "full_text":
+                    ft_blocks = ft_obj.get("blocks") or []
+                elif release and any(f.get("source") == "full_text" for f in p.get("findings", [])):
+                    fail(f"{data.name}: PMID {pmid} fulltext cache is not full_text in release mode")
+            elif release and any(f.get("source") == "full_text" for f in p.get("findings", [])):
+                fail(f"{data.name}: PMID {pmid} missing fulltext cache in release mode")
+        if start_pmid and pmid == start_pmid and p.get("findings") and all(f.get("source") != "full_text" for f in p["findings"]):
+            (fail if release else warn)(f"{data.name}: starting reference PMID {pmid} has no full_text findings")
         for f in p.get("findings", []):
             nf += 1
             tag = f"{pmid or p.get('doi') or '?'}"
@@ -127,8 +154,23 @@ def check_extracted(data: Path):
             for need in ("description", "quote", "direction"):
                 if not f.get(need):
                     fail(f"{tag}: finding missing {need}")
-            if f.get("source") == "full_text" and not f.get("location"):
-                fail(f"{tag}: full_text finding missing location")
+            q_str = str(f.get("quote") or "")
+            if "..." in q_str or "\u2026" in q_str or "[...]" in q_str:
+                warn(f"{tag}: finding quote contains ellipsis (possible stitched quote)")
+            if f.get("source") == "full_text":
+                ft_total += 1
+                if not f.get("location"):
+                    fail(f"{tag}: full_text finding missing location")
+                if ft_blocks is not None:
+                    import extract as _ext
+                    if not _ext.find_block(q_str, ft_blocks):
+                        fail(f"{tag}: finding quote is not a verbatim contiguous substring of any cached full-text block")
+                if (f.get("effect_size") or {}).get("value") not in (None, "", "N/A"):
+                    ft_eff += 1
+                if (f.get("p_value") or {}).get("value") not in (None, "", "N/A"):
+                    ft_p += 1
+                if (f.get("sample_size") or {}).get("value") not in (None, "", "N/A"):
+                    ft_n += 1
             for key in ("effect_size", "p_value", "sample_size"):
                 blk = f.get(key) or {}
                 val = blk.get("value")
@@ -136,13 +178,26 @@ def check_extracted(data: Path):
                 if val not in (None, "") and not blk.get("quote"):
                     fail(f"{tag}: {key} value kept without a verbatim quote")
                 vs = str(val or "").strip()
+                if key == "p_value" and prov == "visual_only" and vs.startswith("<"):
+                    desc_l = str(f.get("description") or "").lower()
+                    if re.search(r"\bno (?:significant )?differen|\bno (?:significant )?effect|\bunchanged\b|\bnot significant\b", desc_l):
+                        fail(f"{tag}: null/no-difference finding carries visual_only significance threshold {vs!r}")
                 if key == "p_value" and (prov == "estimated_from_figure" or vs.startswith("~")):
                     fail(f"{tag}: p_value cannot use ~ or estimated_from_figure")
                 elif prov == "estimated_from_figure" and not vs.startswith("~"):
                     fail(f"{tag}: {key} estimated_from_figure must start with ~")
                 elif vs.startswith("~") and prov != "estimated_from_figure":
                     fail(f"{tag}: {key} value starts with ~ without estimated_from_figure provenance")
-    ok(f"{data.name}/extracted.json: {len(papers)} papers ({with_findings} with findings), {nf} findings")
+    if start_pmid and start_pmid not in seen_pmids:
+        (fail if release else warn)(f"{data.name}: starting reference PMID {start_pmid} is absent from extracted.json")
+    if ft_total >= 10:
+        p_pct = 100.0 * ft_p / ft_total
+        n_pct = 100.0 * ft_n / ft_total
+        if p_pct < 30.0:
+            warn(f"{data.name}: low full-text p_value fill rate ({ft_p}/{ft_total} = {p_pct:.1f}% < 30%)")
+        if n_pct < 30.0:
+            warn(f"{data.name}: low full-text sample_size fill rate ({ft_n}/{ft_total} = {n_pct:.1f}% < 30%)")
+    ok(f"{data.name}/extracted.json: {len(papers)} papers ({with_findings} with findings), {nf} findings (ft stats: eff={ft_eff}/{ft_total}, p={ft_p}/{ft_total}, n={ft_n}/{ft_total})")
     return with_findings, nf
 
 
@@ -224,20 +279,23 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--data", default="data", help="frozen data dir (use 'out' for a pre-freeze local check)")
     ap.add_argument("--claims", default="CLAIMS.md")
+    ap.add_argument("--fulltext", default=None, help="optional fulltext cache dir for verbatim contiguous quote checks")
+    ap.add_argument("--release", action="store_true", help="fail closed on missing fulltext cache or abstract-only start_pmid")
     a = ap.parse_args()
     data = (ROOT / a.data).resolve()
+    ft_dir = (ROOT / a.fulltext).resolve() if a.fulltext else None
     if not data.is_dir():
         fail(f"data dir {a.data}/ not found: freeze not done (see FREEZE.md)")
     else:
         strict = data != (ROOT / "out").resolve()
         check_freeze(data, strict=strict)
         check_report(data)
-        counts = check_extracted(data)
+        counts = check_extracted(data, fulltext_dir=ft_dir, release=a.release)
         check_id_verification(data, strict=strict)
         check_workbook(data, counts, strict=strict)
         for sub in sorted(data.glob("H[1-5]")):
             if sub.is_dir() and (sub / "extracted.json").exists():
-                sc = check_extracted(sub)
+                sc = check_extracted(sub, fulltext_dir=ft_dir, release=a.release)
                 check_id_verification(sub, strict=strict)
                 check_workbook(sub, sc, strict=strict)
     check_claims(data, ROOT / a.claims)
