@@ -740,7 +740,7 @@
           },
           "sample_size": {
             "value": "3",
-            "quote": "n = 3",
+            "quote": "Student’s t test; n = 3",
             "provenance": "printed_in_text"
           },
           "physician_review": false,

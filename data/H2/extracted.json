@@ -353,7 +353,7 @@
           },
           "sample_size": {
             "value": "4",
-            "quote": "n = 4",
+            "quote": "Student’s t test; n = 4",
             "provenance": "printed_in_text"
           },
           "physician_review": false,
@@ -1254,9 +1254,9 @@
             "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": "0.02",
-            "quote": "We found greater protein levels of ARF6 in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig.",
-            "provenance": "visual_only"
+            "value": null,
+            "quote": null,
+            "provenance": null
           },
           "sample_size": {
             "value": "3",

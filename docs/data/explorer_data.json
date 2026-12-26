@@ -1382,7 +1382,7 @@
         "p_value": {
           "value": "<0.01",
           "provenance": "visual_only",
-          "quote": "However, protein levels of LAMP2 detected by western blot were significantly higher in APOE3 compared with APOE2, APOE4, and APOE-KO (E3 > E2 = E4 = KO) (Figures 4D and 4E)."
+          "quote": "Data represent mean ± SD (∗p < 0.05; ∗∗p < 0.01, one-way ANOVA with post hoc Tukey's multiple comparisons test)."
         },
         "sample_size": {
           "value": "3",
@@ -1629,7 +1629,7 @@
       "experimental_system": "Isogenic human iPSC-derived microglia (APOE4/4 vs APOE3/3) ± fibrillar Abeta42 challenge (Caveat: fAbeta innate immune trigger used; AD postmortem brain and J20 mouse arms of paper excluded per C1)",
       "relevance": "0.84",
       "effect_size": "~2.1x",
-      "p_value": "0.0148",
+      "p_value": "",
       "sample_size": "",
       "stats": {
         "effect_size": {
@@ -1638,9 +1638,9 @@
           "quote": "In accordance with these RNA-seq results, phenotypic measurements of LD-containing APOE4/4 iMGs indicate that they are dysfunctional in phagocytosis, accumulate lysosomes and secrete inflammation-associated chemokines as measured in the cell culture media (Fig. 3r,s and Extended Data Fig. 6f,g,i)."
         },
         "p_value": {
-          "value": "0.0148",
-          "provenance": "visual_only",
-          "quote": "In accordance with these RNA-seq results, phenotypic measurements of LD-containing APOE4/4 iMGs indicate that they are dysfunctional in phagocytosis, accumulate lysosomes and secrete inflammation-associated chemokines as measured in the cell culture media (Fig. 3r,s and Extended Data Fig. 6f,g,i)."
+          "value": "",
+          "provenance": "",
+          "quote": ""
         },
         "sample_size": {
           "value": "",
@@ -1769,7 +1769,7 @@
         "p_value": {
           "value": "<0.01",
           "provenance": "visual_only",
-          "quote": "We observed stronger signals of fluorescent filipin III in APOE4 vs. APOE3 astrocytes (Figure 3E). We next used flow cytometry analysis to better quantify the filipin III signal in individual cells, finding higher average fluorescent intensity in APOE4 compared to APOE3 astrocytes (Figure 3F)."
+          "quote": "n=8 images from three independent cultures. *P<0.05, **P<0.01, ***P<0.001."
         },
         "sample_size": {
           "value": "",
@@ -2844,7 +2844,7 @@
         "p_value": {
           "value": "<0.001",
           "provenance": "visual_only",
-          "quote": "Mirroring our RNA-seq analysis of decreased CD36 expression in APOE4 iMGLs, we observed decreased uptake of the green-fluorescent fatty-acid C12 BODIPY (C12 BODIPY) by APOE4 iMGLs (Figure 3I)."
+          "quote": "For all statistical tests, n.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM."
         },
         "sample_size": {
           "value": "12",
@@ -2887,7 +2887,7 @@
         "p_value": {
           "value": "<0.01",
           "provenance": "visual_only",
-          "quote": "Staining for intracellular neutral lipid stores known as lipid droplets with the fluorescent dye BODIPY reveals significantly greater lipid droplet content in APOE4 iMGLs in comparison to APOE3 iMGLs (Figure 3K)."
+          "quote": "For all statistical tests, n.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM."
         },
         "sample_size": {
           "value": "73-107",
@@ -2930,7 +2930,7 @@
         "p_value": {
           "value": "<0.01",
           "provenance": "visual_only",
-          "quote": "We found that the supernatant of APOE4 iMGL cultures were enriched in both APOE and cholesterol (Figure 5D)."
+          "quote": "All statistical testing was performed using unpaired t tests and (H) was corrected for multiple comparisons. N.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM."
         },
         "sample_size": {
           "value": "5",
@@ -3752,7 +3752,7 @@
         "sample_size": {
           "value": "4",
           "provenance": "printed_in_text",
-          "quote": "n = 4"
+          "quote": "Student’s t test; n = 4"
         }
       }
     },
@@ -4983,7 +4983,7 @@
       "experimental_system": "primary astrocytes from non-aged human APOE4-TR vs APOE3-TR knock-in mice (caveat: murine primary astrocytes, not human cells)",
       "relevance": "0.98",
       "effect_size": "~48%",
-      "p_value": "0.02",
+      "p_value": "",
       "sample_size": "3",
       "stats": {
         "effect_size": {
@@ -4992,9 +4992,9 @@
           "quote": "We found greater protein levels of ARF6 in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig."
         },
         "p_value": {
-          "value": "0.02",
-          "provenance": "visual_only",
-          "quote": "We found greater protein levels of ARF6 in ApoE4 primary astrocytes compared with ApoE3 primary astrocytes (Fig."
+          "value": "",
+          "provenance": "",
+          "quote": ""
         },
         "sample_size": {
           "value": "3",
