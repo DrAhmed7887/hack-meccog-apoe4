@@ -339,9 +339,9 @@
             "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": "0.01",
-            "quote": "F, RIPA and GnHCl fraction from the hippocampus of ApoE3-TR (n = 6) and ApoE4-TR (n = 8) mice were collected and ABCA1 and ApoE proteins were detected by Western blot.",
-            "provenance": "visual_only"
+            "value": null,
+            "quote": null,
+            "provenance": null
           },
           "sample_size": {
             "value": "8",

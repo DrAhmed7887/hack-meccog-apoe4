@@ -351,7 +351,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "However, protein levels of LAMP2 detected by western blot were significantly higher in APOE3 compared with APOE2, APOE4, and APOE-KO (E3 > E2 = E4 = KO) (Figures 4D and 4E).",
+            "quote": "Data represent mean ± SD (∗p < 0.05; ∗∗p < 0.01, one-way ANOVA with post hoc Tukey's multiple comparisons test).",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -545,9 +545,9 @@
             "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": "0.0148",
-            "quote": "In accordance with these RNA-seq results, phenotypic measurements of LD-containing APOE4/4 iMGs indicate that they are dysfunctional in phagocytosis, accumulate lysosomes and secrete inflammation-associated chemokines as measured in the cell culture media (Fig. 3r,s and Extended Data Fig. 6f,g,i).",
-            "provenance": "visual_only"
+            "value": null,
+            "quote": null,
+            "provenance": null
           },
           "sample_size": {
             "value": null,
@@ -645,7 +645,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "We observed stronger signals of fluorescent filipin III in APOE4 vs. APOE3 astrocytes (Figure 3E). We next used flow cytometry analysis to better quantify the filipin III signal in individual cells, finding higher average fluorescent intensity in APOE4 compared to APOE3 astrocytes (Figure 3F).",
+            "quote": "n=8 images from three independent cultures. *P<0.05, **P<0.01, ***P<0.001.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1445,7 +1445,7 @@
           },
           "p_value": {
             "value": "<0.001",
-            "quote": "Mirroring our RNA-seq analysis of decreased CD36 expression in APOE4 iMGLs, we observed decreased uptake of the green-fluorescent fatty-acid C12 BODIPY (C12 BODIPY) by APOE4 iMGLs (Figure 3I).",
+            "quote": "For all statistical tests, n.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1476,7 +1476,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "Staining for intracellular neutral lipid stores known as lipid droplets with the fluorescent dye BODIPY reveals significantly greater lipid droplet content in APOE4 iMGLs in comparison to APOE3 iMGLs (Figure 3K).",
+            "quote": "For all statistical tests, n.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM.",
             "provenance": "visual_only"
           },
           "sample_size": {
@@ -1507,7 +1507,7 @@
           },
           "p_value": {
             "value": "<0.01",
-            "quote": "We found that the supernatant of APOE4 iMGL cultures were enriched in both APOE and cholesterol (Figure 5D).",
+            "quote": "All statistical testing was performed using unpaired t tests and (H) was corrected for multiple comparisons. N.s. = not significant; *p-value < 0.05; **p-value < 0.01; ***p-value < 0.001; ****p-value < 0.0001. Error bars reflect SEM.",
             "provenance": "visual_only"
           },
           "sample_size": {

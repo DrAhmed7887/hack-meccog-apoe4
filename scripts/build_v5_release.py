@@ -357,19 +357,22 @@ def apply_visual_audit(pmid: str, f: dict, ft_blocks):
         fig_m = re.search(r"Fig\s+(S?\d+)", loc, re.I)
         fig_num = fig_m.group(1) if fig_m else ""
 
-        # Apply visually verified P value if currently missing
+        # Apply visually verified P value only when a verbatim legend quote passes verify_stat
+        ft_text = "\n".join(b.get("text", "") for b in ft_blocks)
         if ov.get("p_value") and not (f.get("p_value") or {}).get("value"):
             pv = ov["p_value"]
-            pq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["p_quote"]) or f.get("quote", "")
-            f["p_value"] = {"value": pv, "quote": pq, "provenance": "visual_only"}
-            applied = True
+            pq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["p_quote"])
+            if pq and extract.verify_stat("p_value", pv, pq, ft_text, provenance="visual_only"):
+                f["p_value"] = {"value": pv, "quote": pq, "provenance": "visual_only"}
+                applied = True
 
-        # Apply visually verified ~bar estimate if effect_size is missing or qualitative
+        # Apply visually verified ~bar estimate only when quote passes verify_stat
         cur_eff = (f.get("effect_size") or {}).get("value")
         if ov.get("eff_val") and (not cur_eff or str(cur_eff).strip().lower() == "qualitative"):
-            eq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["eff_quote"]) or f.get("quote", "")
-            f["effect_size"] = {"value": ov["eff_val"], "quote": eq, "provenance": "estimated_from_figure"}
-            applied = True
+            eq = find_verbatim_legend_snippet(ft_blocks, fig_num, ov["eff_quote"])
+            if eq and extract.verify_stat("effect_size", ov["eff_val"], eq, ft_text, provenance="estimated_from_figure"):
+                f["effect_size"] = {"value": ov["eff_val"], "quote": eq, "provenance": "estimated_from_figure"}
+                applied = True
 
         if applied:
             f["visual_audited"] = "2026-12-25"

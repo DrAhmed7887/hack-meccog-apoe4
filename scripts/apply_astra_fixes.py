@@ -220,12 +220,12 @@ def fix_hypothesis(hyp: str, src_data: dict) -> dict:
                 f["quote"] = "Note the ∼55% lower surface LRP1 positivity in ApoE4 relative to ApoE3 (****P = 4.8 × 10−−5, Student’s t test; n = 3)."
                 f["effect_size"] = {"value": "55%", "quote": "∼55% lower surface LRP1 positivity", "provenance": "printed_in_text"}
                 f["p_value"] = {"value": "4.8e-5", "quote": "****P = 4.8 × 10−−5", "provenance": "printed_in_text"}
-                f["sample_size"] = {"value": "3", "quote": "n = 3", "provenance": "printed_in_text"}
+                f["sample_size"] = {"value": "3", "quote": "Student’s t test; n = 3", "provenance": "printed_in_text"}
 
             if hyp == "H2" and pmid == "29946028" and loc == "Fig 4C":
                 # Cross-hypothesis sync: NHE6 protein n = 4 from Fig 4C legend
                 if not (f.get("sample_size") or {}).get("value"):
-                    f["sample_size"] = {"value": "4", "quote": "n = 4", "provenance": "printed_in_text"}
+                    f["sample_size"] = {"value": "4", "quote": "Student’s t test; n = 4", "provenance": "printed_in_text"}
 
             if hyp == "H1" and pmid == "29946028" and loc in ("Fig 3E", "Fig 5D"):
                 if "broad-spectrum" not in desc.lower() and "non-selective" not in desc.lower():
