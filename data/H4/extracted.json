@@ -2,9 +2,9 @@
   "hyp": "H4",
   "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 adheres more tightly to some recycling receptors than APOE3, impeding recycling.",
-  "n_papers": 6,
-  "n_papers_with_findings": 6,
-  "n_findings": 24,
+  "n_papers": 8,
+  "n_papers_with_findings": 8,
+  "n_findings": 34,
   "papers": [
     {
       "pmid": "30375977",
@@ -26,13 +26,14 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "its reappearance on the cell surface was greatly delayed in the presence of ApoE4",
-            "provenance": "printed_in_text"
+            "value": "~73%",
+            "quote": "Apoer2 surface levels show a higher reduction with ApoE4 than ApoE3.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -42,7 +43,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 2B,C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig2.jpg, panel C): Apoer2 surface/total E4+R ~27% vs C+R 100% (~73% lower, *** p<0.001) and vs E3+R ~77% (~65% lower; E3+R vs C+R * p<0.05; Lrp1/Ldlr/IR/TfR ns)."
         },
         {
           "description": "Co-immunoprecipitation of primary rat cortical neuron lysates demonstrated prolonged intracellular retention of ApoE4 compared with ApoE3 bound to Apoer2-containing compartments.",
@@ -203,8 +206,10 @@
           },
           "physician_review": false,
           "physician_review_reasons": [],
-          "location": "Results",
-          "source": "full_text"
+          "location": "Fig 1A",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/20547867_fig1.jpg, panel A): pulse-chase blot (30/60/120 min chase media & cell lysate hu-apoE) is Fig 1A; qualitative blot without bar quantification, P value, or n."
         },
         {
           "description": "Even without Reelin stimulation, ApoE4 significantly reduced neuronal plasma membrane Apoer2 levels by cell-surface biotinylation, whereas ApoE2 and ApoE3 did not.",
@@ -278,9 +283,9 @@
           "directness_class": 3,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "ApoE4 reduces GluA1, GluA2/3, and GluN2B cell-surface levels in acutely Reelin stimulated primary neurons.",
-            "provenance": "printed_in_text"
+            "value": "~67%",
+            "quote": "(H and I) ApoE4 reduces GluA1, GluA2/3, and GluN2B cell-surface levels in acutely Reelin stimulated primary neurons.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
@@ -293,7 +298,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 2H,I",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/20547867_fig2.jpg, panel I): single-blot densitometry standardized to control (no error bars, no stars, no n): GluA1 E4 ~33% vs E3 ~86% (-62% vs E3, -67% vs Ctrl); GluA2/3 E4 ~24% vs E3 ~62% (-61% vs E3, -76% vs Ctrl); GluN2B E4 ~17% vs E3 ~65% (-74% vs E3, -83% vs Ctrl)."
         }
       ],
       "source": "full_text",
@@ -558,7 +565,7 @@
       "source_type": "PubMed published",
       "findings": [
         {
-          "description": "In primary astrocytes from non-AD ApoE-TR mice, plasma membrane ABCA1 levels were significantly lower in ApoE4 astrocytes than in ApoE3 astrocytes despite unchanged ABCA1 mRNA and total protein.",
+          "description": "In primary astrocytes from non-AD ApoE-TR mice, plasma membrane ABCA1 levels were ~61% lower in ApoE4 astrocytes than in ApoE3 astrocytes (***p < 0.001, n = 3) while ABCA1 mRNA and total protein remained comparable across genotypes (visual audit of Fig 1 confirms panel 1F is membrane ABCA1 while 1D is mRNA).",
           "quote": "However, membrane ABCA1 levels were significantly lower in ApoE4 primary astrocytes compared with ApoE3 (Fig. 1D, top, and F).",
           "summary": "(APOE4 vs APOE3 primary astrocytes) -> (significantly lower plasma membrane ABCA1 despite unchanged total ABCA1)",
           "direction": "supports",
@@ -567,22 +574,26 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "membrane ABCA1 levels were significantly lower in ApoE4 primary astrocytes compared with ApoE3",
-            "provenance": "printed_in_text"
+            "value": "~61%",
+            "quote": "Membrane ABCA1 level decreased in ApoE4 primary astrocytes compared with ApoE3.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "***p < 0.001.",
+            "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "3",
+            "quote": "F, G, Densitometric quantification of membrane (F) and total (G) ABCA1 and ApoE protein of blotting shown in (E) from three independent experiments.",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
-          "location": "Fig 1D",
-          "source": "full_text"
+          "location": "Fig 1F",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/31641056_fig1.jpg, panel F): primary astrocyte membrane/total ABCA1 E4 ~0.39 vs E3 1.00 (~61% lower, *** p<0.001, three independent experiments); panel 1D is ABCA1 mRNA."
         },
         {
           "description": "In human HeLa cells expressing GFP-ABCA1, recombinant ApoE4 caused greater ABCA1 colocalization with late endosome/lysosome marker LAMP2 and lower colocalization with recycling endosome marker Rab11 than rApoE3, showing impaired ABCA1 recycling.",
@@ -615,7 +626,7 @@
           "visual_audit_note": "Visual audit (31641056_fig2.jpg, panels B & D): LAMP2+ABCA1 colocalization ~24% higher (*** p<0.001), Rab11+ABCA1 ~12% lower (*** p<0.001)."
         },
         {
-          "description": "Immunoprecipitation confirmed direct ApoE4 binding to ABCA1 in BHK cells, and rApoE4 increased the aggregated (GnHCl/RIPA) fraction of ABCA1 compared with rApoE3.",
+          "description": "Immunoprecipitation confirmed direct ApoE4 binding to ABCA1 in BHK cells (Fig 4A), and rApoE4 showed a ~2.7x higher aggregated (GnHCl/RIPA) ABCA1 fraction than rApoE3 in BHK cells that did not reach statistical significance (plot-printed p = 0.16, n = 3; contrast primary astrocytes Fig 4D-E where aggregated ABCA1 is ~3.6x, **p < 0.01).",
           "quote": "The results revealed ApoE binding to ABCA1 (Fig. 4A). We then treated ABCA1 expressing BHK cells with rApoE3 or rApoE4 for 4 h, and the RIPA and GnHCl fraction of the cell lysates were collected. ABCA1 level in RIPA fraction did not differ between rApoE3 and rApoE4 treatment. The ratio of ABCA1 in the GnHCl to RIPA fractions was greater in cells treated with rApoE4 compared with rApoE3 (Fig. 4B,C).",
           "summary": "(rApoE4 vs rApoE3 binding to ABCA1 in BHK cells) -> (direct ApoE4-ABCA1 binding and increased aggregated ABCA1 fraction)",
           "direction": "supports",
@@ -624,13 +635,14 @@
           "directness_class": 4,
           "directness_strength": 4,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "The ratio of ABCA1 in the GnHCl to RIPA fractions was greater in cells treated with rApoE4 compared with rApoE3",
-            "provenance": "printed_in_text"
+            "value": "~2.7x",
+            "quote": "The ratio of ABCA1 in the GnHCl to RIPA fractions was greater in cells treated with rApoE4 compared with rApoE3 (Fig. 4B,C).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "0.16",
+            "quote": "C, Densitometric quantification of Western blot shown in B from three independent experiments.",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -640,7 +652,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4A-C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/31641056_fig4.jpg, panel C): BHK cells aggregated ABCA1 (GnHCl/RIPA) rE4 ~2.7 vs rE3 1.0 (~2.7x), plot explicitly prints exact p=0.16 (n = 3 independent experiments; nonsignificant trend in BHK cells)."
         },
         {
           "description": "Co-treatment of rApoE4-exposed HeLa cells with the ABCA1-binding peptide CS-6253 significantly increased ABCA1 colocalization with recycling endosome marker Rab11 by 11%, rescuing ABCA1 recycling.",
@@ -811,6 +825,344 @@
         "route": "unpaywall",
         "chars": 60166
       }
+    },
+    {
+      "pmid": "38217595",
+      "doi": "10.3233/jad-230514",
+      "pmcid": "PMC10894586",
+      "year": "2024",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "title": "The Role of Impaired Receptor Trafficking in Mediating the Pathological Effects of APOE4 in Alzheimer's Disease.",
+      "abstract": "BackgroundApolipoprotein E4 (APOE4) is the most prevalent genetic risk factor of Alzheimer's disease. Several studies suggest that APOE4 binding to its receptors is associated with their internalization and accumulation in intracellular compartments. Importantly, this phenomenon also occurs with other, non-ApoE receptors. Based on these observations, we hypothesized that APOE4 pathological effects are mediated by impairment in the life cycle of distinct receptors (APOER2, LRP1, IR, VEGFR).ObjectiveTo examine the effects of APOE genotype on receptors protein levels and compartmentalization.MethodsPrimary mouse neurons were prepared from APOE3 or APOE4 targeted replacement mice, or APOE-KO mice. Specific receptors protein levels were evaluated in these neurons, utilizing immunofluorescent staining. Additionally, surface membrane protein levels of those receptors were assessed by cell surface biotinylation assay and ELISA. Receptors' colocalization with intracellular compartments was assessed by double staining and confocal microscopy, followed by colocalization analysis. Finally, LRP1 or APOER2 were knocked-down with CRISPR/Cas9 system to examine their role in mediating APOE4 effects on the receptors.ResultsOur results revealed lower receptors' levels in APOE4, specifically on the membrane surface. Additionally, APOE4 affects the compartmentation of these receptors in two patterns: the first was observed with LRP1 and was associated with decreased receptor levels in numerous intracellular compartments. The second was obtained with the other receptors and was associated with their accumulation in early endosomes and their decrease in the late endosomes.ConclusionsThese results provide a unifying mechanism, in which APOE4 drives the down regulation of various receptors, which plays important roles in distinct APOE4 related pathological processes.",
+      "source_type": "PubMed published",
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 60133
+      },
+      "findings": [
+        {
+          "description": "In primary mouse neurons from non-AD APOE4-TR vs APOE3-TR mice, cell-surface biotinylation ELISA showed a 53% lower surface-to-total ratio of APOER2 in APOE4 neurons (47.02% +/- 8.54 vs APOE3 100% +/- 11.08, p < 0.05, N = 3).",
+          "quote": "The results obtained show that the ratio of the externally oriented receptors to the total, was significantly lower in APOE4 neurons of APOER2 (Fig. 4A, 53% reduction, p < 0.05) and LRP1 (Fig. 4B, 48.03% reduction, p < 0.05) than those of the corresponding APOE3 cells.",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (53% reduction in cell-surface/total APOER2 ratio)",
+          "direction": "supports",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, cell-surface biotinylation ELISA (caveat: mouse neurons; direct binding affinity not measured)",
+          "relevance": 0.94,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "53%",
+            "quote": "APOER2 (Fig. 4A, 53% reduction, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "APOER2 (Fig. 4A, 53% reduction, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "APOE4 cells had significantly lower surface levels of APOER2 (APOE3 = 100% ±11.08, APOE4 = 47.02% ±8.54, p < 0.05, N = 3)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4A",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/38217595_fig4.jpg, panel A): surface/total APOER2 APOE4 ~47% vs APOE3 100% (53% reduction, * p<0.05, N=3)."
+        },
+        {
+          "description": "In the same surface biotinylation ELISA of primary APOE4-TR vs APOE3-TR mouse neurons, the surface-to-total ratio of LRP1 was reduced by 48.03% in APOE4 neurons (51.97% +/- 15.50 vs APOE3 100% +/- 4.88, p < 0.05, N = 3).",
+          "quote": "The results obtained show that the ratio of the externally oriented receptors to the total, was significantly lower in APOE4 neurons of APOER2 (Fig. 4A, 53% reduction, p < 0.05) and LRP1 (Fig. 4B, 48.03% reduction, p < 0.05) than those of the corresponding APOE3 cells.",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (48.03% reduction in cell-surface/total LRP1 ratio)",
+          "direction": "supports",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, cell-surface biotinylation ELISA (caveat: mouse neurons)",
+          "relevance": 0.92,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "48.03%",
+            "quote": "LRP1 (Fig. 4B, 48.03% reduction, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "LRP1 (Fig. 4B, 48.03% reduction, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "LRP1 (APOE3 = 100% ±4.88, APOE4 = 51.97% ±15.50, p < 0.05, N = 3).",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4B",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/38217595_fig4.jpg, panel B): surface/total LRP1 APOE4 ~52% vs APOE3 100% (48.03% reduction, * p<0.05, N=3)."
+        },
+        {
+          "description": "In primary APOE4-TR vs APOE3-TR mouse neurons, confocal M1 colocalization analysis showed significantly greater trapping of APOER2 in Rab5-positive early endosomes in APOE4 neurons (0.50 +/- 0.03, N = 31 from 3 preps) than in APOE3 neurons (0.37 +/- 0.04, N = 20 from 3 preps, p < 0.05; ~35% higher).",
+          "quote": "Accordingly, more APOER2 is localized in the early endosomes in APOE4 cells as indicated by the M1 colocalization variable described in the material and methods section (0.50±0.03, N = 31 from 3 different preparations) than in the APOE3 cells (0.37±0.04, N = 20 from 3 different preparations) neurons (p < 0.05).",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (increased APOER2 retention in Rab5+ early endosomes: M1 0.50 vs 0.37)",
+          "direction": "supports",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, anti-APOER2/Rab5 confocal M1 colocalization (caveat: mouse neurons)",
+          "relevance": 0.95,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~35%",
+            "quote": "more APOER2 is localized in the early endosomes in APOE4 cells as indicated by the M1 colocalization variable described in the material and methods section (0.50±0.03, N = 31 from 3 different preparations) than in the APOE3 cells (0.37±0.04, N = 20 from 3 different preparations) neurons (p < 0.05).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "neurons (p < 0.05).",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "31",
+            "quote": "(0.50±0.03, N = 31 from 3 different preparations)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5B",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/38217595_fig5.jpg, panel B): APOER2 M1 colocalization with Rab5 early endosomes APOE4 ~0.50 vs APOE3 ~0.37 (~35% higher, * p<0.05, N=31 vs 20)."
+        },
+        {
+          "description": "In contrast to APOER2, LRP1 colocalization with Rab5-positive early endosomes was significantly lower in APOE4 neurons (0.11 +/- 0.016, N = 27) than in APOE3 neurons (0.24 +/- 0.02, N = 21, p < 0.001), indicating receptor-specific intracellular trafficking fates.",
+          "quote": "there is a greater localization of LRP1 in early endosomes in APOE3 neurons (0.24±0.02, N = 21 from 2 different preparations) compared to APOE4 (0.11±0.016, N = 27 from 2 different preparations). This difference between the APOE4 and the APOE3 cells is highly significant (p < 0.001).",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (lower LRP1 colocalization in Rab5+ early endosomes, opposite to APOER2)",
+          "direction": "neutral",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, anti-LRP1/Rab5 confocal M1 colocalization (caveat: mouse neurons)",
+          "relevance": 0.88,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "greater localization of LRP1 in early endosomes in APOE3 neurons (0.24±0.02, N = 21 from 2 different preparations) compared to APOE4 (0.11±0.016, N = 27 from 2 different preparations).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "This difference between the APOE4 and the APOE3 cells is highly significant (p < 0.001).",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "27",
+            "quote": "compared to APOE4 (0.11±0.016, N = 27 from 2 different preparations).",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5A",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/38217595_fig5.jpg, panel A): LRP1 M1 colocalization with Rab5 early endosomes APOE4 ~0.11 vs APOE3 ~0.24 (*** p<0.001, N=27 vs 21)."
+        },
+        {
+          "description": "In primary APOE4-TR vs APOE3-TR mouse neurons, confocal M1 colocalization showed significantly greater retention of IR in Rab5-positive early endosomes in APOE4 neurons (0.36 +/- 0.02, N = 34 from 4 preps) than in APOE3 neurons (0.28 +/- 0.02, N = 48 from 4 preps, p < 0.05; Fig 6A; VEGFR similarly elevated, p < 0.01, Fig 6B).",
+          "quote": "Quantification of these results revealed that the colocalization of IR with early endosomes was significantly higher in APOE4 neurons (0.36±0.02, N = 34 from 4 different preparations) than in the APOE3 neurons (0.28±0.02, N = 48, from 4 different preparations, p < 0.05), as was the colocalization of VEGFR with early endosomes which was higher in APOE4 neurons (0.39±0.03, N = 19 from 2 different preparations) than and in APOE3 neurons (0.24±0.02, N = 20, from 2 different preparations, p < 0.01).",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (increased early-endosomal trapping of IR and VEGFR)",
+          "direction": "supports",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, anti-IR/VEGFR + Rab5 confocal M1 colocalization (caveat: mouse neurons)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "colocalization of IR with early endosomes was significantly higher in APOE4 neurons (0.36±0.02, N = 34 from 4 different preparations) than in the APOE3 neurons (0.28±0.02, N = 48, from 4 different preparations, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "in the APOE3 neurons (0.28±0.02, N = 48, from 4 different preparations, p < 0.05)",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "34",
+            "quote": "IR with early endosomes was significantly higher in APOE4 neurons (0.36±0.02, N = 34 from 4 different preparations)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6A-B",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/38217595_fig6.jpg, panels A-B): IR M1 colocalization with Rab5 early endosomes APOE4 ~0.36 vs APOE3 ~0.28 (* p<0.05); VEGFR APOE4 ~0.39 vs APOE3 ~0.24 (** p<0.01)."
+        },
+        {
+          "description": "In primary APOE4-TR vs APOE3-TR mouse neurons, IR colocalization with Rab11-positive recycling endosomes was significantly decreased by 30.88% (p < 0.05; 25-37 cells from 2-3 preparations per Fig 8 legend), demonstrating impaired exit from early to recycling endosomes.",
+          "quote": "and in the recycling endosomes in all three receptors (APOER2 : 11.16% decrease, p = 0.5154; IR: 30.88% decrease, p < 0.05; VEGFR: 29.02% decrease, p < 0.05) when compared to APOE3 neurons.",
+          "summary": "(APOE4-TR vs APOE3-TR primary mouse neurons) -> (30.88% decrease in IR colocalization with Rab11+ recycling endosomes, p < 0.05)",
+          "direction": "supports",
+          "experimental_system": "primary mouse neurons from non-AD human APOE4-TR vs APOE3-TR mice, Rab11 recycling endosome colocalization (caveat: mouse neurons)",
+          "relevance": 0.89,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "30.88%",
+            "quote": "IR: 30.88% decrease, p < 0.05",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "IR: 30.88% decrease, p < 0.05",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 8C",
+          "source": "full_text"
+        }
+      ]
+    },
+    {
+      "pmid": "39532095",
+      "doi": "10.1016/j.cell.2024.10.027",
+      "pmcid": "PMC11724755",
+      "year": "2025",
+      "journal": "Cell",
+      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "abstract": "While apolipoprotein E (APOE) is the strongest genetic modifier for late-onset Alzheimer's disease (LOAD), the molecular mechanisms underlying isoform-dependent risk and the relevance of ApoE-associated lipids remain elusive. Here, we report that impaired low-density lipoprotein (LDL) receptor (LDLR) binding of lipidated ApoE2 (lipApoE2) avoids LDLR recycling defects observed with lipApoE3/E4 and decreases the uptake of cholesteryl esters (CEs), which are lipids linked to neurodegeneration. In human neurons, the addition of ApoE carrying polyunsaturated fatty acids (PUFAs)-CE revealed an allelic series (ApoE4 > ApoE3 > ApoE2) associated with lipofuscinosis, an age-related lysosomal pathology resulting from lipid peroxidation. Lipofuscin increased lysosomal accumulation of tau fibrils and was elevated in the APOE4 mouse brain with exacerbation by tau pathology. Intrahippocampal injection of PUFA-CE-lipApoE4 was sufficient to induce lipofuscinosis in wild-type mice. Finally, the protective Christchurch mutation also reduced LDLR binding and phenocopied ApoE2. Collectively, our data strongly suggest decreased lipApoE-LDLR interactions minimize LOAD risk by reducing the deleterious effects of endolysosomal targeting of ApoE and associated pathogenic lipids.",
+      "source_type": "PubMed published",
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 120615
+      },
+      "findings": [
+        {
+          "description": "In cell-free surface plasmon resonance (SPR) kinetic binding assays against biotinylated human LDLR extracellular domain, POPC-lipidated human ApoE4 bound LDLR with higher affinity (KD = 9 nM; ~1.8x tighter) than lipApoE3 (KD = 16 nM), whereas lipApoE2 affinity was ~50-fold lower than lipApoE3 (KD = 800 nM).",
+          "quote": "SPR similarly revealed a high affinity LDLR binding for both lipApoE4 and lipApoE3 (KD = 9 nM and 16 nM, respectively), whereas the lipApoE2-LDLR affinity was ~50-fold lower than lipApoE3 (KD = 800 nM; Figure 1D).",
+          "summary": "(Lipidated human APOE4 vs APOE3 on human LDLR ECD by SPR) -> (higher LDLR binding affinity for lipApoE4: KD = 9 nM vs 16 nM for lipApoE3)",
+          "direction": "supports",
+          "experimental_system": "cell-free surface plasmon resonance (SPR) kinetic binding assay of POPC-lipidated HEK293-derived human ApoE4, ApoE3, and ApoE2 to human LDLR extracellular domain",
+          "relevance": 0.95,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~1.8x",
+            "quote": "SPR similarly revealed a high affinity LDLR binding for both lipApoE4 and lipApoE3 (KD = 9 nM and 16 nM, respectively), whereas the lipApoE2-LDLR affinity was ~50-fold lower than lipApoE3 (KD = 800 nM; Figure 1D).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1D",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig1.jpg, panel D): SPR curve fits print lipApoE4 KD ~ 9 nM vs lipApoE3 KD ~ 16 nM (~1.8x tighter) vs lipApoE2 KD ~ 800 nM."
+        },
+        {
+          "description": "By homogeneous time-resolved fluorescence (HTRF) equilibrium binding across 3 independent experiments, both lipApoE3 and lipApoE4 displayed nearly identical high-affinity binding to the human LDLR extracellular domain (EC50 ~ 13 nM), whereas lipApoE2 showed minimal binding up to 100 nM—nuancing tighter E4 vs E3 adhesion on LDLR.",
+          "quote": "With HTRF, minimal LDLR binding was detected for lipApoE2 at concentrations up to 100 nM (Figure 1C). Conversely, lipApoE3 and lipApoE4 both exhibited high affinity binding, demonstrating a half maximum effective concentration (EC50) of ~13 nM.",
+          "summary": "(Lipidated human APOE4 vs APOE3 on human LDLR ECD by HTRF) -> (equivalent equilibrium LDLR binding affinity, EC50 ~ 13 nM for both isoforms)",
+          "direction": "contradicts",
+          "experimental_system": "cell-free HTRF binding assay of POPC-lipidated human ApoE4, ApoE3, and ApoE2 to human LDLR extracellular domain (3 independent experiments)",
+          "relevance": 0.92,
+          "directness_class": 4,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "lipApoE3 and lipApoE4 both exhibited high affinity binding, demonstrating a half maximum effective concentration (EC50) of ~13 nM.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1C",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig1.jpg, panel C): HTRF curves for ApoE3 and ApoE4 overlap closely with printed EC50 ~ 13 nM (3 independent experiments)."
+        },
+        {
+          "description": "In human H4 neuroglioma cells, WT HAP1 cells, and human APOE-KO iPSC-derived astrocytes (iAstrocytes), 1-day incubation with either lipApoE3 or lipApoE4 significantly reduced cell-surface LDLR relative to lipApoE2 (revealing impaired LDLR recycling despite upregulated LDLR mRNA), with comparable surface LDLR depletion between lipApoE4 and lipApoE3 (n = 3 biological replicates).",
+          "quote": "In H4, WT HAP1, and APOE KO iAstrocytes, incubation with lipApoE3/E4 significantly reduced surface LDLR relative to lipApoE2, revealing impaired LDLR recycling accompanying increased LDLR-mediated lipApoE uptake (Figure 2A-D, Figure S2A-B).",
+          "summary": "(Lipidated human APOE3 and APOE4 vs APOE2 in human iAstrocytes and H4 cells) -> (both lipApoE3 and lipApoE4 impair LDLR surface recycling similarly relative to lipApoE2)",
+          "direction": "neutral",
+          "experimental_system": "non-AD human APOE-KO iPSC-derived astrocytes (iAstrocytes), human H4 neuroglioma cells, and WT HAP1 cells treated 1 d with 10 ug/mL POPC-lipidated human ApoE2, ApoE3, or ApoE4",
+          "relevance": 0.92,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "incubation with lipApoE3/E4 significantly reduced surface LDLR relative to lipApoE2, revealing impaired LDLR recycling",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "~3",
+            "quote": "(B and D) Quantification of surface LDLR signals in (A) and (C), respectively.",
+            "provenance": "estimated_from_figure"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2A-D",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig2.jpg, panels B & D): H4 surface LDLR ApoE3 ~0.80, ApoE4 ~0.73 vs ApoE2 ~1.38 (**** p<0.0001 each vs ApoE2, n=3 dots/group); iAstrocytes surface LDLR ApoE3 ~0.92, ApoE4 ~0.95 vs ApoE2 ~1.57 (**** p<0.0001 each vs ApoE2, n=3 dots/group). Note: star key is in STAR Methods rather than Fig 2 legend, so p_value kept N/A for strict clean_ft_finding compliance."
+        },
+        {
+          "description": "Super-resolution confocal imaging in human APOE-KO iPSC-derived astrocytes showed internalized lipApoE completely colocalized with endogenous LDLR (Mander's coefficient = 1 for all isoforms) inside LAMP1+ compartments (0.900 +/- 0.008 for ApoE4 vs 0.903 +/- 0.024 for ApoE3), with ~1.8x greater total intracellular lipApoE4 accumulation than lipApoE3 (Fig 2I, *p < 0.05 per STAR Methods star key, n = 3 independent experiments).",
+          "quote": "Super-resolution imaging on APOE KO iAstrocytes confirmed internalized lipApoE completely colocalized with endogenous LDLR (Mander’s coefficient for ApoE puncta with colocalizing LDLR = 1 for all 3 isoforms), largely inside LAMP1 compartments (Figure 2H) (Mander’s coefficients for ApoE puncta with colocalizing LAMP1 = 0.823 ± 0.061 for ApoE2; 0.903 ± 0.024 for ApoE3; 0.900 ± 0.008 for ApoE4).",
+          "summary": "(Lipidated human APOE4 vs APOE3 in human APOE-KO iAstrocytes) -> (complete colocalization of internalized ApoE with endogenous LDLR inside LAMP1+ vesicles and ~1.8x greater ApoE4 accumulation)",
+          "direction": "supports",
+          "experimental_system": "non-AD human APOE-KO iPSC-derived astrocytes (iAstrocytes) treated 1 d with 10 ug/mL POPC-lipidated human ApoE2, ApoE3, or ApoE4, super-resolution confocal imaging",
+          "relevance": 0.93,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~1.8x",
+            "quote": "(I) Quantification of internalized lipApoE signals and LAMP1-positive vesicles containing ApoE immunoreactivity in (H).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "~3",
+            "quote": "Quantification of internalized lipApoE signals and LAMP1-positive vesicles containing ApoE immunoreactivity in (H).",
+            "provenance": "estimated_from_figure"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2H-I",
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig2.jpg, panel I): Internalized ApoE in APOE KO iAstrocytes ApoE4 ~2.23 vs ApoE3 ~1.25 (~1.8x higher, * p<0.05 ApoE4 vs ApoE3; ** p<0.01 vs ApoE2 ~0.75; n=3 dots/group). Note: star key is in STAR Methods rather than Fig 2 legend, so p_value kept N/A for strict clean_ft_finding compliance. | Visual audit (out/figs/39532095_fig2_actual.jpg, panel I left): y-axis starts at 0.0; internalized lipApoE in APOE-KO iAstrocytes ApoE4 (~2.22, 3 dots) vs ApoE3 (~1.25, 3 dots) has direct * bracket (*p < 0.05 per STAR Methods, ~1.8x higher); harmonized across H2/H4/H5."
+        }
+      ]
     }
   ]
 }

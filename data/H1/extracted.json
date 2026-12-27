@@ -2,9 +2,9 @@
   "hyp": "H1",
   "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes reduced endosome pH compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes reduced endosome pH compared with APOE3.",
-  "n_papers": 4,
-  "n_papers_with_findings": 4,
-  "n_findings": 15,
+  "n_papers": 6,
+  "n_papers_with_findings": 6,
+  "n_findings": 22,
   "papers": [
     {
       "pmid": "29946028",
@@ -219,13 +219,14 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "Increasing concentrations progressively restored normal surface recycling of Apoer2 in the presence of ApoE4",
-            "provenance": "printed_in_text"
+            "value": "~5.5x",
+            "quote": "EMD87580 increases the Reelin-induced surface expression of Apoer2 in ApoE4-treated neurons in a dose-dependent manner.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -235,7 +236,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4B-C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig4.jpg, panel C): E4+EMD87580 surface/total Apoer2 rises from ~23% (0 uM) to ~54% (0.3 uM, ** p<0.01), ~83% (1 uM, *** p<0.001), and ~128% (3 uM, ****, ~5.5x vs 0 uM, full rescue to Con ~113%; legend key defines *** p<0.001)."
         },
         {
           "description": "Increasing endosomal pH with the V-ATPase proton-pump inhibitor Bafilomycin reversed the EMD87580-mediated rescue of Apoer2 trafficking in ApoE4-treated primary neurons, renewing the recycling impairment (mechanistic context: neuronal NHE6-depletion rescue reflects intervention response, not baseline APOE4 vs APOE3 endosomal pH).",
@@ -247,13 +250,14 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "reverses the correction of the ApoE4 recycling deficit by EMD87580 and results in renewed impairment of Apoer2 trafficking",
-            "provenance": "printed_in_text"
+            "value": "~66%",
+            "quote": "Bafilomycin, a proton pump inhibitor, counteracts the effect of EMD87580 on Apoer2 recycling in a dose-dependent manner.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -263,7 +267,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4F-G",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig4.jpg, panel G): 100 nM Bafilomycin reduces ApoE4+3 uM EMD87580 surface/total Apoer2 from ~100% back to ~34% (~66% drop, *** p<0.001 vs Con 100%; 50 nM Baf ~53%, ** p<0.01 vs Con)."
         },
         {
           "description": "Selective shRNA knockdown of endosomal NHE6 (which lowers early endosomal pH), but not NHE1, 5, 7, 8, or 9, completely restored plasma membrane Apoer2 expression in ApoE4-treated primary neurons (mechanistic context: neuronal NHE6-depletion rescue reflects intervention response, not baseline APOE4 vs APOE3 endosomal pH).",
@@ -306,13 +312,14 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "completely restored Apoer2 and glutamate receptor surface expression, while the scrambled shRNA had no effect",
-            "provenance": "printed_in_text"
+            "value": "~73%",
+            "quote": "Lentiviral shRNA directed against NHE6 restores the ApoE4-induced trafficking deficits of surface receptors.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001.",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -321,8 +328,10 @@
           },
           "physician_review": false,
           "physician_review_reasons": [],
-          "location": "Results > shRNA knockdown of NHE6 restores normal trafficking of Apoer2, AMPA and NMDA receptors in the presence of ApoE4",
-          "source": "full_text"
+          "location": "Fig 6B-F",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig6.jpg, panels C-F): E4+R and E4+R+scramble reduce surface/total Apoer2, GluN2B, GluA1, GluA2/3 to ~23-29% (~71-77% lower vs C+R 100%, *** p<0.001 across all 4 panels), restored to ~94-100% by EMD87580 and shNHE6(a/b/c)."
         }
       ],
       "fulltext": {
@@ -416,17 +425,21 @@
             "provenance": "printed_in_text"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*p < 0.05. Statistical analysis was performed using Student’s t-test.",
+            "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "~29-49",
+            "quote": "N-numbers for each genotype group and treatment are indicated in panels A–D.",
+            "provenance": "estimated_from_figure"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5D,H",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/34617884_fig5.jpg, panels D & H): panel D prints Control (n=29) and Reelin (n=49) slices for Slc9a6fl;CAG-CreERT2;ApoeAPOE4; panel H shows significant Reelin LTP enhancement (* p<0.05) at 1-60 min (~1.44 vs ~1.33), 1-20 min (~1.45 vs ~1.32), and 21-40 min (~1.46 vs ~1.35)."
         }
       ],
       "fulltext": {
@@ -461,8 +474,9 @@
             "provenance": "printed_in_text"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "p < 0.05 (*), p < 0.01 (**), p < 0.001 (***)",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -472,7 +486,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4G",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/32517777_fig4.jpg, panel g): Lysosomal pH APOE4 ~4.66 vs APOE3 ~4.52 (+0.14 pH units more alkaline; *** p<0.001, N=3)."
         },
         {
           "description": "Western blot analysis showed that expression of the proton-pump V-ATPase subunit V0D1 was significantly higher in immortalized APOE4 astrocytes than in APOE3 astrocytes.",
@@ -484,13 +500,14 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "expression of V-ATPase subunit V0D1, which is highly expressed in astrocytes [61], was higher in APOE4 cells than in APOE3 cells",
-            "provenance": "printed_in_text"
+            "value": "~25%",
+            "quote": "f Quantification of V-ATPase subunit V0D1 with western blot, normalized to β-actin expression (N = 4).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "p < 0.05 (*), p < 0.01 (**), p < 0.001 (***)",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "4",
@@ -500,7 +517,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4F",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/32517777_fig4.jpg, panel f): V-ATPase V0D1 protein APOE4 ~1.25 vs APOE3 1.00 (~25% higher, * p<0.05, N=4)."
         }
       ],
       "fulltext": {
@@ -508,6 +527,256 @@
         "route": "pmc_oa",
         "chars": 84514
       }
+    },
+    {
+      "pmid": "40845853",
+      "doi": "10.1016/j.stemcr.2025.102607",
+      "pmcid": "PMC12447338",
+      "year": "2025",
+      "journal": "Stem cell reports",
+      "title": "ApoE4 disrupts intracellular trafficking and iron homeostasis in a reproducible iPSC-based model of human brain endothelial cells.",
+      "abstract": "Transferrin receptor in brain endothelial cells can deliver therapeutic antibodies to the brain via transcytosis across the blood-brain barrier (BBB). Whether receptor transport remains intact in Alzheimer disease is still a major open question. Here, we investigated whether apolipoprotein E4 (ApoE4), the major genetic risk factor for Alzheimer disease, altered intracellular transport in human brain endothelial cells. To achieve this, we first developed a reproducible protocol for induced pluripotent stem cells based on a defined chemical cocktail and extracellular matrix support to differentiate brain endothelial cells (iCE-BECs). Multi-omics profiling and functional transport assays showed that iCE-BECs have a brain endothelial gene signature and recapitulate receptor-mediated transcytosis of a clinically validated Brainshuttle antibody against transferrin receptor. Engineered iCE-BECs homozygous for ApoE4 had impaired endosome maturation, increased transferrin receptor expression, and reduced cytoplasmic iron. Our data revealed that ApoE4 can impact intracellular transport and iron homeostasis at the BBB in a cell-autonomous manner.",
+      "source_type": "PubMed published",
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 64406
+      },
+      "findings": [
+        {
+          "description": "In two independent pairs of non-AD, non-aged isogenic human iPSC-derived brain endothelial cells (iCE-BECs), ratiometric live-cell imaging of Transferrin-pHrodo-Red to Transferrin-AlexaFluor647 per endosome showed a significantly lower fluorescence ratio in APOE4 vs APOE3 cells, indicating a higher (less acidic) early endosomal pH in APOE4 (two-way ANOVA genetic variant main effect **p < 0.01, n = 3 independent differentiations, 30 cells/experiment per isogenic pair).",
+          "quote": "We found that ApoE4 iCE-BECs had increased signal for each of the Tf-fluorescent conjugates but a lower fluorescence ratio (Figures 5E and 5F). This result points to a higher uptake of Tf and to a higher endosomal pH (i.e., less acidic) in ApoE4 iCE-BECs.",
+          "summary": "(APOE4 vs isogenic APOE3 human iPSC brain endothelial cells) -> (lower Tf-pHrodo-Red/Tf647 ratio, indicating higher/less acidic early endosomal pH)",
+          "direction": "contradicts",
+          "experimental_system": "two independent pairs of isogenic non-AD human iPSC-derived brain endothelial cells (iCE-BECs: Bioni037-A/A4 and Alstem iPS26/iPS16), homozygous APOE4 vs APOE3",
+          "relevance": 0.99,
+          "directness_class": 1,
+          "directness_strength": 1,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "ApoE4 iCE-BECs had increased signal for each of the Tf-fluorescent conjugates but a lower fluorescence ratio (Figures 5E and 5F).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "Significant main effect of genetic variant on the ratio, ∗∗p < 0.01; no significant main effect of iPSC line on the ration; and no significant interaction between iPSC line and genetic variant on the ratio by two-way ANOVA with n = 3 independent differentiations with 30 cells per experiment for each isogenic pair.",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "two-way ANOVA with n = 3 independent differentiations with 30 cells per experiment for each isogenic pair.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5E-F",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/40845853_fig5.jpg, panel F): Tf-pHrodo-Red/Tf647 median ratio lower in ApoE4 vs ApoE3 in both isogenic pair 1 and pair 2; plot prints Two-Way ANOVA Genetic variant ** (p<0.01), iPSC line ns, Interaction ns."
+        },
+        {
+          "description": "In both isogenic pairs of human iPSC-derived brain endothelial cells (iCE-BECs), APOE4 increased EEA1-positive early endosome number (**p < 0.01) and mean integral vesicular EEA1 intensity per endosome (***p < 0.001; two-way ANOVA, n = 3 independent differentiations, ~200 cells/condition), corroborated by larger and more numerous endosomes on transmission electron microscopy.",
+          "quote": "We found that the number of early endosomes (labeled by EEA1) was higher in ApoE4 compared to ApoE3 iCE-BECs (Figures 5A and 5C). In addition, the total amount of EEA1 per endosome was also higher in ApoE4 compared to ApoE3 iCE-BECs (Figure 5B).",
+          "summary": "(APOE4 vs isogenic APOE3 human iPSC brain endothelial cells) -> (increased EEA1+ early endosome number and EEA1 intensity per endosome)",
+          "direction": "neutral",
+          "experimental_system": "two independent pairs of isogenic non-AD human iPSC-derived brain endothelial cells (iCE-BECs: Bioni037-A/A4 and Alstem iPS26/iPS16), homozygous APOE4 vs APOE3",
+          "relevance": 0.84,
+          "directness_class": 3,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "the number of early endosomes (labeled by EEA1) was higher in ApoE4 compared to ApoE3 iCE-BECs",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "Significant main effect of genetic variant on EEA1 intensity, ∗∗∗p < 0.001, no significant main effect of iPSC line on EEA1 intensity and no significant interaction between iPSC line and genetic variant.",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "by two-way ANOVA with n = 3 independent differentiations with approximately 200 cells per condition.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5A-C",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/40845853_fig5.jpg, panels B-C): EEA1 vesicular integral intensity (*** p<0.001) and endosome number per 1000 um2 (** p<0.01) higher in ApoE4 vs ApoE3 in both isogenic pairs."
+        },
+        {
+          "description": "Live-cell imaging of fluorescent transferrin trafficking in human iPSC-derived brain endothelial cells (isogenic pair 1) showed a ~56% reduction in endosomal sorting tubule biogenesis per 1,000 um2 per minute in APOE4 vs APOE3 cells (***p < 0.001, Student's t test, n = 3 independent differentiations, 20 videos/experiment), reflecting impaired maturation of less acidic early endosomes.",
+          "quote": "In contrast, the number of sorting tubules was substantially reduced in ApoE4 iCE-BECs (Figure 5H). Together, these data show that ApoE4 impairs endosomal maturation, which is reflected by enlarged, less acidic endosomes with reduced sorting.",
+          "summary": "(APOE4 vs isogenic APOE3 human iPSC brain endothelial cells) -> (~56% reduction in endosomal sorting tubule formation alongside less acidic endosomes)",
+          "direction": "neutral",
+          "experimental_system": "isogenic non-AD human iPSC-derived brain endothelial cells (iCE-BECs, isogenic pair 1 Bioni037-A/A4), homozygous APOE4 vs APOE3",
+          "relevance": 0.85,
+          "directness_class": 3,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~56%",
+            "quote": "In contrast, the number of sorting tubules was substantially reduced in ApoE4 iCE-BECs (Figure 5H).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.001",
+            "quote": "Quantification of the mean number of sorting tubules per 1,000 μm2 occurring in one minute. ∗∗∗p < 0.001 by Student’s t test with n = 3 independent differentiations with 20 videos per experiment from isogenic pair 1.",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "by Student’s t test with n = 3 independent differentiations with 20 videos per experiment from isogenic pair 1.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5H",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/40845853_fig5.jpg, panel H): ApoE3 median ~0.32 vs ApoE4 median ~0.14 tubules per 1000 um2 (~56% lower, *** p<0.001)."
+        }
+      ]
+    },
+    {
+      "pmid": "41103078",
+      "doi": "10.1080/15548627.2025.2576613",
+      "pmcid": "PMC12758178",
+      "year": "2025",
+      "journal": "Autophagy",
+      "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+      "abstract": "APOE4 is the primary risk factor for Alzheimer disease (AD). Early AD pathological events first affect the neuronal endolysosomal system, which in turn causes neuronal protein aggregation and cell death. Despite the crucial influence of lysosomes upon AD pathophysiology, and that APOE4 localizes to lysosomes, the influence of APOE4 on lysosomal function remains unexplored. We find that expression of APOE4 in neuronal cell lines results in lysosomal alkalinization and impaired lysosomal function. To identify driving factors for these defects, we performed quantitative lysosomal proteome profiling. This revealed that APOE4 expression results in differential regulation of numerous lysosomal proteins, correlating with APOE allele status and disease severity in AD brains. In particular, APOE4 expression results in the depletion of lysosomal LGALS3BP and the accumulation of lysosomal TMED5. We additionally validated that these lysosomal protein changes can be targeted to modulate lysosomal function. Taken together, this work thereby reveals that APOE4 causes widespread lysosomal defects through remodeling the lysosomal proteome, with the lysosomal TMED5 accumulation and LGALS3BP depletion manifesting as lysosomal alkalinization in APOE4 neurons.Abbreviation: Aβ-β-amyloid; AD-Alzheimer disease; APMS-affinity purification mass spectrometry; APOE-apolipoprotein E; APP-amyloid beta precursor protein; BafA1-bafilomycin A1; CMA-chaperone-mediated autophagy; COP-coatomer; ER-endoplasmic reticulum; ERAD-endoplasmic reticulum-associated degradation; ERGIC-endoplasmic reticulum-Golgi intermediate compartment; FCCP-carbonyl cyanide p-trifluoromethoxyphenylhydrazone; GABA-gamma-aminobutyric acid; GFP-green fluorescent protein; GPI-glycerophosphoinositol; GPN-glycyl-L-phenylalanine 2-naphthylamide; HA-hemagglutinin protein tag; iPSC-induced pluripotent stem cells; LAMP1-lysosomal associated membrane protein 1; LGALS3BP-galectin 3 binding protein; LysoIP-lysosomal immunoprecipitation; MAPT-microtubule associated protein tau; MR-CTSB-magic red cathepsin B; MS-mass spectrometry; NFT-neurofibrillary tangles; PCA-principal component analysis; PLA-proximity ligation assay; PSEN1-presenilin 1; PSEN2-presenilin 2; p-MAPT/Tau-phospho-MAPT/tau; ROS-reactive oxygen species; RT-qPCR-reverse transcriptase quantitative polymerase chain reaction; SEM-standard error of the mean; siRNA-short interfering RNA; SRCR-scavenger receptor cysteine-rich domain; TMED-transmembrane p24 trafficking protein; TMEM192-transmembrane protein 192.",
+      "source_type": "PubMed published",
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 108501
+      },
+      "findings": [
+        {
+          "description": "In mouse Neuro-2a neuronal cells expressing the genomic human APOE locus (non-AD), pH-clamped ratiometric OregonGreen-70 kDa-dextran measurements showed dramatic lysosomal alkalinization in HsAPOE4 cells (pH = 5.86) compared with HsAPOE3 cells (pH = 4.30; +1.56 pH units, **p < 0.01, n = 3 biological & technical replicates) and parental HsAPOE-/- cells (pH = 4.58; HsAPOE3 vs HsAPOE-/- ns).",
+          "quote": "We found that HsAPOE4-expressing cells exhibit dramatic lysosomal alkalinization (pH = 5.86) compared to HsAPOE3 (pH = 4.30) cells (Figure 1C-E), reminiscent of previous results in APOE4-expressing astrocyte lysosomes (pH = 5.20, compared to pH = 4.08 in APOE3 astrocytes) [26].",
+          "summary": "(HsAPOE4 vs HsAPOE3 in Neuro-2a neuronal cells) -> (lysosomal alkalinization: pH 5.86 vs pH 4.30, +1.56 pH units)",
+          "direction": "neutral",
+          "experimental_system": "mouse Neuro-2a neuroblastoma neuronal cells expressing genomic human APOE4 vs APOE3 vs parental HsAPOE-/- (non-AD; caveat: transformed mouse neuronal cell line, lysosomal rather than early-endosomal pH)",
+          "relevance": 0.9,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "HsAPOE4-expressing cells exhibit dramatic lysosomal alkalinization (pH = 5.86) compared to HsAPOE3 (pH = 4.30) cells",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "*p < .05, ****p < .01, *p < .0001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "~3",
+            "quote": "(E) Lysosomal pH values measured by OregonGreen experiments. Data points indicate experimental averages across three independent biological and technical replicates.",
+            "provenance": "estimated_from_figure"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1C-E",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/41103078_fig1.jpg, panel E): OregonGreen-dextran lysosomal pH HsAPOE4 5.86 vs HsAPOE3 4.30 (bracket = ** p<0.01; note publisher legend typo prints '****p < .01' for **; HsAPOE-/- 4.58 vs HsAPOE3 ns; n=3 dots/group)."
+        },
+        {
+          "description": "LysoTracker Deep Red staining of acidic endolysosomal compartments was reduced by ~57% in HsAPOE4 vs HsAPOE3 Neuro-2a cells (****p < 0.0001, n = 3 independent replicates), without a decrease in LAMP1 lysosomal density (Fig S1B-C), demonstrating impaired endolysosomal acidification rather than hyperacidification.",
+          "quote": "We found that the LysoTracker intensity was significantly reduced in HsAPOE4-expressing cells (Figure 1A,B), suggesting either endolysosomal alkalinization or a reduction in endolysosomal density. We therefore stained the cells for the lysosomal membrane marker LAMP1, finding that the lysosomal density was not decreased in HsAPOE4 cells (Fig. S1B-C).",
+          "summary": "(HsAPOE4 vs HsAPOE3 in Neuro-2a neuronal cells) -> (~57% lower LysoTracker acidic-compartment fluorescence without loss of LAMP1 lysosomal density)",
+          "direction": "contradicts",
+          "experimental_system": "mouse Neuro-2a neuroblastoma neuronal cells expressing genomic human APOE4 vs APOE3 (non-AD; caveat: transformed mouse neuronal cell line)",
+          "relevance": 0.88,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~57%",
+            "quote": "LysoTracker intensity was significantly reduced in HsAPOE4-expressing cells (Figure 1A,B)",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.0001",
+            "quote": "*p < .05, ****p < .01, *p < .0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "~3",
+            "quote": "(A) LysoTracker Deep Red (LyTr) was used to stain acidic compartments of HsAPOE-expressing Neuro-2a cells. Data points indicate experimental averages across three independent biological and technical replicates.",
+            "provenance": "estimated_from_figure"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1A-B",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/41103078_fig1.jpg, panel A): LysoTracker DMSO HsAPOE4 ~0.43 vs HsAPOE3 1.00 (~57% lower, bracket = **** p<0.0001; note publisher legend typo prints '*p < .0001' for ****; n=3 dots/group)."
+        },
+        {
+          "description": "Acute siRNA knockdown of TMED5—identified by LysoIP proteomics as overflowing into HsAPOE4 lysosomes—significantly restored lysosomal acidification in HsAPOE4 Neuro-2a cells on ratiometric OregonGreen-dextran imaging (~38% reduction in normalized alkaline:acidic ratio, ****p < 0.0001, n = 3) without altering lysosomal density (Fig 5E, ns).",
+          "quote": "We confirmed by lysosomal Oregon-green pH measurements that knockdown of TMED5 significantly enhanced lysosomal acidification in HsAPOE4 Neuro-2a cells, while not impacting the lysosomal density (Figure 5C-E).",
+          "summary": "(siTmed5 knockdown in HsAPOE4 Neuro-2a cells) -> (restored lysosomal acidification without altering lysosomal density)",
+          "direction": "neutral",
+          "experimental_system": "mouse Neuro-2a neuronal cells expressing genomic human APOE4 treated with siTmed5 vs siScr (caveat: transformed mouse neuronal cell line)",
+          "relevance": 0.82,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~38%",
+            "quote": "knockdown of TMED5 significantly enhanced lysosomal acidification in HsAPOE4 Neuro-2a cells, while not impacting the lysosomal density (Figure 5C-E).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.0001",
+            "quote": "*p < .05, ****p < .01, *p < .0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Data is plotted as pH per lysosome or cellular lysosomal density (D) and overall HsAPOE4-normalized lysosomal densities across three experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5C-E",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/41103078_fig5.jpg, panels D-E): panel D normalized OG_Alkaline:OG_Acidic siTmed5 median ~0.62 vs siScr ~1.00 (~38% lower, **** p<0.0001); panel E lysosomal density ns (n=3 dots/group)."
+        },
+        {
+          "description": "In non-AD isogenic human iPSC-derived neurons (APOE4 vs APOE3), proximity ligation assay (PLA) confirmed that lysosomal TMED5 accumulation and LGALS3BP depletion—the proteomic drivers of lysosomal alkalinization—are conserved in human neurons (n = 3 independent differentiations).",
+          "quote": "(B) Quantification of cellular proximity ligation assay (PLA) signal in iPSC-derived neurons across three independent differentiations and experiments. LAMP1-LAMP1 was used as a positive control, while lysosomal LGALS3BP and TMED5 localization profiled by PLA with LAMP1.",
+          "summary": "(Isogenic APOE4 vs APOE3 human iPSC-derived neurons) -> (conserved lysosomal TMED5 accumulation and LGALS3BP depletion linked to lysosomal alkalinization)",
+          "direction": "neutral",
+          "experimental_system": "isogenic non-AD human iPSC-derived mixed neuronal cultures including GABAergic interneurons, APOE4 vs APOE3",
+          "relevance": 0.78,
+          "directness_class": 3,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Quantification of cellular proximity ligation assay (PLA) signal in iPSC-derived neurons across three independent differentiations and experiments.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "3",
+            "quote": "Quantification of cellular proximity ligation assay (PLA) signal in iPSC-derived neurons across three independent differentiations and experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6B-C",
+          "source": "full_text"
+        }
+      ]
     }
   ]
 }
