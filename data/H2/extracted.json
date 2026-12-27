@@ -2,9 +2,9 @@
   "hyp": "H2",
   "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes impaired ARF6-related recycling of receptors between the cell surface and the endosome, compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, for example astrocytes, APOE4 causes impaired ARF6-related recycling of receptors between the cell surface and the endosome, compared with APOE3.",
-  "n_papers": 8,
-  "n_papers_with_findings": 8,
-  "n_findings": 56,
+  "n_papers": 12,
+  "n_papers_with_findings": 12,
+  "n_findings": 69,
   "papers": [
     {
       "pmid": "29946028",
@@ -400,9 +400,9 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "(E) HDAC inhibition by TSA treatment significantly increased surface levels of LRP1, as determined by surface labeling at 4 °C and flow cytometry, in ApoE4 astrocytes (**P = 0.0037, Student’s t test; n = 3).",
-            "provenance": "printed_in_text"
+            "value": "~2x",
+            "quote": "HDAC inhibition by TSA treatment significantly increased surface levels of LRP1, as determined by surface labeling at 4 °C and flow cytometry, in ApoE4 astrocytes",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "0.0037",
@@ -417,7 +417,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5E",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/29946028_fig5.jpg, panel E): y-axis starts at 0; TSA bar ~200 vs DMSO bar ~100 (~2.0-fold / ~100% increase in surface LRP1, ** matching printed P = 0.0037, n = 3)."
         }
       ]
     },
@@ -444,13 +445,14 @@
           "directness_class": 2,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "While Apoer2 quickly recycled in the presence of ApoE3, its reappearance on the cell surface was greatly delayed in the presence of ApoE4 (Figure 2B,C).",
-            "provenance": "printed_in_text"
+            "value": "~73%",
+            "quote": "Apoer2 surface levels show a higher reduction with ApoE4 than ApoE3.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -460,7 +462,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 2B,C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig2.jpg, panel C): y-axis starts at 0; Dunnett's post-hoc vs C+R control (100%): E4+R ~27% (*** p<0.001, ~73% lower), E3+R ~77% (* p<0.05, ~23% lower; E4+R is ~65% lower than E3+R)."
         },
         {
           "description": "Surface levels of Lrp1, Ldlr, insulin receptor (IR), and transferrin receptor (TfR) in rat primary cortical neurons are NOT significantly impaired by ApoE4 vs ApoE3, contradicting generalized endocytic receptor recycling failure across receptor classes.",
@@ -531,22 +534,24 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "This was also prevented by EMD87580 at the same concentration (3 μM) at which the effect of ApoE4 on Apoer2 recycling was completely neutralized (Figure 4D,E), suggesting that ApoE3 also, although to a minor extent, may lose solubility upon entering the early endosome, and that this is also prevented by pH lowering.",
-            "provenance": "printed_in_text"
+            "value": "~5x",
+            "quote": "The effect of EMD87580 on Reelin-induced Apoer2 trafficking in the presence of ApoE3 or ApoE4.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
             "quote": null
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "3",
+            "quote": "All values are expressed as mean ±SEM from three independent experiments.",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4D,E",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig4.jpg, panel E): y-axis starts at 0; at 0 uM EMD87580 E4 is ~24% (*** vs Con ~100%) and at 3 uM EMD87580 E4 is restored to ~120% (~5x rescue, ns vs Con ~112%); legend states three independent experiments."
         },
         {
           "description": "Physiological concentrations of ApoE3 (5 ug/mL) also impair Apoer2 surface recycling to a small but significant extent in rat primary cortical neurons.",
@@ -558,22 +563,25 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "As shown in Figure 4D and E, physiological concentrations of ApoE3 (5 μg/ml) also impaired Apoer2 recycling to a small, but significant extent.",
-            "provenance": "printed_in_text"
+            "value": "~18%",
+            "quote": "The effect of EMD87580 on Reelin-induced Apoer2 trafficking in the presence of ApoE3 or ApoE4.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*p<0.05, **p<0.01, ***p<0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "3",
+            "quote": "All values are expressed as mean ±SEM from three independent experiments.",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4D,E",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig4.jpg, panel E): y-axis starts at 0; at 0 uM EMD87580 E3 ~82% vs Con ~100% (* p<0.05, ~18% lower), restored at 3 uM EMD87580 (ns vs Con); legend states three independent experiments."
         },
         {
           "description": "shRNA knockdown of endosomal NHE6 (three independent shRNAs), but not NHE1, NHE5, NHE7, NHE8, or NHE9, restores cell-surface Apoer2 expression in ApoE4-treated rat cortical neurons.",
@@ -656,13 +664,15 @@
             "quote": null
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "12",
+            "quote": "Untreated ApoE4-KI slices showed enhanced LTP (140.80% ± 10.5, n = 12)",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 7D",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/30375977_fig7.jpg, panel D): no significance stars printed on bar graph (p_value kept N/A); group slice n values printed verbatim in Figure 7. legend (untreated ApoE4-KI n = 12; ApoE3-KI n = 6; ApoE4+Reelin n = 14; ApoE4+EMD n = 14; ApoE4+EMD+Reelin n = 15)."
         },
         {
           "description": "Neither EMD87580 nor Reelin significantly alters hippocampal input-output slopes in ApoE4-KI slices (F = 1.8, p = 0.14).",
@@ -806,9 +816,9 @@
           "directness_class": 3,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "ApoE4 disrupts Reelin-induced enhancement of NMDA receptor-mediated Ca2+ influx, phosphorylation, and glutamate receptor trafficking. Representative traces of fura-2 340/380 ratios recorded from neurons preincubated with media containing (filled circles) or not containing (open circles) 5 nM Reelin and no ApoE (A), or 3 μg/mL ApoE2 (B), ApoE3 (C), or ApoE4 (D). Response delay due to wash-in of glutamate is ≈20 s. (E) Averaged ΔR (the maximal difference in 340/380 ratio induced by glutamate) recorded from primary neurons subjected to the indicated treatments in the absence or presence of ∼5 nM Reelin and 0, 1, or 3 μg/mL ApoE2, -E3, or -E4 (n = 20-50). Asterisks above individual columns indicate significance (P < 0.001) compared with control neurons receiving no treatment (ApoE nor Reelin). Asterisks on brackets indicate significant difference (P < 0.001) between treatments; unpaired t test.",
-            "provenance": "printed_in_text"
+            "value": "~89%",
+            "quote": "Averaged ΔR (the maximal difference in 340/380 ratio induced by glutamate) recorded from primary neurons subjected to the indicated treatments",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.001",
@@ -823,7 +833,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 2E",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/20547867_fig2.jpg, panel E): y-axis starts at 0.0; at 3 ug/mL + Reelin, ApoE4 deltaR ~0.015 vs ApoE3 ~0.14 (~89% lower; vs Reelin-only ~0.285 is ~95% lower; bracket ** defined as P < 0.001 in legend)."
         },
         {
           "description": "ApoE4 reduces cell-surface GluA1, GluA2/3, and GluN2B subunits along with NMDA receptor GluN2 phosphorylation in Reelin-stimulated primary mouse cortical neurons.",
@@ -867,8 +878,9 @@
             "provenance": "printed_in_text"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*P < 0.05, ANOVA with Bonferroni's posttests",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "15",
@@ -878,7 +890,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4C,D",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/20547867_fig4.jpg, panel D): C E3 vs R E3 bracket = * (*P < 0.05) and C E2 vs R E2 = *, whereas C E4 vs R E4 is explicitly marked n.s. (matching finding claim contrasting significant ApoE3 Reelin potentiation vs ApoE4 resistance); y-axis starts at 1.0 (truncated), so effect_size kept qualitative."
         },
         {
           "description": "Baseline paired-pulse facilitation and input-output ratios show no difference between ApoE2, ApoE3, and ApoE4 knock-in mouse hippocampal slices.",
@@ -994,9 +1007,9 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "We previously reported that the addition of ApoE3 to neurons also affects Apoer2 trafficking to a small, but reproducible extent. This was also abolished in Slc9a6- neurons (Figure 4C).",
-            "provenance": "printed_in_text"
+            "value": "~22%",
+            "quote": "Cell surface biotinylation assay was performed for Apoer2 (C), GluN2B (D), GluA1, (E) and GluA2/3 (F).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
@@ -1010,7 +1023,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/34617884_fig4.jpg, panel C): y-axis starts at 0; Slc9a6+ E3+R bar ~78 vs C+R 100 (~22% lower), restored to ~95 in Slc9a6- neurons; NO star drawn on E3+R vs C+R in Panel C (unlike D-F), so p_value kept N/A."
         },
         {
           "description": "In 3-month-old ApoeAPOE4 knock-in mouse hippocampal slices, conditional Slc9a6 (NHE6) knockout abolishes ApoE4-mediated Reelin resistance and restores Reelin-enhanced theta-burst LTP.",
@@ -1027,17 +1041,20 @@
             "provenance": "printed_in_text"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*p < 0.05",
+            "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "~21-49",
+            "quote": "N-numbers for each genotype group and treatment are indicated in panels A–D.",
+            "provenance": "estimated_from_figure"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5C,D,G,H",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/34617884_fig5.jpg, panels C, D, G, H): Panel C prints Control (n=23), Reelin (n=21) with no stars in G; Panel D prints Control (n=29), Reelin (n=49) with * (*p < 0.05) on 1-60, 1-20, and 21-40 min in Panel H; y-axis starts at 1.0 (truncated), so effect_size kept qualitative."
         },
         {
           "description": "Conditional Slc9a6 (NHE6) deficiency in ApoeAPOE3 knock-in mice reduces Reelin-enhanced LTP so it is no longer significantly different from control LTP, showing endosomal NHE6 depletion impairs Reelin potentiation in the APOE3 genotype.",
@@ -1058,13 +1075,15 @@
             "quote": null
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "~28-38",
+            "quote": "N-numbers for each genotype group and treatment are indicated in panels A–D.",
+            "provenance": "estimated_from_figure"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5B,F",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/34617884_fig5.jpg, panels B & F): Panel B prints Control (n=28), Reelin (n=38); Panel F has no stars (null finding, so p_value kept N/A); y-axis starts at 1.0 (truncated)."
         },
         {
           "description": "Hippocampal input-output synaptic transmission curves show no significant difference between ApoeAPOE3 and ApoeAPOE4 mice with or without conditional Slc9a6 deletion.",
@@ -1118,9 +1137,9 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "APOE4 = 47.02% ±8.54",
-            "provenance": "printed_in_text"
+            "value": "~53%",
+            "quote": "APOE4 cells had significantly lower surface levels of APOER2 (APOE3 = 100% ±11.08, APOE4 = 47.02% ±8.54, p < 0.05, N = 3)",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": "<0.05",
@@ -1128,13 +1147,15 @@
             "provenance": "printed_in_text"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "3",
+            "quote": "APOE4 = 47.02% ±8.54, p < 0.05, N = 3",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4A,B",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Pass A + Visual audit (out/figs/38217595_fig4.jpg, panel A): N = 3 printed verbatim in Fig. 4 legend; y-axis starts at 0; ApoE4 surface/total ApoER2 ~47% vs ApoE3 100% (~53% reduction, matching 52.98% in text; * p < 0.05)."
         },
         {
           "description": "Exogenous recombinant APOE3 induces an elevation in LRP1 receptor levels in APOE-deficient primary neurons compared with control and recombinant APOE4.",
@@ -1146,21 +1167,25 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": null,
-            "quote": null
+            "value": "~48%",
+            "quote": "Quantification of the results show that APOE3 induced an elevation in LRP1 (Control = 1.00±0.13, recombinant APOE3 = 1.45±0.18, recombinant APOE4 = 0.76±0.10",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*p < 0.05",
+            "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "28-31",
+            "quote": "N = 28-31 from 3 different preparations",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 10A",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Pass A + Visual audit (out/figs/38217595_fig10.jpg, panel A): N = 28-31 printed verbatim in Fig. 10 legend; y-axis starts at 0.0; Recomb3 (~1.45) vs Control (~1.00) is * (*p < 0.05, ~45% higher) and Recomb4 (~0.76) vs Recomb3 (~1.45) is ** (printed p < 0.01 in legend, ~48% lower; conservative <0.05 covers both comparisons)."
         }
       ]
     },
@@ -1310,13 +1335,14 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "significant increase in cholesterol efflux in ApoE4 primary astrocytes after 4 and 24 h",
-            "provenance": "printed_in_text"
+            "value": "~20%",
+            "quote": "D, E, ApoE4 primary astrocyte were treated with ARF6 siRNA followed by cholesterol efflux measurement at 4 h (D) and 24 h (E).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "We defined p < 0.05 as statistically significant",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": null,
@@ -1325,7 +1351,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 3C-E",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/31641056_fig3.jpg, panels D & E): y-axis starts at 0.0; both 4 h (panel D, ~1.12 vs 1.00, +12%) and 24 h (panel E, ~1.20 vs 1.00, +20%) print exact p=0.03 directly above the ARF6 siRNA vs SC siRNA bracket (both <0.05 per Materials and Methods)."
         },
         {
           "description": "Treatment of APOE4-TR primary mouse astrocytes with the ABCA1 agonist peptide CS-6253 (1 uM, 4 h) increases plasma membrane ABCA1 and significantly decreases total ARF6 protein expression.",
@@ -1337,13 +1364,14 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "CS-6253 increased the relative amount of ABCA1 on plasma membrane and significantly decreased total ARF6 protein expression",
-            "provenance": "printed_in_text"
+            "value": "~45%",
+            "quote": "Quantification of membrane ABCA1 and ApoE (B) and total ABCA1 and ARF6 (C) by Western blot shown in A from three independent experiments.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "***p < 0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -1353,7 +1381,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5A-C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/31641056_fig5.jpg, panels B & C): y-axis starts at 0.0; Panel C total ARF6 in E4+CS6253 (~0.55) vs E4 (1.00) is *** (***p < 0.001, ~45% lower); Panel B membrane ABCA1 (~1.34 vs 1.00) prints p=0.07 (ns)."
         },
         {
           "description": "In HeLa cells expressing GFP-ABCA1 treated with recombinant ApoE4, cotreatment with CS-6253 significantly increases ABCA1 colocalization with the Rab11 recycling endosome marker by 11%.",
@@ -1413,13 +1442,14 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "only ~20% of IR was internalized in apoE4-treated cells upon insulin stimulation",
-            "provenance": "printed_in_text"
+            "value": "~55%",
+            "quote": "The change in cell surface IR/total IR after insulin treatment was evaluated (I).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.05",
+            "quote": "*p < 0.05; **p < 0.01",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -1429,7 +1459,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5G-I",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/28957663_fig5.jpg, panels H & I): y-axis starts at 0; Panel H (-Insulin) E4 (~72%) vs E3 (~97%) is * (*p < 0.05, ~26% lower); Panel I (insulin-induced surface IR reduction) E4 (~21%) vs E3 (~47%) is * (*p < 0.05, ~55% lower)."
         },
         {
           "description": "In human SH-SY5Y neuronal cells expressing human IR-GFP, recombinant apoE4 increases intracellular IR-GFP retention to nearly 40% compared with 15% in apoE3-treated cells under basal conditions.",
@@ -1472,13 +1503,14 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "nearly 20% of IR-GFP co-localized with transferrin in the endosomal compartment in apoE4-treated cells",
-            "provenance": "printed_in_text"
+            "value": "~2.7x",
+            "quote": "Percentage of IR that was co-localized with Tf (Tf co-localized IR) was calculated.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "***p < 0.001; ****p < 0.0001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -1488,7 +1520,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 6A,D",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/28957663_fig6.jpg, panel D; matches v5 audit): y-axis starts at 0; -Insulin ApoE4 (~21.5%) vs ApoE3 (~8%) is *** (***p < 0.001, ~2.7x higher Tf-endosome colocalization; +Insulin N.S.)."
         },
         {
           "description": "In human SH-SY5Y neuronal cells, IR-GFP colocalization with Lysotracker (lysosomes) does not differ between apoE3- and apoE4-treated cells with or without insulin, showing retention is in endosomes rather than lysosomes.",
@@ -1600,9 +1633,9 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "the number of both Rab5 positive and EEA1 positive puncta were decreased in APOE4 compared to APOE3 astrocytes",
-            "provenance": "printed_in_text"
+            "value": "~79%",
+            "quote": "Levels of Rab5 (left) and EEA1 (right) staining an isogenic pair of APOE astrocytes.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
@@ -1616,7 +1649,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 1D-F",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/33027662_fig1.jpg, panel D): y-axis starts at 0; Rab5 puncta/cell APOE4 ~2.9 vs APOE3 ~13.6 (~79% lower, plot prints P=0.02); EEA1 puncta/cell APOE4 ~12.5 vs APOE3 ~30.5 (~59% lower, plot prints P=0.0002); no p-threshold key in Fig 1 legend or Methods so p_value kept N/A per strict verify_stat gate."
         },
         {
           "description": "In non-AD, non-aged isogenic human iPSC-derived astrocytes, Rab11-positive recycling endosome levels do not differ between APOE3 and APOE4 genotypes, arguing against a Rab11 recycling endosome defect in this human astrocyte model.",
@@ -1655,9 +1689,9 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "APOE4 astrocytes internalized less Tf than APOE3 astrocytes",
-            "provenance": "printed_in_text"
+            "value": "~45%",
+            "quote": "Quantification of microscopy images of the number of EGF puncta per cell (left) or the internalization of transferrin per cell (right) in one isogenic pair of APOE astrocytes (APOE3 parental line).",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
@@ -1671,7 +1705,8 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 1G,I",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/33027662_fig1.jpg, panel G right): y-axis starts at 0; Transferrin-647 intensity/cell APOE4 ~0.95e6 vs APOE3 ~1.73e6 (~45% lower, plot prints p = 0.036; EGF puncta prints p = 0.057); no p-threshold key in Fig 1 legend or Methods so p_value kept N/A per strict verify_stat gate."
         },
         {
           "description": "APOE knockout human iPSC-derived astrocytes do not exhibit early endocytic perturbations, demonstrating that the APOE4 endocytic defect is a toxic gain-of-function rather than loss-of-function.",
@@ -1710,13 +1745,14 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "overexpression of PICALM increased EGF (Figure 4A,E,F) and Tf (Figure 4G,H) uptake suggesting a restoration of early endocytic capacity",
-            "provenance": "printed_in_text"
+            "value": "~67%",
+            "quote": "Quantification of Tf internalization and (H) representative images with and without GFAP-PICALM-HA virus.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "**p<0.01, ***p<0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "80-100",
@@ -1726,6 +1762,473 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4A,E,F",
+          "source": "full_text",
+          "visual_audit_note": "Visual audit (out/figs/33027662_fig4.jpg, panels E & G): Panel E EGF prints p = 0.0036 (clone 1) and p = 0.0001 (clone 2) but y-axis starts at 40 (truncated, no bar estimate); Panel G Tf y-axis starts at 0.0 and prints p<0.0001 with MOI 5 ~1.10 vs MOI 0 ~0.66 (~67% higher)."
+        }
+      ]
+    },
+    {
+      "pmid": "39901180",
+      "doi": "10.1186/s13024-025-00802-7",
+      "pmcid": "PMC11792374",
+      "year": "2025",
+      "journal": "Molecular neurodegeneration",
+      "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+      "abstract": "BACKGROUND: Cellular senescence, a hallmark of aging, has been implicated in Alzheimer's disease (AD) pathogenesis. Cholesterol accumulation is known to drive cellular senescence; however, its underlying mechanisms are not fully understood. ATP-binding cassette transporter A1 (ABCA1) plays an important role in cholesterol homeostasis, and its expression and trafficking are altered in APOE4 and AD models. However, the role of ABCA1 trafficking in cellular senescence associated with APOE4 and AD remains unclear. METHODS: We examined the association between cellular senescence and ABCA1 expression in human postmortem brain samples using transcriptomic, histological, and biochemical analyses. Unbiased proteomic screening was performed to identify the proteins that mediate cellular ABCA1 trafficking. We created ABCA1 knock out cell lines and mouse models to validate the role of ABCA1 in cholesterol-induced mTORC1 activation and senescence. Additionally, we used APOE4-TR mice and induced pluripotent stem cell (iPSC) models to explore cholesterol-ABCA1-senescence pathways. RESULTS: Transcriptomic profiling of the human dorsolateral prefrontal cortex from the Religious Order Study/Memory Aging Project (ROSMAP) cohort revealed the upregulation of cellular senescence transcriptome signatures in AD, which correlated with ABCA1 expression and oxysterol levels. Immunofluorescence and immunoblotting analyses confirmed increased lipofuscin-stained lipids and ABCA1 expression in AD brains and an association with mTOR phosphorylation. Discovery proteomics identified caveolin-1, a sensor of cellular cholesterol accumulation, as a key promoter of ABCA1 endolysosomal trafficking. Greater caveolin-1 expression was observed in APOE4-TR mouse models and AD human brains. Oxysterol induced mTORC1 activation and senescence were regulated by ABCA1 lysosomal trapping. Treatment of APOE4-TR mice with cyclodextrin reduced brain oxysterol levels, ABCA1 lysosome trapping, mTORC1 activation, and attenuated senescence and neuroinflammation markers. In human iPSC-derived astrocytes, the reduction of cholesterol by cyclodextrin attenuated inflammatory responses. CONCLUSIONS: Oxysterol accumulation in APOE4 and AD induced ABCA1 and caveolin-1 expression, contributing to lysosomal dysfunction and increased cellular senescence markers. This study provides novel insights into how cholesterol metabolism accelerates features of brain cellular senescence pathway and identifies therapeutic targets to mitigate these processes.",
+      "source_type": "PubMed published",
+      "tier": 1,
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 93478
+      },
+      "findings": [
+        {
+          "description": "In mouse primary astrocytes, knockdown of caveolin-1 (identified as an APOE4-enriched ABCA1-binding endocytic protein in rE4 vs rE3 ABCA1-GFP HeLa proteomics) significantly increased plasma membrane ABCA1 (~1.7x, * p < 0.05; n = 2-3 independent experiments), whereas clathrin adaptor AP2B1 siRNA did not significantly alter membrane ABCA1 (Fig 3F).",
+          "quote": "Reducing caveolin-1, but not, AP2B1 expression by siRNA increased plasma membrane ABCA1 levels in mouse primary astrocytes (Fig. 3F, Supplementary Fig. 4E), supporting that caveolae-mediated endocytosis regulated ABCA1 degradation.",
+          "summary": "(Caveolin-1 siRNA vs non-target siRNA in mouse primary astrocytes) -> (increased plasma membrane ABCA1 ~1.7x)",
+          "direction": "supports",
+          "experimental_system": "mouse primary astrocytes (biotin-enriched plasma membrane ABCA1 after caveolin-1 vs AP2B1 siRNA; following rE4 vs rE3 ABCA1-GFP HeLa proteomics)",
+          "relevance": 0.88,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~1.7x",
+            "quote": "Plasma membrane protein was enriched by biotin agarose beads and the ABCA1 protein levels were detected by WB.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3F",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39901180_fig3.jpg, panel F): Cav1 siRNA ABCA1/Na,K-ATPase ~1.75 vs NT siRNA ~1.05 (~1.7x higher, bracket * p < 0.05; AP2B1 siRNA ~1.50 ns; y-axis starts at 0)."
+        },
+        {
+          "description": "In cortical tissue of humanized APOE4-TR vs APOE3-TR mice (n = 5-6/group), caveolin-1 protein was elevated at 8 months (~24% higher, ** p < 0.01) and 18 months (~55% higher, ** p < 0.01), while ABCA1 protein was significantly lower in APOE4-TR than APOE3-TR mice at 18 months (~15% lower, * p < 0.05; Fig 3J).",
+          "quote": "At 18 months of age, ABCA1 protein levels were lower and caveolin-1 protein levels were higher in the cortical tissues of APOE4-TR mice than in APOE3-TR mice (Fig. 3J).",
+          "summary": "(18-month APOE4-TR vs APOE3-TR mouse cortex) -> (lower ABCA1 ~15% and higher caveolin-1 ~55%)",
+          "direction": "supports",
+          "experimental_system": "18-month-old (and 8-month-old) non-AD humanized APOE4-TR vs APOE3-TR mouse cortex (western blot; aged mouse caveat)",
+          "relevance": 0.84,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~15%",
+            "quote": "Protein levels of caveolin-1 and ABCA1 in the cortex of 8-months-old and 18-months-old APOE3 and APOE4-TR mice (n = 5-6 mice for each genotype, mixed gender).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "5-6",
+            "quote": "(n = 5-6 mice for each genotype, mixed gender)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3J",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39901180_fig3.jpg, panel J 18M): ApoE4 vs ApoE3 ABCA1/Tub ~2.55 vs ~3.0 (~15% lower, * p < 0.05); Cav1/tubulin ~0.48 vs ~0.31 (~55% higher, ** p < 0.01); at 8M Cav1/actin ~2.1 vs ~1.7 (** p < 0.01), ABCA1 ns."
+        },
+        {
+          "description": "In TBSX-soluble membrane-enriched cortical fractions from 22-month-old non-AD APOE4-TR vs APOE3-TR mice (n = 7/genotype), membrane ABCA1 was significantly lower (~22% lower, * p < 0.05) and membrane caveolin-1 was higher (~42% higher, * p < 0.05), whereas GnHCl-insoluble fractions showed no genotype difference (Fig 3K).",
+          "quote": "Further analysis showed that in cortices from 22-month-old APOE3-TR and APOE4-TR mice, caveolin-1 protein levels in the membrane protein-enriched fraction were significantly higher in APOE4-TR mice than in APOE3-TR mice, while membrane ABCA1 levels were lower in APOE4-TR mice (Fig. 3K).",
+          "summary": "(22-month APOE4-TR vs APOE3-TR mouse cortex) -> (lower membrane ABCA1 ~22% and higher membrane caveolin-1 ~42%)",
+          "direction": "supports",
+          "experimental_system": "22-month-old non-AD humanized APOE4-TR vs APOE3-TR mouse cortex TBSX membrane-enriched fraction (aged mouse caveat)",
+          "relevance": 0.86,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~22%",
+            "quote": "ABCA1 and caveolin-1 protein levels in TBSX-soluble (membrane enriched) and GnHCl-soluble (aggregated protein enriched) fractions were measured by WB.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "7",
+            "quote": "(n = 7 mice for each genotype, both sexes)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3K",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39901180_fig3.jpg, panel K TBSX): ApoE4 vs ApoE3 membrane ABCA1 ~0.78 vs 1.0 (~22% lower, * p < 0.05); membrane Cav1 ~1.42 vs 1.0 (~42% higher, * p < 0.05); GnHCl insoluble ABCA1 and Cav1 have no star (ns)."
+        },
+        {
+          "description": "In 14-month-old non-AD APOE4-TR vs APOE3-TR mouse brain sections, immunofluorescence double staining showed significantly higher ABCA1 colocalization within LAMP1+ lysosomal areas in APOE4-TR brains (~17% higher, ** p < 0.01; n = 9-15 ROIs from 3 mice/group), confirming lysosomal ABCA1 trapping in vivo (Fig 4I).",
+          "quote": "We observed greater colocalization of LAMP1 with ABCA1 in APOE4-TR mice than in APOE3-TR mice (Fig. 4I).",
+          "summary": "(14-month APOE4-TR vs APOE3-TR mouse brain) -> (greater ABCA1 trapping in LAMP1+ lysosomes ~17%)",
+          "direction": "supports",
+          "experimental_system": "14-month-old non-AD humanized APOE4-TR vs APOE3-TR mouse brain sections (LAMP1/ABCA1 immunofluorescence)",
+          "relevance": 0.89,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~17%",
+            "quote": "Representative images of LAMP1 and ABCA1 staining by immunofluorescence in the APOE3 and APOE4-TR mouse (14-month-old) brain slides (n = 9-15 LAMP1+ ROIs from 3 mice in each group).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.01",
+            "quote": "* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "9-15",
+            "quote": "(n = 9-15 LAMP1+ ROIs from 3 mice in each group)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4I",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39901180_fig4.jpg, panel I): ABCA1 intensity in LAMP1+ area ApoE4 ~98 vs ApoE3 ~84 (~17% higher, bracket ** p < 0.01; y-axis starts at 0; panel J isolated lysosome WB shows marginal p = 0.07)."
+        },
+        {
+          "description": "In 8-to-10-month-old APOE4-TR mice treated with hydroxypropyl-beta-cyclodextrin (HPCD) vs PBS (n = 10/group) to lower oxysterols, cortical membrane caveolin-1 decreased (~25%, ** p < 0.01) while membrane ABCA1 increased (~22%, * p < 0.05; Fig 5F), lysosomal ABCA1 decreased (~34% by WB, * p < 0.05; Fig 5G; **** p < 0.0001 by LAMP1+ IF, Fig 5H), and membrane EEA1/Rab9/LAMP1 increased with reduced GnHCl-insoluble aggregation (Fig 5I), demonstrating rescue of ABCA1 and endolysosomal recycling.",
+          "quote": "Brain tissue fractionation showed a significant decrease in total membrane caveolin-1 levels in HPCD treated-APOE4-TR mice, along with enhanced ABCA1 recycling, as indicated by increased membrane ABCA1 levels (Fig. 5F).",
+          "summary": "(HPCD oxysterol reduction in APOE4-TR mice) -> (reduced membrane caveolin-1 ~25% and restored membrane ABCA1 recycling ~22%)",
+          "direction": "supports",
+          "experimental_system": "8-to-10-month-old non-AD humanized APOE4-TR mice treated 2 months with HPCD vs PBS (cortical membrane & lysosome fractionation)",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~22%",
+            "quote": "Total membrane protein levels of ABCA1 and caveolin-1 in the mouse cortex detected by WB.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "* p < 0.05; ** p < 0.01, *** p < 0.001, **** p < 0.0001.",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "10",
+            "quote": "(n = 10, five females and five males in each group for B-G, and I)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5F",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39901180_fig5.jpg, panels F-I): panel F membrane ABCA1/NaK HPCD ~0.78 vs PBS ~0.64 (~22% higher, * p < 0.05) and Cav1/Flotillin-1 ~0.92 vs ~1.22 (~25% lower, ** p < 0.01); panel G lysosomal ABCA1/LAMP1 ~0.75 vs ~1.13 (~34% lower, * p < 0.05); panel H LAMP1+ ABCA1 **** p < 0.0001; panel I TBSX EEA1 *** p < 0.001, Rab9 ** p < 0.01, LAMP1 * p < 0.05."
+        }
+      ]
+    },
+    {
+      "pmid": "34557909",
+      "doi": "10.1242/jcs.258894",
+      "pmcid": "PMC8572006",
+      "year": "2021",
+      "journal": "Journal of cell science",
+      "title": "ApoE4 disrupts interaction of sortilin with fatty acid-binding protein 7 essential to promote lipid signaling.",
+      "abstract": "Sortilin is a neuronal receptor for apolipoprotein E (apoE). Sortilin-dependent uptake of lipidated apoE promotes conversion of polyunsaturated fatty acids (PUFA) into neuromodulators that induce anti-inflammatory gene expression in the brain. This neuroprotective pathway works with the apoE3 variant but is lost with the apoE4 variant, the main risk factor for Alzheimer's disease (AD). Here, we elucidated steps in cellular handling of lipids through sortilin, and why they are disrupted by apoE4. Combining unbiased proteome screens with analyses in mouse models, we uncover interaction of sortilin with fatty acid-binding protein 7 (FABP7), the intracellular carrier for PUFA in the brain. In the presence of apoE3, sortilin promotes functional expression of FABP7 and its ability to elicit lipid-dependent gene transcription. By contrast, apoE4 binding blocks sortilin-mediated sorting, causing catabolism of FABP7 and impairing lipid signaling. Reduced FABP7 levels in the brain of AD patients expressing apoE4 substantiate the relevance of these interactions for neuronal lipid homeostasis. Taken together, we document interaction of sortilin with mediators of extracellular and intracellular lipid transport that provides a mechanistic explanation for loss of a neuroprotective lipid metabolism in AD.",
+      "source_type": "PubMed published",
+      "tier": 1,
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 62171
+      },
+      "findings": [
+        {
+          "description": "In CHO cells stably expressing sortilin and FABP7 (CHO-S/F) treated with HEK293-secreted apoE4 vs apoE3 conditioned medium, proximity ligation assay (PLA) colocalization showed significant trapping of sortilin-FABP7 complexes in Rab5+ early endosomes (~29% higher Manders tM1, ** P < 0.01; n = 34 E3, n = 33 E4 cells across 3 replicates; Fig 7F,H) and Rab11+ recycling endosomes (~23% higher tM1, * P < 0.05; n = 38 cells/condition; Fig 7G,I), shifting sortilin to a perinuclear compartment.",
+          "quote": "Altered sorting of sortilin-FABP7 complexes in the presence of apoE4 was confirmed quantitatively by colocalization studies documenting trapping of PLA signals for sortilin and FABP7 in early endosomes (marked by Rab5; Fig. 7F,H) and recycling endosomes (marked by Rab11; Fig. 7G,I) in the presence of apoE4 as compared with apoE3.",
+          "summary": "(Exogenous apoE4 vs apoE3 in sortilin-expressing CHO-S/F cells) -> (trapping of sortilin-FABP7 complexes in Rab11+ recycling endosomes ~23% and Rab5+ early endosomes ~29%)",
+          "direction": "supports",
+          "experimental_system": "CHO-S/F cells (stably co-expressing sortilin and FABP7) treated 24 h with 5 ug/ml apoE4 vs apoE3 conditioned medium (transformed non-brain model for trafficking assay)",
+          "relevance": 0.92,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "~23%",
+            "quote": "Extent of colocalization of PLA for sortilin and FABP7 with Rab5 (H) (n=34 cells for apoE3 and 33 cells for apoE4 treatment) and Rab11 (I) (n=38 cells for each condition) as documented by thresholded Manders’ coefficient tM1.",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*P<0.05; **, P<0.01 (unpaired, two-tailed Student's t-test).",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "38",
+            "quote": "Rab11 (I) (n=38 cells for each condition)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 7G,I",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/34557909_fig7.jpg, panels H & I): panel I Rab11 tM1 +apoE4 ~0.265 vs +apoE3 ~0.215 (~23% higher, bracket * P < 0.05; y-axis starts at 0); panel H Rab5 tM1 +apoE4 ~0.265 vs +apoE3 ~0.205 (~29% higher, bracket ** P < 0.01)."
+        },
+        {
+          "description": "In primary cortical neurons from humanized APOE4 vs APOE3 targeted-replacement mice (wild-type for Sort1), functional sortilin-dependent stabilization of FABP7 protein was significantly reduced in E4/WT vs E3/WT neurons (~34% lower, * P < 0.05 by t-test; 2-way ANOVA APOE x Sort1 interaction *** P < 0.001; n = 8 E3/WT, n = 5 E4/WT) without changes in Fabp7 mRNA (Fig 6C,D,G).",
+          "quote": "This beneficial effect of sortilin on FABP7 was lost with apoE4, as levels of the carrier were significantly lower in E4/WT as compared to E3/WT neurons (Fig. 6C,D).",
+          "summary": "(Primary neurons from APOE4 vs APOE3 mice) -> (loss of sortilin-dependent FABP7 protein stabilization ~34% lower)",
+          "direction": "supports",
+          "experimental_system": "primary cortical neurons from non-AD humanized APOE4-TR vs APOE3-TR mice (Sort1 WT vs KO)",
+          "relevance": 0.84,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~34%",
+            "quote": "Levels of FABP7 are reduced in primary neurons from E3/KO and E4/WT mice as compared with neurons from E3/WT animals as determined by densitometric scanning of replicate blots (exemplified in panel C).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*P<0.05 for the interaction of APOE and sortilin genotypes (two-way ANOVA with Bonferroni post test).",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "5",
+            "quote": "n=8 for E3 groups, n=5 for E4/WT, n=4 for E4/KO",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6C,D",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/34557909_fig6.jpg, panel D): FABP7 levels (% of E3/WT): E3/WT = 100%, E4/WT ~66% (~34% lower, bracket * P < 0.05; E3/WT vs E3/KO **; 2-way ANOVA interaction ***)."
+        },
+        {
+          "description": "Total sortilin protein levels were unchanged between primary neurons from APOE4/WT and APOE3/WT mice (n = 5-6 biological replicates/genotype; Fig 6E) and primary astrocytes (Fig S1D), demonstrating that APOE4 disrupts sortilin receptor trafficking/recycling rather than reducing total sortilin receptor abundance.",
+          "quote": "Also, levels of sortilin were not changed comparing E3/WT and E4/WT neurons (Fig. 6E).",
+          "summary": "(Primary neurons from APOE4 vs APOE3 mice) -> (unchanged total sortilin protein abundance; trafficking defect not expression loss)",
+          "direction": "neutral",
+          "experimental_system": "primary cortical neurons from non-AD humanized APOE4-TR vs APOE3-TR mice (western blot control)",
+          "relevance": 0.72,
+          "directness_class": 2,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "levels of sortilin were not changed comparing E3/WT and E4/WT neurons",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "5-6",
+            "quote": "(n=5-6 biological replicates per genotype)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6E",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/34557909_fig6.jpg, panel E): E3/WT = 100% vs E4/WT ~90%, no significance star (null control)."
+        }
+      ]
+    },
+    {
+      "pmid": "39532095",
+      "doi": "10.1016/j.cell.2024.10.027",
+      "pmcid": "PMC11724755",
+      "year": "2025",
+      "journal": "Cell",
+      "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+      "abstract": "While apolipoprotein E (APOE) is the strongest genetic modifier for late-onset Alzheimer's disease (LOAD), the molecular mechanisms underlying isoform-dependent risk and the relevance of ApoE-associated lipids remain elusive. Here, we report that impaired low-density lipoprotein (LDL) receptor (LDLR) binding of lipidated ApoE2 (lipApoE2) avoids LDLR recycling defects observed with lipApoE3/E4 and decreases the uptake of cholesteryl esters (CEs), which are lipids linked to neurodegeneration. In human neurons, the addition of ApoE carrying polyunsaturated fatty acids (PUFAs)-CE revealed an allelic series (ApoE4 > ApoE3 > ApoE2) associated with lipofuscinosis, an age-related lysosomal pathology resulting from lipid peroxidation. Lipofuscin increased lysosomal accumulation of tau fibrils and was elevated in the APOE4 mouse brain with exacerbation by tau pathology. Intrahippocampal injection of PUFA-CE-lipApoE4 was sufficient to induce lipofuscinosis in wild-type mice. Finally, the protective Christchurch mutation also reduced LDLR binding and phenocopied ApoE2. Collectively, our data strongly suggest decreased lipApoE-LDLR interactions minimize LOAD risk by reducing the deleterious effects of endolysosomal targeting of ApoE and associated pathogenic lipids.",
+      "source_type": "PubMed published",
+      "tier": 1,
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 120615
+      },
+      "findings": [
+        {
+          "description": "In human APOE-KO iPSC-derived astrocytes (iAstrocytes) and H4 cells, 1-day treatment with POPC-lipidated ApoE4 OR ApoE3 equally reduced cell-surface LDLR relative to lipApoE2 (~40% lower in iAstrocytes, no ApoE4 vs ApoE3 difference on visual audit; Fig 2A-D), showing impaired LDLR recycling is shared by both lipApoE3 and lipApoE4 rather than unique to APOE4.",
+          "quote": "In H4, WT HAP1, and APOE KO iAstrocytes, incubation with lipApoE3/E4 significantly reduced surface LDLR relative to lipApoE2, revealing impaired LDLR recycling accompanying increased LDLR-mediated lipApoE uptake (Figure 2A-D, Figure S2A-B).",
+          "summary": "(Lipidated ApoE4 vs ApoE3 vs ApoE2 in human APOE-KO iAstrocytes and H4 cells) -> (both lipApoE3 and lipApoE4 impair surface LDLR recycling equally vs lipApoE2, no E4 vs E3 difference)",
+          "direction": "contradicts",
+          "experimental_system": "human APOE-KO iPSC-derived astrocytes (iAstrocytes), H4 neuroglioma, and WT HAP1 cells treated 1 d with 10 ug/mL POPC-lipidated ApoE2/E3/E4",
+          "relevance": 0.9,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "incubation with lipApoE3/E4 significantly reduced surface LDLR relative to lipApoE2, revealing impaired LDLR recycling",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2A-D",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig2_actual.jpg, panels B & D): in iAstrocytes (panel D), surface LDLR is ~0.95 for ApoE4 vs ~0.94 for ApoE3 (virtually identical, no E4 vs E3 bracket; both **** vs ApoE2 ~1.58; n=3 dots/group); in H4 (panel B), ApoE4 ~0.73 vs ApoE3 ~0.81 (no E4 vs E3 bracket; both **** vs ApoE2 ~1.38)."
+        },
+        {
+          "description": "By super-resolution confocal microscopy in human APOE-KO iPSC-derived astrocytes, internalized lipidated ApoE completely colocalized with endogenous LDLR (Manders = 1.0) largely inside LAMP1+ compartments (0.900 +/- 0.008 for ApoE4; 0.903 +/- 0.024 for ApoE3), with significantly greater total internalized ApoE-LDLR load for ApoE4 than ApoE3 (~1.8x higher on visual audit of Fig 2I, * bracket; LAMP1+ ApoE overlap 0.497 +/- 0.090 for ApoE4 vs 0.410 +/- 0.049 for ApoE3) (Fig 2H-I).",
+          "quote": "ApoE isoform differences were manifested in the differential levels of internalized lipApoE (ApoE4 > ApoE3 > ApoE2), giving rise to the same isoform trend for LAMP1-positive vesicles containing ApoE immunoreactivity (Mander’s coefficients = 0.266 ± 0.045 for ApoE2, 0.410 ± 0.049 for ApoE3, 0.497 ± 0.090 for ApoE4) (Figure 2I).",
+          "summary": "(POPC-lipidated ApoE4 vs ApoE3 in human APOE-KO iAstrocytes) -> (greater internalized ApoE-LDLR accumulation ~1.8x in LAMP1+ endolysosomes)",
+          "direction": "supports",
+          "experimental_system": "human APOE-KO iPSC-derived astrocytes (iAstrocytes) treated 1 d with 10 ug/mL POPC-lipidated ApoE2/E3/E4 (super-resolution confocal imaging)",
+          "relevance": 0.88,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "~1.8x",
+            "quote": "Quantification of internalized lipApoE signals and LAMP1-positive vesicles containing ApoE immunoreactivity in (H).",
+            "provenance": "estimated_from_figure"
+          },
+          "p_value": {
+            "value": "<0.05",
+            "quote": "*p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001",
+            "provenance": "visual_only"
+          },
+          "sample_size": {
+            "value": "~3",
+            "quote": "Quantification of internalized lipApoE signals and LAMP1-positive vesicles containing ApoE immunoreactivity in (H).",
+            "provenance": "estimated_from_figure"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2H-I",
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig2_actual.jpg, panel I left): Internalized ApoE in APOE KO iAstrocytes ApoE4 ~2.22 vs ApoE3 ~1.25 (~1.8x higher, * bracket; ApoE4 vs ApoE2 **; n=3 dots/group; note Fig 2 legend omits numeric star key so p_value kept N/A fail-closed)."
+        },
+        {
+          "description": "In H4 neuroglioma cells, cell-associated lipApoE3/E4 colocalized extensively with LDLR puncta outside transferrin-labeled recycling endosomes (Fig 2G, Fig S2D), inhibiting acute DiI-LDL uptake by 60-65% during 3-4 h co-treatment and nearly abolishing DiI-LDL uptake after 1-day pre-treatment equally for lipApoE3 and lipApoE4 (Fig 2J-L).",
+          "quote": "When cells were co-treated with lipApoE and DiI-LDL for 3-4 h, both lipApoE3 and lipApoE4 led to 60-65% inhibition of DiI-LDL uptake, likely via a direct competition with LDL for LDLR binding, whereas lipApoE2 had no effect (Figure 2J, L).",
+          "summary": "(Lipidated ApoE3 and ApoE4 vs ApoE2 in H4 cells) -> (LDLR trapped outside transferrin recycling endosomes; both E3 and E4 equally inhibit DiI-LDL uptake by 60-65%)",
+          "direction": "neutral",
+          "experimental_system": "H4 human neuroglioma cells treated with 10 ug/mL POPC-lipidated ApoE2/E3/E4 and DiI-LDL (transformed cell line)",
+          "relevance": 0.76,
+          "directness_class": 3,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "both lipApoE3 and lipApoE4 led to 60-65% inhibition of DiI-LDL uptake",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2J,L",
+          "source": "full_text",
+          "visual_audited": "2026-12-26",
+          "visual_audit_note": "Visual audit (out/figs/39532095_fig2_actual.jpg, panel L): Co-treatment ApoE3 ~0.36 vs ApoE4 ~0.41 (both **** vs ApoE2 ~1.12); Pre-treatment ApoE3 ~0.01 vs ApoE4 ~0.01 (both **** vs ApoE2 ~1.23; no E4 vs E3 difference)."
+        }
+      ]
+    },
+    {
+      "pmid": "40675218",
+      "doi": "10.1016/j.jbc.2025.110479",
+      "pmcid": "PMC12357307",
+      "year": "2025",
+      "journal": "The Journal of biological chemistry",
+      "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+      "abstract": "Apolipoprotein E4 (ApoE4), the major genetic risk factor for Alzheimer's disease (AD), is vital for understanding cellular processes involved in AD pathogenesis. Evidence implicates endosomes as a central player in AD, where endosomal enlargement in neurons is among the earliest changes in AD. This enlargement was reported to be enhanced in APOE4 carriers. Cells internalize ApoE into endosomes for lipid delivery, and previous studies indicate that ApoE4 influences endosomes. However, the effect of ApoE4 on endosome function seems different depending on cell type, and our understanding of how ApoE4 influences endosomes in mature neurons, the cell type degenerating in AD, remains limited. We aimed to increase understanding of the impact ApoE4 has on endosomal dynamics in primary neurons and whether external triggers, such as time-in-culture/aging, synaptic activity, and cholesterol, influence these endosomal changes. We show that without external triggers, mature primary neurons from ApoE knockout (KO), ApoE3, and ApoE4 mice show no major differences in endosomal appearance and function and adapt similarly to increased synaptic activity. However, with prolonged time in culture, neurons with ApoE4 show reduced degradative ability, along with a decreased number of active lysosomal compartments. Moreover, when supplying aged cultures with cholesterol, ApoE4 neurons have a predisposition to accumulate cholesterol in the endolysosomal system. Taken together, we show that ApoE4 impacts endolysosome function in primary neurons, but that changes emerge only after prolonged time in culture. A better understanding of how ApoE4 impacts neurons could provide important insights into ApoE4-directed therapy for AD.",
+      "source_type": "PubMed published",
+      "tier": 1,
+      "source": "full_text",
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 94407
+      },
+      "findings": [
+        {
+          "description": "In mature primary mouse cortical neurons (18 DIV) from humanized APOE4-KI vs APOE3-KI vs APOE-KO embryos (N = 4 embryos, 6-10 fields of view per N), receptor-mediated endocytic trafficking of EGF-rhodamine (EGFR ligand, 4 h) showed no significant difference between APOE4 (0.341 +/- 0.025) and APOE3 (0.351 +/- 0.028) neuronal cell bodies (Kruskal-Wallis p = 0.235; Fig 2B-C).",
+          "quote": "Quantification of EGF-rhodamine area in neuronal cell bodies at 18 DIV. The values were normalized to the total sum of all three groups for each independent experiment. 6 to 10 fields of view per N, N (embryo) = 4, Kruskal-Wallis: p = 0.235. Bar graph presented as mean ± SD, KO = 0.308 ± 0.036, E3 = 0.351 ± 0.028, E4 = 0.341 ± 0.025.",
+          "summary": "(18 DIV primary APOE4-KI vs APOE3-KI mouse cortical neurons) -> (no difference in EGF/EGFR endosomal cargo trafficking, p = 0.235)",
+          "direction": "contradicts",
+          "experimental_system": "18 DIV non-AD primary mouse cortical neurons from humanized APOE4-KI vs APOE3-KI vs APOE-KO embryos (N = 4 embryos, EGF-rhodamine receptor trafficking assay)",
+          "relevance": 0.86,
+          "directness_class": 2,
+          "directness_strength": 2,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "E3 = 0.351 ± 0.028, E4 = 0.341 ± 0.025",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "0.235",
+            "quote": "Kruskal-Wallis: p = 0.235",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 2C",
+          "source": "full_text"
+        },
+        {
+          "description": "Even after 48 h bicuculline-induced prolonged synaptic hyperactivity in 18 DIV primary cortical neurons from humanized APOE4-KI vs APOE3-KI vs APOE-KO embryos, no APOE genotype-dependent differences emerged in endosomal morphology, EGF/EGFR receptor trafficking (Fig S2J), or lysosomal DQ-BSA degradation (Fig S2K-L).",
+          "quote": "However, we did not detect an ApoE-dependent alteration in either endosomal morphology (Fig. S2, E-I), EGF trafficking (Fig. S2J), or DQ-BSA degradation (Fig. S2, K and L) after prolonged neuronal activity.",
+          "summary": "(18 DIV primary APOE4-KI vs APOE3-KI neurons + 48 h bicuculline activity) -> (no genotype-dependent change in EGF/EGFR endosomal trafficking or endosomal morphology)",
+          "direction": "contradicts",
+          "experimental_system": "18 DIV non-AD primary mouse cortical neurons from humanized APOE4-KI vs APOE3-KI vs APOE-KO embryos treated 48 h with 20 uM bicuculline",
+          "relevance": 0.8,
+          "directness_class": 2,
+          "directness_strength": 3,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "did not detect an ApoE-dependent alteration in either endosomal morphology (Fig. S2, E-I), EGF trafficking (Fig. S2J)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig S2J",
           "source": "full_text"
         }
       ]

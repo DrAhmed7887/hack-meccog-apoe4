@@ -2,9 +2,9 @@
   "hyp": "H3",
   "hypothesis_statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
   "statement": "In some types of non-Alzheimer's, non-aged human brain cells, APOE4 undergoes increased aggregation in the endo-lysosome compared with APOE3.",
-  "n_papers": 4,
-  "n_papers_with_findings": 4,
-  "n_findings": 21,
+  "n_papers": 8,
+  "n_papers_with_findings": 8,
+  "n_findings": 34,
   "papers": [
     {
       "pmid": "39419029",
@@ -84,13 +84,14 @@
           "directness_class": 4,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "quantification of MX04+ aggregates and violin plot showing the numbers and size distribution of MX04+ aggregates",
-            "provenance": "printed_in_text"
+            "value": "~3.1x",
+            "quote": "quantification of MX04+ aggregates and violin plot showing the numbers and size distribution of MX04+ aggregates.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p < 0.05, ***p < 0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "4",
@@ -100,7 +101,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 3A",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visually verified on out/pdfs/39419029.pdf page 7 (Fig 3A right, Cortical MX04+ aggregates/mm2, y-axis starts at 0): E4 KI (~103) vs E3 KI (~33) is ~3.1x higher with '***' bracket (legend page 8: *p < 0.05, ***p < 0.001, one-way ANOVA with Tukey post hoc, n = 4 mice)."
         },
         {
           "description": "Sarkosyl-insoluble immunopurified APOE aggregates isolated from both APOE3/3 and APOE4/4 sporadic human AD autopsies significantly increased cortical MX04+ beta-sheet plaques when injected into 2-month-old male 5xFAD mice (n = 4 individual mice per group; p < 0.05 vs contralateral PBS control for both genotypes), demonstrating that human APOE3 can also form seeding-competent fibrillar aggregates in end-stage AD brain without showing APOE4-exclusive aggregation in this assay.",
@@ -143,13 +146,14 @@
           "directness_class": 2,
           "directness_strength": 2,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "MX04+ (gray) aggregates in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 50 mm) after lysosomal inhibitor treatment. CD68 (yellow) and IBA1 (magenta) were co-stained",
-            "provenance": "printed_in_text"
+            "value": "~4.7x",
+            "quote": "Corresponding quantification of MX04+ aggregate numbers are shown on the right.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p < 0.05, ***p < 0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -159,7 +163,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5D",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visually verified on out/pdfs/39419029.pdf page 11 (Fig 5D right, y-axis starts at 0): iPSC microglia Lys05 (~33% MX04+ area) vs Ctrl (~7%) is ~4.7x higher with '***' (p < 0.001); primary microglia '*' (p < 0.05, ~2.4x). Legend: n = 3 cultures, Student's t test."
         },
         {
           "description": "In non-AD, non-aged human iPSC-derived microglia (control line A18944) and primary mouse microglia (n = 3 individual cultures per condition), 3-day co-treatment with recombinant mouse APOE (100 ng/mL) and Ab-42 (2.5 ug/mL) induced intracellular MX04+ beta-sheet aggregates in IBA1+ microglia compared with Ab-42 alone.",
@@ -171,13 +177,14 @@
           "directness_class": 2,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "MX04+ (gray) aggregates induced by APOE/Ab-42 co-treatment in primary microglia (scale bar: 10 mm) and iPSC microglia (scale bar: 25 mm)",
-            "provenance": "printed_in_text"
+            "value": "~5.2x",
+            "quote": "Right: quantification of MX04+ aggregates.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "**p < 0.01, ***p < 0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -187,7 +194,9 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5B",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visually verified on out/pdfs/39419029.pdf page 11 (Fig 5B right, y-axis starts at 0): iPSC microglia mAPOE+Ab42 (~9.3% MX04+ area) vs Ab42 alone (~1.8%) is ~5.2x higher with '***' (p < 0.001); primary microglia shows '**' (p < 0.01, ~4.1x). Legend: n = 3 cultures, Student's t test."
         },
         {
           "description": "In wild-type mouse BV2 microglia treated with lysosomal degradation inhibitors (Lys05, bafilomycin, or leupeptin) and in TREM2 knockout BV2 microglia (n = 3 individual cultures per group), APOE/Ab-42-induced MX04+ beta-sheet aggregates colocalized with the lysosomal marker LAMP1 inside IBA1+ cells and significantly increased upon lysosomal impairment.",
@@ -199,13 +208,14 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "MX04+ (gray) aggregates co-stained with LAMP1 (yellow) in wild-type BV2 cells treated with lysosomal inhibitors and in TREM2 knockout BV-2 cells",
-            "provenance": "printed_in_text"
+            "value": "~2.8x",
+            "quote": "Corresponding quantification of MX04+ aggregate numbers are shown on the right.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
-            "value": null,
-            "quote": null
+            "value": "<0.001",
+            "quote": "*p < 0.05, **p < 0.01, ***p < 0.001",
+            "provenance": "visual_only"
           },
           "sample_size": {
             "value": "3",
@@ -215,11 +225,13 @@
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 5C",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visually verified on out/pdfs/39419029.pdf page 11 (Fig 5C right, y-axis starts at 0): BV2 Lys05 (~3.1 x10^3/mm2) vs Ctrl (~1.1) is ~2.8x higher with '***' (p < 0.001); Bafilomycin '*' (p < 0.05); TREM2 KO '**' (p < 0.01, ~4.0x). Legend: n = 3 cultures, one-way ANOVA with Tukey post hoc."
         },
         {
           "description": "In 6-month-old male 5xFAD ApoE-Halo knock-in mice (n = 3 mice analyzed), high-resolution confocal 3D reconstruction directly localized endogenous APOE-Halo+ MX04+ beta-sheet aggregates inside CD68+ endo-lysosomes of IBA1+ microglia.",
-          "quote": "Figure 4. APOE-dependent Ab seeding requires microglia (A) Representative images (scale bar: 5 mm) and 3D reconstruction (scale bar: 2.5 mm) of APOE-Halo+ (yellow) MX04+ (gray) aggregates within IBA1+ (magenta) microglia of 6-month-old male 5xFAD ApoE-Halo mice. Intracellular localization of aggregates is shown with nuclear (Hoechst, blue) and CD68+ (cyan) labeling. See also Figure S5A. (B) Quantification of MX04+ aggregates colocalizing with APOE-Halo in 6-month-old male 5xFAD ApoE-Halo mice. Bar graph data represent mean numbers of IBA1+ cells ± SEM (3 mice analyzed). Pie chart shows the mean percentages of MX04+/ APOE-Halo+/ cells among total IBA1+ cells.",
+          "quote": "Figure 4. APOE-dependent Ab seeding requires microglia (A) Representative images (scale bar: 5 mm) and 3D reconstruction (scale bar: 2.5 mm) of APOE-Halo+ (yellow) MX04+ (gray) aggregates within IBA1+ (magenta) microglia of 6-month-old male 5xFAD ApoE-Halo mice. Intracellular localization of aggregates is shown with nuclear (Hoechst, blue) and CD68+ (cyan) labeling. See also Figure S5A. (B) Quantification of MX04+ aggregates colocalizing with APOE-Halo in 6-month-old male 5xFAD ApoE-Halo mice. Bar graph data represent mean numbers of IBA1+ cells ± SEM (3 mice analyzed).",
           "summary": "(Endogenous APOE-Halo in 6-month 5xFAD mice) -> (intracellular APOE-Halo+ MX04+ beta-sheet aggregates localized within CD68+ endo-lysosomes of IBA1+ microglia)",
           "direction": "supports",
           "experimental_system": "6-month-old male 5xFAD ApoE-Halo knock-in mice (n = 3 individual mice), Airyscan 3D reconstruction of endogenous mouse APOE-Halo, MX04, CD68, and IBA1 (caveat: familial AD 5xFAD mouse model with mouse APOE-Halo rather than non-AD human APOE4 vs APOE3 brain cells)",
@@ -227,22 +239,25 @@
           "directness_class": 3,
           "directness_strength": 3,
           "effect_size": {
-            "value": "qualitative",
-            "quote": "3D reconstruction (scale bar: 2.5 mm) of APOE-Halo+ (yellow) MX04+ (gray) aggregates within IBA1+ (magenta) microglia of 6-month-old male 5xFAD ApoE-Halo mice. Intracellular localization of aggregates is shown with nuclear (Hoechst, blue) and CD68+ (cyan) labeling",
-            "provenance": "printed_in_text"
+            "value": "~84%",
+            "quote": "Pie chart shows the mean percentages of MX04+/ APOE-Halo+/ cells among total IBA1+ cells.",
+            "provenance": "estimated_from_figure"
           },
           "p_value": {
             "value": null,
             "quote": null
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "~3",
+            "quote": "Bar graph data represent mean numbers of IBA1+ cells ± SEM (3 mice analyzed).",
+            "provenance": "estimated_from_figure"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 4A,B",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audited": "2026-12-27",
+          "visual_audit_note": "Visually verified on out/pdfs/39419029.pdf page 9 (Fig 4B): 3 individual mouse dots plotted (legend prints '(3 mice analyzed)') and pie chart prints '~84%' MX04+ APOE+ among total IBA1+ microglia."
         },
         {
           "description": "In mouse BV2 microglia (n = 3 individual cultures per condition), 72 h incubation with POPC/cholesterol-lipidated mouse APOE plus Ab-42 generated significantly more intracellular MX04+ beta-sheet aggregates in IBA1+ cells than unlipidated mouse APOE plus Ab-42 (p < 0.01, Student's t test), supporting enhanced endocytic uptake and intracellular delipidation-driven aggregation in microglia.",
@@ -435,15 +450,16 @@
             "provenance": "visual_only"
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "6",
+            "quote": "ApoE4-TR mice were treated with vehicle (n = 8) or CS-6253 (n = 6)",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 8C-E",
           "source": "full_text",
           "visual_audited": "2026-12-25",
-          "visual_audit_note": "Visual audit (31641056_fig8.jpg, panels D-E): CS-6253 reduces hippocampal aggregated ApoE (~60%/53%, ** p<0.01) and ABCA1 (~47%, plot prints p=0.02)."
+          "visual_audit_note": "Visual audit (31641056_fig8.jpg, panels D-E): CS-6253 reduces hippocampal aggregated ApoE (~60%/53%, ** p<0.01) and ABCA1 (~47%, plot prints p=0.02). | Printed verbatim in Fig 8C legend (out/fulltext/31641056.json block 65): 'ApoE4-TR mice were treated with vehicle (n = 8) or CS-6253 (n = 6) (20 mg/kg/48 h) for 6 weeks' (conservative min group size n = 6)."
         }
       ],
       "source": "full_text",
@@ -661,13 +677,15 @@
             "quote": null
           },
           "sample_size": {
-            "value": null,
-            "quote": null
+            "value": "3",
+            "quote": "Error bars indicate the standard deviation of three independent experiments.",
+            "provenance": "printed_in_text"
           },
           "physician_review": false,
           "physician_review_reasons": [],
           "location": "Fig 7B",
-          "source": "full_text"
+          "source": "full_text",
+          "visual_audit_note": "Printed verbatim in Fig 7 legend (out/fulltext/16890957.json block 321): 'Error bars indicate the standard deviation of three independent experiments.'"
         }
       ],
       "source": "full_text",
@@ -675,6 +693,425 @@
         "status": "full_text",
         "route": "unpaywall",
         "chars": 54742
+      }
+    },
+    {
+      "pmid": "31051176",
+      "doi": "10.1016/j.jmb.2019.04.019",
+      "title": "The Molecular Basis for Apolipoprotein E4 as the Major Risk Factor for Late-Onset Alzheimer's Disease.",
+      "year": "2019",
+      "journal": "J Mol Biol",
+      "source_type": "PubMed published",
+      "full_text_used": true,
+      "findings": [
+        {
+          "description": "ApoE4 uniquely forms high-molecular-weight oligomers (>1048 kDa) on native PAGE after 24 h incubation at 37 C, whereas ApoE2 and ApoE3 remain at baseline mobility.",
+          "quote": "Native PAGE showed that ApoE2 and E3 ran consistently at a similar mobility at 0 h and after a 24-h incubation. However, ApoE4 formed higher MW species prior to and following incubation. By 24 h, the majority of the ApoE4 protein formed higher oligomers that did not run through the gel indicating oligomerization of the ApoE4 protein (Fig. 4a).",
+          "summary": "(Cell-free recombinant full-length ApoE4 vs ApoE3/E2, 24 h at 37 C) -> (ApoE4 selectively forms >1048 kDa high-MW oligomers on native PAGE while ApoE2 and ApoE3 do not)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant full-length human ApoE2, ApoE3, and ApoE4 proteins (25 uM in 20 mM phosphate buffer, pH 7.4, 37 C; native PAGE)",
+          "relevance": 0.9,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Native PAGE showed that ApoE2 and E3 ran consistently at a similar mobility at 0 h and after a 24-h incubation. However, ApoE4 formed higher MW species prior to and following incubation. By 24 h, the majority of the ApoE4 protein formed higher oligomers that did not run through the gel indicating oligomerization of the ApoE4 protein (Fig. 4a).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4a",
+          "source": "full_text"
+        },
+        {
+          "description": "Thioflavin T kinetics and TEM demonstrate isoform-dependent fibrillization lag phase (ApoE2 > ApoE3 >> ApoE4), with only ApoE4 forming long curved fibrils at 24 h and 3 days.",
+          "quote": "Changes in ThT fluorescence varied with each isoform, with a faster increase observed for ApoE4. After 3 days, ApoE3 and ApoE4, but not ApoE2, show changes in ThT fluorescence (top panel). The bottom panel is a close-up on the first 24 h of assembly. The length of the lag phase was different for each isoform, with ApoE2 > ApoE3 >> ApoE4. Envelopes correspond to the standard error of the mean (SEM). (c) TEM of negatively stained ApoE isoforms after incubation for 24 h (left side) and 3 days (right side) at 37 °C shows no fibril formation of ApoE2 and ApoE3. ApoE4 self-assembles to form long, curved fibrils.",
+          "summary": "(Cell-free recombinant full-length ApoE4 vs ApoE3/E2, 37 C ThT & TEM) -> (ApoE4 rapidly self-assembles into long curved fibrils whereas ApoE3 forms only round oligomers after 3 days and no fibrils)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant full-length human ApoE2, ApoE3, and ApoE4 proteins (25 uM, 37 C, ThT kinetics and negative-stain TEM)",
+          "relevance": 0.92,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Changes in ThT fluorescence varied with each isoform, with a faster increase observed for ApoE4. After 3 days, ApoE3 and ApoE4, but not ApoE2, show changes in ThT fluorescence (top panel). The bottom panel is a close-up on the first 24 h of assembly. The length of the lag phase was different for each isoform, with ApoE2 > ApoE3 >> ApoE4. Envelopes correspond to the standard error of the mean (SEM). (c) TEM of negatively stained ApoE isoforms after incubation for 24 h (left side) and 3 days (right side) at 37 °C shows no fibril formation of ApoE2 and ApoE3. ApoE4 self-assembles to form long, curved fibrils.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4b,c",
+          "source": "full_text"
+        },
+        {
+          "description": "ApoE4 fibrils significantly elongate over 24 h to an average length of 363 nm (one-way ANOVA p < 0.0001, F = 180.9) while retaining invariant 30 nm width and alpha-helical secondary structure.",
+          "quote": "Changes in width were non-significant; however, with increasing incubation times, ApoE4 fibrils become significantly longer (average length of 363 nm; one-way ANOVA: ****p < 0.0001, F = 180.9). (d) CD spectra show retention of α-helical secondary structure after assembly (whole fraction). Fibrils in the pellet were separated from the supernatant to confirm that their secondary structure is not masked by protein in the supernatant. Fibrils in the pellet showed an α-helical conformation.",
+          "summary": "(Cell-free recombinant full-length ApoE4, 24 h at 37 C) -> (ApoE4 fibrils elongate significantly to mean length 363 nm, p < 0.0001, retaining alpha-helical structure)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant full-length human ApoE4 (25 uM in 20 mM phosphate buffer, pH 7.4, 37 C, TEM and CD spectroscopy)",
+          "relevance": 0.84,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "ApoE4 fibrils become significantly longer (average length of 363 nm; one-way ANOVA: ****p < 0.0001, F = 180.9)",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "<0.0001",
+            "quote": "one-way ANOVA: ****p < 0.0001, F = 180.9",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5a-d",
+          "source": "full_text"
+        },
+        {
+          "description": "Co-incubating ApoE3 with ApoE4 at a 1:1 molar ratio suppresses ApoE4 ThT assembly and prevents formation of mature ApoE4 fibrils by TEM.",
+          "quote": "Adjusted ThT fluorescence at 483 nm was monitored over the course of 24 h, 37 °C for ApoE3 alone (25 μM), ApoE4 alone (25 μM) and ApoE3 plus ApoE4 (both 12.5 μM for a total ApoE concentration of 25 μM) in PB (pH 7.4). (b) Transmission electron micrographs showed a heterogeneous population, with the presence of small round and small amorphous species, but no mature fibrils when E4 is incubated with E3 in a 1:1 ratio.",
+          "summary": "(Cell-free recombinant ApoE3 + ApoE4 1:1 mix, 24 h at 37 C) -> (ApoE3 directly inhibits ApoE4 self-assembly and blocks mature fibril formation)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant full-length human ApoE3 and ApoE4 (25 uM total, 1:1 equimolar mix at 37 C, ThT and TEM)",
+          "relevance": 0.8,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Adjusted ThT fluorescence at 483 nm was monitored over the course of 24 h, 37 °C for ApoE3 alone (25 μM), ApoE4 alone (25 μM) and ApoE3 plus ApoE4 (both 12.5 μM for a total ApoE concentration of 25 μM) in PB (pH 7.4). (b) Transmission electron micrographs showed a heterogeneous population, with the presence of small round and small amorphous species, but no mature fibrils when E4 is incubated with E3 in a 1:1 ratio.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 6a,b",
+          "source": "full_text"
+        },
+        {
+          "description": "At physiological 37 C prior to prolonged incubation, recombinant ApoE2, ApoE3, and ApoE4 show similar melting temperatures (E3 52.39 C vs E4 51.32 C) and no significant unfolding difference (one-way ANOVA p = 0.4249).",
+          "quote": "However, despite these slight differences in the apparent mid-point melting temperature, no differences were observed at physiological temperature of 37°C. One-way ANOVA provided evidence of no significant difference in the mean ellipticity at 222 nm between the three isoforms at 37 °C (F(2,9) = 0.9426, p = 0.4249; Table 4a).",
+          "summary": "(Cell-free recombinant full-length ApoE2/E3/E4 at 37 C, CD thermal denaturation) -> (No significant difference in baseline folding stability at 37 C, p = 0.4249, narrowing ApoE4 aggregation to kinetic assembly rather than baseline unfolding)",
+          "direction": "contradicts",
+          "experimental_system": "Purified recombinant full-length human ApoE2, ApoE3, and ApoE4 proteins (25 uM, thermal CD denaturation at 222 nm)",
+          "relevance": 0.78,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "However, despite these slight differences in the apparent mid-point melting temperature, no differences were observed at physiological temperature of 37°C. One-way ANOVA provided evidence of no significant difference in the mean ellipticity at 222 nm between the three isoforms at 37 °C (F(2,9) = 0.9426, p = 0.4249; Table 4a).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": "0.4249",
+            "quote": "F(2,9) = 0.9426, p = 0.4249; Table 4a",
+            "provenance": "printed_in_text"
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3c, Table 4a",
+          "source": "full_text"
+        }
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 61381
+      }
+    },
+    {
+      "pmid": "31058310",
+      "doi": "10.1002/1873-3468.13428",
+      "title": "Apolipoprotein E associated with reconstituted high-density lipoprotein-like particles is protected from aggregation.",
+      "year": "2019",
+      "journal": "FEBS Lett",
+      "source_type": "PubMed published",
+      "full_text_used": true,
+      "findings": [
+        {
+          "description": "Lipid-free ApoE aggregates in solution in an isoform-dependent hierarchy (ApoE4 > ApoE3 > ApoE2) by native PAGE and DLS, whereas reconstituting ApoE into HDL-like POPC/cholesterol particles impedes aggregation.",
+          "quote": "Accordingly, native PAGE revealed that lipid‐bound ApoE migrated further in the 4-20% Tris‐glycine gel than lipid‐free ApoE (Fig. 3A). Moreover, estimations of the hydrodynamic radii by DLS confirmed that lipidated ApoE, regardless of the ApoE isoform, was smaller than lipid‐free ApoE (Fig. 3B). Together, these results suggest that lipid‐free ApoE has the tendency to aggregate in solution at a concentration of 0.1 mg·mL-1, whereas lipidation is capable of impeding this behavior. This tendency is isoform dependent, with the most pronounced aggregation for ApoE4, followed by ApoE3 and ApoE2 (Fig. 3).",
+          "summary": "(Cell-free recombinant ApoE2/E3/E4, lipid-free vs HDL-like reconstituted) -> (Lipid-free ApoE aggregates in order ApoE4 > ApoE3 > ApoE2; lipidation impedes aggregation)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant human ApoE2, ApoE3, and ApoE4 (0.1 mg/mL in PBS, lipid-free vs reconstituted POPC:cholesterol HDL-like particles)",
+          "relevance": 0.88,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Accordingly, native PAGE revealed that lipid‐bound ApoE migrated further in the 4-20% Tris‐glycine gel than lipid‐free ApoE (Fig. 3A). Moreover, estimations of the hydrodynamic radii by DLS confirmed that lipidated ApoE, regardless of the ApoE isoform, was smaller than lipid‐free ApoE (Fig. 3B). Together, these results suggest that lipid‐free ApoE has the tendency to aggregate in solution at a concentration of 0.1 mg·mL-1, whereas lipidation is capable of impeding this behavior. This tendency is isoform dependent, with the most pronounced aggregation for ApoE4, followed by ApoE3 and ApoE2 (Fig. 3).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3A,B",
+          "source": "full_text"
+        },
+        {
+          "description": "TEM shows lipid-free ApoE4 self-assembles into amorphous aggregates with morphology similar across ApoE2, ApoE3, and ApoE4 (n >= 3 independent preparations).",
+          "quote": "Lipid‐free ApoE aggregates displayed an amorphous morphology, similar for all three isoforms, as assessed by TEM. Lipid‐free ApoE4 aggregates are depicted. (B) An enlarged image of lipid‐free ApoE4 aggregates. The scale bars represent 200 nm. Images are representative of at least three independently prepared samples.",
+          "summary": "(Cell-free lipid-free ApoE2/E3/E4 in PBS, TEM) -> (ApoE4 self-assembles into amorphous aggregates with morphology shared across isoforms, n >= 3)",
+          "direction": "neutral",
+          "experimental_system": "Purified recombinant human ApoE2, ApoE3, and ApoE4 (0.1 mg/mL lipid-free in PBS, negative-stain TEM)",
+          "relevance": 0.72,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Lipid‐free ApoE aggregates displayed an amorphous morphology, similar for all three isoforms, as assessed by TEM. Lipid‐free ApoE4 aggregates are depicted. (B) An enlarged image of lipid‐free ApoE4 aggregates. The scale bars represent 200 nm. Images are representative of at least three independently prepared samples.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4A-B",
+          "source": "full_text"
+        }
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 22305
+      }
+    },
+    {
+      "pmid": "34586832",
+      "doi": "10.1126/scitranslmed.abc9375",
+      "title": "APOE3-Jacksonville (V236E) variant reduces self-aggregation and risk of dementia.",
+      "year": "2021",
+      "journal": "Sci Transl Med",
+      "source_type": "PubMed published",
+      "full_text_used": true,
+      "findings": [
+        {
+          "description": "In a human brain cohort (n = 469), detergent-insoluble formic acid-fraction apoE and insoluble/soluble apoE ratios increase in an APOE4 gene-dose-dependent manner compared with APOE4 non-carriers.",
+          "quote": "To gain insight into the aggregation status of apoE4 in AD, we examined the distribution of apoE in a large AD pathological cohort with different APOE genotypes (n=469, Table S2). Importantly, we showed that apoE levels were increased in detergent-insoluble formic acid (FA) fractions but decreased in TBS-soluble fractions, in an APOE4 gene dose-dependent manner (Fig. S9A). The ratios of insoluble to soluble apoE were highest in patients homozygous for APOE4 and lowest in APOE4 non-carriers (Fig. S9B, C).",
+          "summary": "(Human AD brain cohort stratified by APOE genotype, n = 469) -> (Detergent-insoluble aggregated apoE and insoluble/soluble ratio increase in an APOE4 gene-dose-dependent manner)",
+          "direction": "supports",
+          "experimental_system": "Human postmortem AD brain cohort stratified by APOE genotype (n = 469; TBS-soluble and formic acid-insoluble fractions; caveat: AD cohort)",
+          "relevance": 0.8,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "To gain insight into the aggregation status of apoE4 in AD, we examined the distribution of apoE in a large AD pathological cohort with different APOE genotypes (n=469, Table S2). Importantly, we showed that apoE levels were increased in detergent-insoluble formic acid (FA) fractions but decreased in TBS-soluble fractions, in an APOE4 gene dose-dependent manner (Fig. S9A). The ratios of insoluble to soluble apoE were highest in patients homozygous for APOE4 and lowest in APOE4 non-carriers (Fig. S9B, C).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "469",
+            "quote": "different APOE genotypes (n=469, Table S2)",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig S9A-C",
+          "source": "full_text"
+        },
+        {
+          "description": "Wild-type apoE4 exists predominantly as oligomers/aggregates by SEC and chemical cross-linking, whereas introducing the protective V236E C-terminal substitution (apoE4-Jac) converts apoE4 to mostly monomers and increases cholesterol efflux.",
+          "quote": "In contrast to apoE4, which existed primarily as oligomers, a major monomeric peak and a minor oligomeric shoulder were detected for apoE4-Jac (Fig. 4A). Cross-linking analysis further demonstrated that apoE4 existed primarily as aggregates, while apoE4-Jac was mostly monomeric (Fig. 4B-C).",
+          "summary": "(HEK293-derived human apoE4 vs apoE4-V236E, SEC & cross-linking) -> (Wild-type apoE4 predominantly self-aggregates into oligomers/aggregates, suppressed by C-terminal V236E)",
+          "direction": "supports",
+          "experimental_system": "HEK293-produced human apoE4 vs apoE4-V236E (apoE4-Jac) analyzed by SEC, chemical cross-linking, and AUC",
+          "relevance": 0.82,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "In contrast to apoE4, which existed primarily as oligomers, a major monomeric peak and a minor oligomeric shoulder were detected for apoE4-Jac (Fig. 4A). Cross-linking analysis further demonstrated that apoE4 existed primarily as aggregates, while apoE4-Jac was mostly monomeric (Fig. 4B-C).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 4A-C",
+          "source": "full_text"
+        }
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 39974
+      }
+    },
+    {
+      "pmid": "37280636",
+      "doi": "10.1186/s13024-023-00620-9",
+      "title": "Domino-like effect of C112R mutation on ApoE4 aggregation and its reduction by Alzheimer's Disease drug candidate.",
+      "year": "2023",
+      "journal": "Mol Neurodegener",
+      "source_type": "PubMed published",
+      "full_text_used": true,
+      "findings": [
+        {
+          "description": "Static light scattering at 37 C confirms increased aggregation of wild-type ApoE4 compared with ApoE3, whereas five CTD monomerizing mutations abolish aggregation of both isoforms.",
+          "quote": "Using the static light scattering at 37 °C, we observed increased aggregation of ApoE4 compared to ApoE3, as described previously [33, 34]. Moreover, we observed that the five mutations previously introduced into the ApoE code to monomerize both isoforms (ApoEM) simultaneously inhibit their aggregation (Supplementary Figs. 5 and 6).",
+          "summary": "(Cell-free recombinant full-length ApoE4 vs ApoE3, static light scattering at 37 C) -> (ApoE4 exhibits increased aggregation relative to ApoE3, blocked by CTD monomerizing mutations)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant full-length human ApoE3 and ApoE4 proteins (static light scattering at 37 C, pH 7.4)",
+          "relevance": 0.86,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "Using the static light scattering at 37 °C, we observed increased aggregation of ApoE4 compared to ApoE3, as described previously [33, 34]. Moreover, we observed that the five mutations previously introduced into the ApoE code to monomerize both isoforms (ApoEM) simultaneously inhibit their aggregation (Supplementary Figs. 5 and 6).",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig S5-S6",
+          "source": "full_text"
+        },
+        {
+          "description": "Removing N-terminal shielding helices N1-N2 (residues 1-23) triggers instantaneous fibrillar aggregation in ApoE4M-AP compared with a several-hour delay in ApoE3M-AP, which is abolished by mutating four self-association interface residues.",
+          "quote": "The aggregation of ApoEM-AP was so strong that the sample became turbid immediately after purification by size exclusion chromatography (Fig. 3G). Interestingly, while the aggregation of ApoE4M-AP occurred almost instantaneously, it took several hours to observe the aggregation of ApoE3M-AP.",
+          "summary": "(Recombinant ApoE4M-AP vs ApoE3M-AP truncated variants, DLS/turbidity/TEM) -> (ApoE4M-AP aggregates instantaneously vs hours for ApoE3M-AP via the NTD self-association interface)",
+          "direction": "supports",
+          "experimental_system": "Recombinant human ApoE3M-AP and ApoE4M-AP N-terminally truncated variants (DLS, turbidity, and TEM)",
+          "relevance": 0.84,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "The aggregation of ApoEM-AP was so strong that the sample became turbid immediately after purification by size exclusion chromatography (Fig. 3G). Interestingly, while the aggregation of ApoE4M-AP occurred almost instantaneously, it took several hours to observe the aggregation of ApoE3M-AP.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": "2",
+            "quote": "Similar results were obtained in at least two independent experiments. (H) TEM of ApoE3M-AP fibrils (red arrows). Similar results were obtained in at least two independent experiments.",
+            "provenance": "printed_in_text"
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 3F-H",
+          "source": "full_text"
+        },
+        {
+          "description": "Adaptive sampling MD and X-ray crystallography show the C112R substitution shifts ApoE4 into a V-shaped (~75 deg) dimeric fibril packing that resists dissociation beyond 10 us vs ~2.5 us for T-shaped (~100 deg) ApoE3.",
+          "quote": "While the ApoE3 dimeric unit dissociated after ~ 2.5 μs, the dissociation of the ApoE4 dimeric unit did not occur even after ~ 10 μs. We also found significantly stronger binding energy in the dimeric unit of ApoE4 than in ApoE3, explaining its resilience to dissociation.",
+          "summary": "(X-ray crystal structures & adaptive sampling MD of ApoE4 vs ApoE3 dimers) -> (ApoE4 V-shaped dimeric fibril unit resists dissociation >10 us vs ~2.5 us for ApoE3 with stronger electrostatic binding)",
+          "direction": "supports",
+          "experimental_system": "X-ray crystal structures (orthorhombic and trigonal ApoE4 NTD vs ApoE3/ApoE2) and adaptive sampling molecular dynamics",
+          "relevance": 0.8,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "While the ApoE3 dimeric unit dissociated after ~ 2.5 μs, the dissociation of the ApoE4 dimeric unit did not occur even after ~ 10 μs. We also found significantly stronger binding energy in the dimeric unit of ApoE4 than in ApoE3, explaining its resilience to dissociation.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 1A-D, Fig 4C",
+          "source": "full_text"
+        },
+        {
+          "description": "Tramiprosate active metabolite 3-sulfopropanoic acid (SPA) reduces ApoE4 aggregation at 37 C (pH 7.4) down to the baseline ApoE3 aggregation level (n = 3 replicates).",
+          "quote": "(A) Reduction of ApoE4 aggregation (yellow) by SPA (purple) to the level of ApoE3 aggregation (grey). The data were collected in Tris buffer at 37 oC and pH 7.4, representing averages of 3 replicates with standard deviation shown as error band.",
+          "summary": "(Cell-free recombinant ApoE4 vs ApoE3 +/- SPA, 37 C, n = 3) -> (ApoE4 aggregates more strongly than ApoE3; SPA normalizes ApoE4 aggregation down to ApoE3 level)",
+          "direction": "supports",
+          "experimental_system": "Purified recombinant human ApoE3 and ApoE4 (Tris buffer, 37 C, pH 7.4, +/- SPA, static light scattering, n = 3)",
+          "relevance": 0.85,
+          "directness_class": 4,
+          "directness_strength": 4,
+          "effect_size": {
+            "value": "qualitative",
+            "quote": "(A) Reduction of ApoE4 aggregation (yellow) by SPA (purple) to the level of ApoE3 aggregation (grey). The data were collected in Tris buffer at 37 oC and pH 7.4, representing averages of 3 replicates with standard deviation shown as error band.",
+            "provenance": "printed_in_text"
+          },
+          "p_value": {
+            "value": null,
+            "quote": null
+          },
+          "sample_size": {
+            "value": null,
+            "quote": null
+          },
+          "physician_review": false,
+          "physician_review_reasons": [],
+          "location": "Fig 5A",
+          "source": "full_text"
+        }
+      ],
+      "fulltext": {
+        "status": "full_text",
+        "route": "pmc_oa",
+        "chars": 90548
       }
     }
   ]
